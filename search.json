@@ -1157,29 +1157,73 @@
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: Penyusunan dan pengajuan proposal perizinan kegiatan edukasi literasi keuangan ke pihak sekolah, yang pembahasannya berlangsung sekitar Maret 2026 (Minggu 9). Tanggal pasti saat menyunting proposal bersama AI tidak kucatat.\nPersons dan relationship: Aku (bagian yang mengurus perizinan), sekretaris tim yang menyusun draf awal proposal, dan pihak sekolah yang memegang izin. Obrolan perizinan melibatkan guru dan kepala sekolah melalui perantara, sementara koordinasi langsung dengan guru pembina dan guru BK tercatat di Minggu 9. Nama orang maupun sekolah tidak dicantumkan.\nObjective dan initial state: Tujuannya mendapatkan izin pelaksanaan kegiatan edukasi literasi keuangan untuk siswa dengan draf proposal yang jelas mengenai maksud, tujuan, dan teknis acara.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#persons-character-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-character-objective-dan-state",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Persons, character, objective, dan state",
+    "text": "Persons, character, objective, dan state\n\n\n\n\n\n\n\nElemen\nAnalisis\n\n\n\n\nPerson\nPihak sekolah (guru dan kepala sekolah) yang memiliki wewenang memberi izin\n\n\nCharacter\nMenurut pengamatanku, cukup terbuka dan enak diajak diskusi—bersedia mempertimbangkan program dan membicarakan teknisnya. Ini kesan dari interaksi yang terjadi, bukan klaim tentang sifat pribadi mereka.\n\n\nObjective\nIzin kegiatan keluar dengan teknis pelaksanaan yang bisa diterima kedua belah pihak\n\n\nState awal\nTerbuka untuk mempertimbangkan, belum memutuskan",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#ai-role",
+    "href": "portfolio/week-14.html#ai-role",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "AI role",
+    "text": "AI role\nAI cuma dipakai sebagai alat bantu kebahasaan: meninjau bahasa serta tata kalimat proposal yang sudah disusun sekretaris tim. AI tidak dipakai menulis proposal dari nol dan tidak dipakai berhubungan dengan pihak sekolah.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-output-dan-human-revision",
+    "href": "portfolio/week-14.html#prompt-output-dan-human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt, output, dan human revision",
+    "text": "Prompt, output, dan human revision\nPrompt yang dipakai (apa adanya):\n\n“Ini proposal yang uda dibuat sekretarisku coba revisi dan berikan masukan untuk proposal ini dari segi bahasa dan tata kalimat.”\n\nOutput AI dan keputusanku\n\n\n\n\n\n\n\nOutput AI\nKeputusanku\n\n\n\n\nSaran perbaikan tata bahasa dan susunan kalimat\nDipakai, karena penjelasan acaranya jadi lebih gampang ditangkap\n\n\nKalimat yang kurang pas dengan konteks acara atau maksud awal draf\nDisesuaikan\n\n\nSaran yang berpotensi menggeser maksud atau fakta proposal\nDipertimbangkan ulang, tidak langsung diterapkan\n\n\n\nAku tidak menyimpan perbandingan kalimat mentah sebelum dan sesudah revisi proposal, jadi tidak bisa memajang satu kalimat awal yang diubah menjadi kalimat baru. Contoh konkret revisi dari sisi manusia ada di kasus kedua di bawah.\nRespons pihak sekolah: cukup terbuka. Izin tidak langsung keluar begitu proposal masuk—ada diskusi dan penyesuaian waktu serta teknis. Sekolah mengarahkan kegiatan digelar di luar jam pelajaran (Minggu 9 dan Minggu 10), lalu sesi terlaksana dengan sekitar 30 siswa. Siapa saja yang mengusulkan tiap penyesuaian teknis lain tidak semuanya kuingat.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#contoh-kedua-revisi-draf-portofolio-bersama-ai",
+    "href": "portfolio/week-14.html#contoh-kedua-revisi-draf-portofolio-bersama-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Contoh kedua: revisi draf portofolio bersama AI",
+    "text": "Contoh kedua: revisi draf portofolio bersama AI\nBagian ini memberi gambaran nyata soal koreksi manusia yang tidak ada di kasus proposal. Lawan bicaranya penilai portofolio, dengan catatan hasil penilaian awal pada draf lama di minggu-minggu sebelumnya yang sempat menyorot sisa templat kosong, tautan yang belum bisa dicek, dan skor yang perlu dibenahi.\n\n\n\n\n\n\n\n\nOutput AI\nRevisi atau keputusan manusia\nAlasan\n\n\n\n\nMenulis pertemuan perizinan dengan “kepala sekolah”\nKukoreksi: yang ditemui guru pembina dan guru BK\nSesuai kejadian sebenarnya\n\n\nMenandai angka persentase 72,5% tidak cocok dengan sekitar 30 peserta\nKuganti menjadi “sekitar 70%”\nAngka harus bisa dipertanggungjawabkan\n\n\nMenulis tanggal percakapan di minggu sebelumnya\nKuubah menjadi “sekitar awal November 2026” setelah ketahuan tidak cocok dengan catatan waktu\nTanggal pasti tidak kuingat\n\n\nMenolak menulis “AI hanya untuk evaluasi dan refleksi”\nKuterima, bagian AI ditulis sesuai peran aslinya\nPernyataan itu tidak sesuai fakta pemakaian\n\n\nMengusulkan skor\nSkor kutentukan sendiri\nPenilaian mandiri adalah keputusan sendiri\n\n\n\nBelum ada hasil penilaian ulang setelah revisi tersebut, jadi tidak diklaim kalau revisi otomatis menaikkan nilai.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan risk review",
+    "text": "Privacy, authority, dan risk review\n\n\n\n\n\n\n\nAspek\nPemeriksaan dan langkah\n\n\n\n\nPrivacy\nKe alat bantu AI hanya dimasukkan gambaran umum kegiatan dan draf proposal. Data pribadi atau informasi rahasia milik sekolah maupun anggota tim tidak dimasukkan, dan di halaman ini nama orang serta sekolah tidak ditulis.\n\n\nAuthority\nKeputusan izin tetap ada di pihak sekolah, dan keputusan teknis pelaksanaan berada pada tim bersama pihak terkait. AI tidak punya wewenang memutuskan apa pun.\n\n\nRisk: AI mengubah maksud proposal\nSaran yang berpotensi menggeser informasi kupertimbangkan lagi dan disesuaikan dengan rencana acara.\n\n\nRisk: AI mengarang kejadian\nBagian yang tidak kuingat tetap ditulis tidak diingat, bukan ditambah-tambah sebagai fakta.\n\n\nRisk: dokumen rapi tapi hubungan kurang jalan\nKeberhasilan izin tetap bergantung pada kesediaan mendengar dan menyesuaikan kebutuhan sekolah, bukan sekadar rapi secara redaksi.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#mengapa-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#mengapa-tidak-menggunakan-lebih-banyak-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Mengapa tidak menggunakan lebih banyak AI",
+    "text": "Mengapa tidak menggunakan lebih banyak AI\nHal-hal yang tetap kupegang sendiri:\n\nmenentukan substansi dan tujuan kegiatan yang sebenarnya;\nmemastikan isi proposal selaras dengan rencana acara;\nmemilih gaya serta pendekatan komunikasi ke sekolah;\nmenimbang respons pihak sekolah dan menegosiasikan waktu serta teknis;\nmengambil keputusan akhir berdasarkan kesepakatan bersama sekolah.\n\nAI bisa membantu merapikan tulisan, tetapi tidak bisa menggantikan pembacaan situasi antarmanusia dan proses menyamakan kesepakatan. Saat penyusunan draf portofolio porsi teksnya cukup banyak, nilai manusianya tetap terletak pada fakta, koreksi, dan keputusan yang diambil, bukan sekadar merangkai kata.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1234,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat & peran: dipakai untuk meninjau bahasa proposal, menyusun draf awal jawaban dari catatan poin yang kumiliki, serta membantu menata kerangka penulisan dan mengecek kelengkapan terhadap rubrik.\nBagian pribadi: kejadian, keputusan, koreksi, dan skor berasal dariku sendiri; bagian yang tidak kuingat ditandai tidak diingat dan tidak dijadikan fakta. Setiap hasil draf diperiksa ulang sebelum dipakai.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1245,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: pihak sekolah bersikap terbuka dan meminta penyesuaian waktu, sementara catatan penilaian sebelumnya mengarahkan perbaikan pada kelengkapan dan akurasi draf.\nAdaptation/replay: jadwal disesuaikan dengan ketetapan sekolah, dan draf portofolio disusun ulang agar lebih bersih dan sesuai kejadian.\nNext practice: menyimpan versi draf sebelum dan sesudah penyuntingan supaya contoh perubahan kalimat bisa ditunjukkan secara spesifik.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1256,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan\n\n\n\n\nPerson & Character\n3\nGambaran pihak sekolah dibaca dari interaksi dan dinyatakan sebagai kesan, bukan asumsi kaku.\n\n\nObjective & State\n3\nTujuan jelas dan izin diperoleh, meski kondisi akhir serta detail kesepakatan tidak semuanya kuingat.\n\n\nRepertoire, Language & AI\n4\nPeran AI dibatasi pada penyuntingan bahasa, prompt dicantumkan apa adanya, dan ada contoh koreksi manusia yang jelas.\n\n\nResponse & Adaptation\n3\nWaktu kegiatan disesuaikan dengan permintaan sekolah, meski belum ada contoh perubahan kalimat spesifik sebelum-sesudah pada proposal.\n\n\nAgreement, Action & Relationship\n4\nIzin diberikan, acara berjalan, dan hubungan kerja dengan pihak sekolah terjaga baik.\n\n\n\nTotal: 17 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
