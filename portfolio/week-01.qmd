@@ -1,8 +1,8 @@
 ---
 title: "Character Map"
 week: 1
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "16"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -12,14 +12,111 @@ categories: [Fondasi, Person]
 
 Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.
 
-## Evidence wajib
+## Lima character
 
-- Lima character dari sedikitnya tiga domain kehidupan.
-- Objective, responsibility, repertoire, dan risiko tiap character.
-- Satu contoh perubahan language ketika character berubah.
+| Domain dan character | Person & relationship | Objective & responsibility | Repertoire & language | Risiko dan latihan |
+|---|---|---|---|---|
+| **Intra-Self** — pengevaluasi tenang | Diri sendiri saat menemui jalan buntu atau target meleset | Menjernihkan kepala, membedakan fakta dari asumsi, dan menyusun langkah berikutnya | Jeda sebentar; "Cek dulu bagian mana yang beneran macet, jangan langsung nyalahin diri sendiri." | Terlalu lama merenung tanpa eksekusi; latihan memberi batas waktu evaluasi sebelum lanjut gerak |
+| **Community** — koordinator penghubung | Panitia/tim kegiatan lintas bagian | Menjaga alur informasi dan kesepakatan kerja tetap nyambung tanpa saling melempar tugas | Merangkum poin penting, mengonfirmasi ulang; "Biar sama-sama enak, kita kunci dulu alur dan pembagian tugasnya." | Terlalu banyak menampung usulan sampai molor; latihan menetapkan batas waktu putusan |
+| **Work** — perancang alur kerja | Rekan satu kelompok proyek/tugas kuliah | Menata pembagian tugas, tenggat waktu, dan catatan progres di satu tempat yang jelas | Klarifikasi ekspektasi, cek kapasitas; "Pembagian ini masuk akal nggak sama jadwal dan beban masing-masing?" | Terlihat terlalu mengatur; latihan menanyakan kecocokan rencana sebelum mengunci langkah |
+| **Friends** — teman ngobrol suportif | Teman dekat atau rekan sejawat yang lagi capek/stres | Memberi ruang cerita yang aman dan menanggapi secara wajar tanpa menggurui | Mendengarkan dulu, validasi secukupnya; "Lagi banyak pikiran ya? Mau cerita dulu atau butuh solusi?" | Ikut terbawa stres lawan bicara; latihan menjaga batas energi sendiri |
+| **Family** — anggota keluarga yang perhatian | Kakak, orang tua, atau keluarga di rumah | Menjaga komunikasi hangat, menanyakan kondisi, dan membantu sesuai porsi yang bisa dijalankan | Pertanyaan ringan dan terbuka; "Ada yang lagi bikin repot di rumah? Bisa kubantu bagian yang mana?" | Salah tangkap maksud karena beda generasi/ritme; latihan bertanya klarifikasi secara sopan |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Episode yang dianalisis
 
-{{< include ../includes/evidence-template.md >}}
+**Konteks:** 
+Saat terlibat dalam kepanitiaan kampus, muncul kendala koordinasi ketika salah satu anggota tim—yang juga teman dekat secara personal—mulai jarang merespons dan progres bagiannya tertahan. Akibatnya, penanggung jawab bagian terkait datang melapor dengan nada kesal karena alur kerja divisi ikut terhambat. Di titik itu, informasi yang terlihat di permukaan baru sebatas yang bersangkutan menghilang dan target tertunda, sementara ada tarik-menarik antara peran menjaga kelancaran tim dan relasi pertemanan.
+
+**Objective:** 
+Bergeser dari situasi yang penuh ketegangan dan ketidakpastian menjadi pembagian kerja yang jelas dan realistis, tanpa mengorbankan jalannya kegiatan maupun merusak hubungan pertemanan.
+
+**Alur percakapan dan penyelesaian:**
+Langkah pertamaku adalah menanggapi keluhan pihak yang melapor dulu supaya posisinya diakui, lalu berjanji akan mengajak ngobrol langsung yang bersangkutan. Aku mengajak teman tersebut ngobrol santai di luar urusan rapat dulu agar suasananya tidak langsung defensif.
+
+> **Aku (Mode Teman):** "Belakangan ini kelihatannya kamu lagi berat banget. Kita lepas dulu urusan kepanitiaan sebentar ya—lagi ada kendala apa? Cerita aja kalau mau."  
+> **Teman:** "Sori banget ya... Di rumah lagi ada urusan keluarga yang bikin aku harus sering standby dan pikiran kepecah, jadi nggak sempat ngikutin progres kayak biasa."  
+> **Aku (Mode Teman):** "Waduh, ikut prihatin dengarnya. Wajar sih kalau fokusmu lagi ketarik ke urusan rumah dulu."
+
+*(Memberi jeda sejenak supaya ia bisa menuntaskan ceritanya dan suasananya lebih tenang)*
+
+> **Aku (Mode Koordinator/Tim):** "Sekarang aku izin masuk dikit ke urusan tim ya. Kemarin sempat ada keluhan karena progresnya ketahan. Aku ngerti kondisi rumahmu, tapi di sisi lain tim juga butuh kepastian alur. Menurutmu yang paling realistis sekarang gimana—cuti dulu sementara atau tetap jalan dengan porsi yang beda?"  
+> **Teman:** "Nggak enak juga kalau lepas tangan total. Kalau tugasnya bisa dikerjain dari jauh dan waktunya fleksibel tanpa harus datang langsung atau ikut rapat rutin, aku masih bisa bantu."  
+> **Aku (Mode Koordinator/Tim):** "Oke, masuk akal. Kita nggak buru-buru mencoret kamu, tapi porsinya kita sesuaikan jadi tugas jarak jauh yang waktunya lebih luwes, misalnya nyusun draf atau koordinasi lewat chat. Sanggup dijalani dengan ritme kayak gitu?"  
+> **Teman:** "Kalau polanya kayak gitu masih bisa kuusahain. Makasih ya udah mau nanya dulu."  
+> **Aku (Mode Koordinator/Tim):** "Sip, nanti bagian penyesuaian ke tim biar aku yang jelasin ke pihak terkait supaya nggak jadi salah paham, dan kamu bisa fokus ngatur waktumu."
+
+**Agreement:** 
+Dari obrolan tersebut, situasi yang tadinya mengarah ke konflik terbuka bergeser menjadi kesepakatan kerja yang lebih sesuai kapasitas. Teman tersebut tetap berkontribusi lewat tugas fleksibel jarak jauh, penanggung jawab bagian mendapat kejelasan alur lanjutan, dan relasi pertemanan tetap terjaga.
+
+## Perubahan language
+
+Perpindahan peran membuat pilihan kata dan nada bicara ikut berubah sesuai konteks, tanpa menghilangkan sikap saling menghargai.
+
+Sebagai **teman**, bahasanya lebih santai, membuka ruang cerita, dan tidak menghakimi: *"Kita lepas dulu urusan kepanitiaan sebentar ya—lagi ada kendala apa?"*
+
+Setelah beralih ke **peran koordinasi tim**, bahasanya menjadi lebih terarah ke solusi dan kejelasan tanggung jawab, tetapi tetap menawarkan opsi alih-alih memberi perintah kaku: *"Aku ngerti kondisi rumahmu, tapi di sisi lain tim juga butuh kepastian alur... porsinya kita sesuaikan jadi tugas jarak jauh yang waktunya lebih luwes."*
+
+## Evidence, AI, dan feedback
+
+- **Evidence:** Pengalaman koordinasi kepanitiaan dengan catatan obrolan dan pengingat tindak lanjut di chat pribadi (berkas tangkapan layar/catatan tidak disematkan langsung di halaman ini).
+- **AI:** AI dipakai untuk membantu merapikan susunan kalimat dan struktur penulisan dari catatan pengalamanku sendiri; kejadian, respons lawan bicara, serta penyesuaian kesepakatan tetap berasal dari pengalaman pribadi.
+- **Feedback:** Pihak yang sebelumnya melapor merasa lebih tenang setelah ada kejelasan langkah lanjutan. Namun, kalau dilihat ulang, aku seharusnya mengabari perkiraan waktu tindak lanjut ke pihak yang melapor lebih cepat agar tidak terkesan menggantung.
+- **Next practice:** Memberikan kabar estimasi waktu tindak lanjut kepada pihak yang melapor sejak awal, serta memberi jeda waktu yang cukup saat menawarkan pilihan penyesuaian agar lawan bicara tidak merasa ditekan.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 3 | Perpindahan peran dari teman ke bagian koordinasi tim cukup jelas, meski detail pemetaan tiap pihak masih bisa dipertajam. |
+| Objective & State | 3 | Perubahan dari kondisi macet dan tegang ke pembagian kerja yang lebih jelas sudah tergambar. |
+| Repertoire, Language & AI | 4 | Perubahan gaya bahasa antarperan cukup terasa dan pemakaian AI dibatasi pada perapihan susunan tulisan. |
+| Response & Adaptation | 3 | Penyesuaian tugas dilakukan berdasarkan kondisi nyata lawan bicara, walau tindakan awalnya masih cenderung reaktif setelah ada laporan. |
+| Agreement, Action & Relationship | 3 | Kesepakatan tugas fleksibel tercapai dan hubungan tetap baik, meski tindak lanjut lanjutan belum terdokumentasi rinci. |
+
+**Total: 16/20.**
+
+---
+
+**Nama Mahasiswa:** Rulyansyah Fajar Ramadhan (18225025)  
+**Tanggal Pengerjaan:** 27 September 2026
+
+### Bagian A: Peta 5 Domain Kehidupan
+
+| Domain Kehidupan | Peran yang Saya Ambil | Siapa yang Saya Jumpai | Tanggung Jawab Utama Komunikasi |
+|:-----------------|:-----------------|:-----------------|:-----------------|
+| **1. Diri Sendiri** | Pengevaluasi tenang | Diri sendiri saat menghadapi kebuntuan atau target meleset | Menjernihkan kepala, mengevaluasi proses, dan mencari solusi secara mandiri tanpa terlalu lama *overthinking*. |
+| **2. Keluarga / Sahabat** | Teman ngobrol suportif / Anggota keluarga perhatian | Teman dekat dan anggota keluarga di rumah | Memberi ruang cerita yang aman, menanggapi dengan wajar tanpa menghakimi, dan menawarkan bantuan sesuai kapasitas. |
+| **3. Profesional / Akademik** | Perancang alur kerja | Rekan satu kelompok proyek atau tugas kuliah | Menyusun pembagian tugas, tenggat waktu, dan catatan progres di tempat yang jelas serta memastikan kecocokan kapasitas. |
+| **4. Komunitas / Kelompok** | Koordinator penghubung | Pengurus, penanggung jawab bagian, dan anggota tim kegiatan | Menjaga alur informasi tetap nyambung, menampung masukan, dan membantu merumuskan solusi kerja yang realistis. |
+| **5. Dunia / Publik** | Komunikator eksternal | Mitra kegiatan, narasumber, atau audiens umum | Menyampaikan maksud kegiatan atau informasi secara jelas, jujur sesuai fakta, dan proporsional. |
+
+### Bagian B: Analisis Kontras Dua Peran Utama
+
+| Unsur Komunikasi | Peran A: Koordinator Penghubung (Komunitas) | Peran B: Teman Ngobrol Suportif (Sahabat) |
+|:-----------------------|:-----------------------|:-----------------------|
+| **1. Tujuan Tugas & Relasi** | Menjaga keberlangsungan alur kerja tim dan kejelasan tanggung jawab tanpa memicu konflik berkepanjangan. | Memberi ruang aman untuk bercerita, menanggapi kondisi emosional dengan wajar, dan menjaga keakraban pertemanan. |
+| **2. Repertoar Utama** | Klarifikasi kendala, merangkum poin kesepakatan, dan menyesuaikan pembagian tugas. | Mendengarkan aktif, menahan asumsi buru-buru, dan memberi jeda sebelum masuk ke solusi. |
+| **3. Pilihan Bahasa & Nada** | Cukup terarah ke solusi, jelas soal batas tanggung jawab, dan menawarkan opsi (*"porsinya kita sesuaikan jadi tugas jarak jauh yang waktunya lebih luwes"*). | Santai, terbuka, dan tidak menghakimi (*"Kita lepas dulu urusan kepanitiaan sebentar ya—lagi ada kendala apa?"*). |
+| **4. Respons yang Harus Dibaca** | Kesiapan menjalankan tugas, batas waktu luang, dan tingkat urgensi pekerjaan tim. | Kesiapan bercerita, tingkat kelelahan, dan apakah lawan bicara butuh didengarkan dulu atau diberi opsi. |
+| **5. Tindakan yang Diharapkan** | Ada kejelasan langkah kerja lanjutan dan progres tim bisa kembali berjalan. | Lawan bicara merasa didengar secara wajar dan lebih tenang sebelum membicarakan urusan tanggung jawab. |
+| **6. Relasi yang Harus Dirawat** | Kepercayaan antartim, kejelasan ekspektasi kerja, dan komunikasi yang terbuka. | Rasa saling percaya dan keakraban sebagai teman di luar urusan tugas atau organisasi. |
+
+### Bagian C: Eksplorasi Kepribadian dan Sasaran Pertumbuhan
+
+1. **Nilai Utama:** Kejujuran, kepedulian yang proporsional, dan kejelasan tanggung jawab. Aku ingin komunikasi yang dilakukan tetap menghargai kondisi orang lain sambil tetap menjaga kejelasan komitmen kerja.
+2. **Kekuatan Komunikasi:** Cukup sadar saat perlu berpindah dari mode mendengarkan santai ke mode menyusun langkah kerja, serta berusaha mencari titik temu tanpa langsung menyudutkan pihak lain.
+3. **Pola Hambatan Otomatis:** Saat ada masalah yang muncul, aku kadang cenderung bertindak reaktif setelah keadaan mulai seret dan fokus menyelesaikan satu sisi dulu tanpa memberi pembaruan status ke pihak lain yang ikut menunggu.
+4. **Ketegangan Peran & Kepribadian:** Aku cenderung menyelesaikan obrolan secara personal dan bertahap, tetapi peran sebagai koordinator tim menuntutku untuk lebih cepat memberi kejelasan informasi ke pihak lain yang terdampak alur kerja.
+5. **Sasaran Pertumbuhan Perilaku Terukur:** Dalam 4–6 minggu ke depan, setiap kali menangani kendala koordinasi tim, aku akan menyampaikan estimasi waktu tindak lanjut kepada pihak yang melapor dalam waktu 24 jam, dan saat berdiskusi dengan anggota yang sedang kewalahan, aku akan memberi jeda minimal 2 menit setelah menawarkan opsi agar ia bisa menanggapi tanpa merasa terburu-buru.
+6. **Umpan Balik Jujur:** Rekan terdekat atau teman sekelompok yang sering berinteraksi langsung dalam kerja tim.
+
+---
+
+## 4. Rubrik Penilaian & Evaluasi Mandiri
+
+- [ ] **Tingkat Unggul (Skor 4):** Memetakan kelima domain secara realistis, membedakan pribadi, kepribadian, dan peran secara tajam, serta merumuskan sasaran perilaku yang sangat terukur lengkap dengan rencana umpan balik.
+- [x] **Tingkat Cakap (Skor 3):** Memetakan domain kehidupan dengan cukup baik, membedakan peran secara relevan tanpa stereotip berlebihan, dan merumuskan sasaran perilaku meski masih bisa dipertajam lagi.
+- [ ] **Tingkat Berkembang (Skor 2):** Pemetaan peran masih terlalu umum atau kaku, dan sasaran pertumbuhan masih bersifat umum.
+- [ ] **Tingkat Awal (Skor 1):** Belum menunjukkan pembedaan peran dan belum memiliki sasaran perilaku yang jelas.
+
+**Hasil Evaluasi Mandiri:** Berada pada **Tingkat Cakap** dengan total skor **16/20**.
