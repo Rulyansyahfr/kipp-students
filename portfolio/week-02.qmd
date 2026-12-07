@@ -1,25 +1,67 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "17"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
-## Kompetensi target
+## Episode
 
-Memisahkan event, fact, story, emotion, internal character, choice, dan action.
+**Event:** Rekan satu tim lomba/proyek mengusulkan perombakan ide utama ketika progres pengerjaan dokumen sudah berjalan sekitar 75% dan tenggat waktu semakin dekat.
 
-## Evidence wajib
+| Lapisan | Catatan |
+|---|---|
+| Fact | Rekan tim menyampaikan keinginan mengubah konsep dasar saat progres dokumen sudah sekitar 75%; aku menanggapi dengan menanyakan maksud perombakan dan usulan konkret yang dimaksud. |
+| Initial story | Muncul pikiran "dia menganggap ide awalnya kurang bagus atau meragukan kemampuan tim", dibarengi rasa sungkan/tidak enakan untuk langsung menolak mentah-mentah. |
+| Emotion/body signal | Kesal dan kecewa cukup terasa (sekitar 7/10); sempat merasa lesu, hilang semangat sebentar, dan diam menatap layar sebelum memproses keadaan. |
+| Reactive character | Mode reaktif yang merasa tertekan, defensif dalam hati, dan bimbang antara menerima beban tambahan atau langsung menolak. |
+| Desired character | Mode yang lebih tenang dan terarah—mampu menenangkan diri, menjaga tujuan bersama, dan mencari jalan tengah yang masuk akal. |
 
-- Satu episode komunikasi dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
+Interpretasi awal melampaui fakta: usulan perombakan ide memang terjadi, tetapi hal itu belum membuktikan adanya penolakan terhadap kemampuan pribadi. Bisa saja rekan tersebut cemas konsepnya kurang kuat bersaing dan ingin memperbesar peluang lolos/menang.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Alternative narratives
 
-{{< include ../includes/evidence-template.md >}}
+1. **Kekhawatiran kualitas / daya saing:** rekan mengusulkan perubahan karena khawatir ide yang ada belum cukup kuat di mata penilai, bukan karena ingin menjatuhkan siapa pun.
+2. **Persoalan waktu dan risiko:** perombakan di progres 75% lebih tepat dibaca sebagai isu manajemen risiko dan sisa waktu, bukan sekadar gesekan personal.
+3. **Ruang latihan mengontrol diri:** situasi yang mepet waktu ini bisa dipakai buat melatih jeda emosi, menyampaikan keberatan secara asertif, dan mengambil keputusan terukur.
+
+Sudut pandang ketiga paling membantu karena tetap mengakui rasa kecewa dan tekanan waktu, sambil mengarahkan fokus ke langkah yang masih bisa dikendalikan.
+
+## Internal conversation dan agreement
+
+> **Suara reaktif:** “Nanggung banget waktunya udah mepet gini baru minta rombak total—rasanya capek dan kesel.”  
+> **Suara lebih tenang:** “Tujuan utamanya kan sama-sama pengin hasilnya maksimal. Bongkar total di 75% memang berisiko, tapi kekhawatirannya juga perlu dicek dulu isinya apa.”  
+> **Aku:** “Aku nggak mau asal reaktif atau nolak mentah-mentah. Kita ajak diskusi dulu, jelasin risiko membongkar total dengan sisa waktu yang ada, lalu tawarkan penyesuaian/iterasi pada bagian yang paling krusial.”
+
+**Internal agreement:** sebelum memberi keputusan akhir, aku beri jeda sebentar biar emosi mereda dan maksud rekan dipahami dulu. Setelah itu, diskusi dibuka secara terbuka dengan menekankan risiko perombakan total di progres 75% dan menawarkan penyesuaian/iterasi ide sebagai jalan tengah.
+
+## Evidence tindakan
+
+- Menahan diri untuk tidak langsung menolak usulan saat rasa kesal dan kecewa muncul.
+- Mengambil jeda singkat sebelum melanjutkan pembahasan agar tanggapan tidak didorong emosi sesaat.
+- Mempertimbangkan bahwa usulan tersebut bisa berangkat dari keinginan agar hasil akhir tim lebih kuat.
+- Mengajukan opsi **iterasi ide**—mempertahankan kerangka dasar yang sudah jalan 75%, sambil menyempurnakan bagian atau penyajian yang dirasa kurang.
+- Kesepakatan mengarah pada penyesuaian terarah alih-alih membongkar ulang seluruh konsep dari awal.
+
+## Feedback, AI, dan refleksi
+
+Usulan penyesuaian disampaikan dengan mengakui dulu alasan kekhawatiran rekan sebelum memaparkan risiko perombakan total, dan sempat didiskusikan singkat dengan pihak terdekat sebagai bahan uji sudut pandang agar nadanya tetap wajar dan tidak terkesan menyalahkan.
+
+Pada episode ini tidak ada catatan atau bukti khusus penggunaan AI, sehingga aspek AI tidak dijadikan dasar menaikkan skor.
+
+**Next practice:** saat menghadapi masukan mendadak atau situasi menekan serupa, memisahkan dulu mana fakta, mana tafsiran pribadi, dan mana langkah tindak lanjut sebelum bereaksi.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 3 | Perbedaan antara dorongan reaktif dan sikap yang lebih terarah sudah dikenali, meski uraian perpindahannya masih bisa lebih tajam. |
+| Objective & State | 4 | Sinyal emosi/fisik dikenali cukup jelas dan diarahkan dari reaksi murung/tertekan menuju pembahasan solusi yang lebih tenang. |
+| Repertoire, Language & AI | 3 | Jeda diri dan penyampaian yang lebih terukur dipakai, namun tanpa bukti pemakaian AI pada episode ini. |
+| Response & Adaptation | 4 | Tafsir awal bergeser dari anggapan negatif ke kemungkinan perhatian pada hasil tim, lalu diarahkan ke iterasi ide. |
+| Agreement, Action & Relationship | 3 | Kesepakatan penyesuaian ide tercapai dan kerja sama tetap jalan, meski tindak lanjut rincinya belum tercatat detail. |
+
+**Total: 17/20.**
