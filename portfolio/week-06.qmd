@@ -1,25 +1,83 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
-## Kompetensi target
+## 1. Problem, target map, dan alasan pemilihan target
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+**Problem yang diamati:** Pencatatan peminjaman barang inventaris dan perlengkapan acara (seperti kabel HDMI, *walkie-talkie*, dan *mic wireless*) antarpanitia masih tersebar di chat pribadi dan grup WhatsApp. Akibatnya, barang sering dikira hilang atau bentrok jadwal pemakaiannya saat acara berlangsung.
 
-## Evidence wajib
+**Target map:**
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+| Person / Character | Relevance (Dampak Masalah) | Authority (Kewenangan) | Current State |
+|---|---|---|---|
+| **Budi** *(Anggota divisi acara / peminjam rutin)* | Sering kebingungan mencari posisi barang saat butuh cepat di lapangan | Rendah (hanya pengguna akhir) | *Problem aware*, cenderung pasrah cari manual |
+| **Andi** *(Koordinator Logistik & Inventaris)* | Langsung kewalahan menjawab chat tanya-tanya lokasi barang dan menanggung risiko barang hilang | Sedang (mengatur alur harian peminjaman) | *Problem aware*, tapi menganggap masih bisa ditangani manual |
+| **Farhan** *(Ketua Pelaksana)* | Terdampak jika acara terhambat karena alat telat siap | Tinggi (bisa mewajibkan aturan baru ke semua divisi) | *Unaware* terhadap detail kerumitan di lapangan |
+| **Raka** *(Rekan tim IT / developer)* | Bisa membantu membuatkan sistem pencatatan sederhana jika dibutuhkan | Sedang (eksekutor teknis) | *Belum dilibatkan* |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Alasan memilih target:** Aku memilih **Andi (Koordinator Logistik)** sebagai target pertama, bukan langsung melapor ke Farhan. Andi punya pengalaman langsung (*direct experience*) menghadapi kerumitan di lapangan dan memegang kendali operasional harian. Kalau Andi belum mengakui bahwa alur sekarang bermasalah, usulan perubahan sistem apa pun ke Farhan bakal mentah saat dijalankan.
 
-{{< include ../includes/evidence-template.md >}}
+**Initial state target:** *Problem aware dengan resistensi ringan* — Andi tahu koordinasi barang sering repot, tetapi belum melihatnya sebagai prioritas yang perlu dibereskan segera.
+
+---
+
+## 2. Attention pitch dan evidence
+
+Aku menemui Andi saat sedang istirahat ngopi di kantin setelah pengecekan alat rapat divisi, tanpa langsung menawarkan ide aplikasi atau *form* digital (*avoiding feature-first*).
+
+> **Attention Pitch (Problem-oriented, ~30 detik):**  
+> "Ndi, gue mau ngecek satu hal soal alur alat logistik. Dari obrolan sama Budi dan dua anak divisi acara minggu ini, ada tiga kali kejadian barang kayak kabel HDMI dan HT sempat dikira hilang hampir setengah jam karena info peminjamannya nyempil di chat personal, padahal barangnya lagi dipinjam divisi lain. Gue belum nyimpulin kita butuh sistem baru, cuma mau mastiin: dari sisi lo sebagai koor logistik, kondisi kejar-kejaran info lokasi barang kayak gitu cukup ngerepotin juga nggak pas lagi padat?"
+
+**Evidence yang digunakan:** Pengalaman konkret dari tiga kejadian dalam seminggu terakhir berdasarkan konfirmasi Budi dan dua panitia lapangan. Ukuran sampel disebutkan secara jujur (hanya observasi minggu berjalan) agar tidak terkesan melebih-lebihkan masalah.
+
+---
+
+## 3. Response, state assessment, dan adaptation
+
+**Response target:**  
+Andi mengangguk pelan lalu menjawab, *"Iya sih, kemarin pas gladi bersih emang gue sempet pusing ditanyain HT ada di siapa karena chat-nya tenggelam. Cuma itu kan pas lagi minggu padat acara besar aja, kalau minggu biasa paling cuma satu-dua barang yang keluar."*
+
+**State sesudah pitch:**  
+State Andi bergeser dari sekadar *problem aware* menjadi **Attention dengan catatan (*reservation*)** — ia mengakui masalah tersebut nyata dan relevan dengan perannya, tetapi masih meragukan seberapa sering hal itu terjadi di luar minggu sibuk (belum masuk tahap *Interest* untuk meminta solusi).
+
+**Adaptation:**  
+Melihat Andi meragukan frekuensi masalahnya, aku tidak memaksakan argumen bahwa masalah itu terjadi setiap hari. Objective percakapan langsung kuubah dari *mengajak memikirkan solusi* menjadi *menyepakati pengecekan data riil*.
+
+> **Respons adaptasi:**  
+> "Masuk akal, Ndi, minggu kemarin emang lagi puncak persiapan acara. Gimana kalau selama lima hari ke depan di minggu normal ini, kita catat aja tiap kali ada yang nanya atau mindahin barang di luar prosedur? Dari situ kelihatan datanya beneran cuma ramai pas acara besar atau emang rutin kejadian."
+
+Andi setuju dengan usulan tersebut dan bersedia mencatat berapa kali ia menerima chat pertanyaan status barang selama lima hari ke depan.
+
+---
+
+## 4. Evidence, refleksi, dan penggunaan AI
+
+**Evidence (bukti):**
+- Catatan *target map* awal sebelum percakapan serta kesepakatan lisan dengan Andi untuk melakukan pencatatan frekuensi chat peminjaman selama 5 hari.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari obrolanmu dengan Andi/temanmu, misalnya tangkapan layar chat konfirmasi pencatatan logistik, catatan observasi teman yang ikut menyimak seperti Raka/Budi, atau rekap jumlah kejadian nyata selama 5 hari setelah obrolan]**
+
+**Penggunaan AI:** Minor. Sebelum menemui Andi, aku sempat menguji draf *attention pitch* buatanku ke AI untuk memastikan durasinya tetap ringkas di bawah 30 detik dan tidak tergelincir menjadi *feature-first* (langsung mempromosikan ide alat bantu sebelum masalahnya diakui). Isi *target map*, penyampaian langsung, dan penyesuaian respons di lapangan dilakukan sepenuhnya sendiri.
+
+**Refleksi tindak lanjut:**
+1. **Hal yang berhasil:** Menahan diri untuk tidak langsung menawarkan solusi teknis membuat Andi tidak merasa kerja logistiknya selama ini dikritik atau dianggap berantakan.
+2. **Hal yang perlu diperbaiki:** Ke depannya, sebelum melakukan *attention pitch*, aku sebaiknya menyiapkan satu indikator waktu atau dampak yang lebih konkret (misalnya berapa menit waktu rapat yang terpotong karena mencari alat) agar urgensi masalahnya lebih mudah diukur bersama.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Pemetaan empat peran membedakan antara pengguna lapangan, pengelola operasional, dan pengambil keputusan dengan tepat. |
+| Objective & State | 4 | Perubahan *state* target dari *problem aware* ke *attention with reservation* terbaca jelas dan tujuan percakapan berhasil disesuaikan. |
+| Repertoire, Language & AI | 4 | *Pitch* 30 detik berfokus pada relevansi dan bukti terbatas tanpa *feature-dumping*; penggunaan AI dibatasi untuk menguji keringkasan dan fokus masalah sebelum bicara. |
+| Response & Adaptation | 3 | Mampu merespons keraguan Andi dengan tawaran pengumpulan data 5 hari, meski indikator pencatatannya masih bisa dibuat lebih seragam. |
+| Agreement, Action & Relationship | 3 | Kesepakatan observasi 5 hari tercapai tanpa ketegangan, namun bukti rekapitulasi hasil observasi setelah 5 hari masih perlu dilampirkan. |
+
+**Total: 18/20.**

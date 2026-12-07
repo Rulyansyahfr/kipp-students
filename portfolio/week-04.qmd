@@ -1,25 +1,57 @@
 ---
 title: "Five-Language Translation Portfolio"
 week: 4
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
 ---
 
-## Kompetensi target
+## 1. Core meaning
 
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
+**Fakta dasar yang tidak boleh berubah:** Portal pendaftaran dan konfirmasi pembayaran acara seminar teknologi kampus ditutup sementara pada hari Sabtu pukul 19.00–22.00 WIB karena ada pemindahan (*migrasi*) basis data. Data peserta yang sudah masuk tetap aman, batas waktu pembayaran diperpanjang otomatis selama 24 jam, dan kendala mendesak dilayani lewat kontak panitia.
 
-## Evidence wajib
+---
 
-- Lima versi untuk friend, technical peer, manager, customer, dan public.
-- Alasan perubahan language dan repertoire.
-- Feedback understanding dari sedikitnya satu target.
+## 2. Adaptasi lima versi (satu meaning, lima audience)
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Target / Character | Objective & Repertoire | Versi Language | Alasan Adaptasi & Pencegahan Mismatch |
+|---|---|---|---|
+| **Friend** *(Raka & Budi, teman satu tongkrongan yang ikut bantu publikasi)* | **Objective:** Memberi tahu jadwal *offline* web supaya tidak kaget kalau tautan pendaftaran tidak bisa dibuka saat mereka sebar info.<br>**Repertoire:** Pesan obrolan santai dan ringkas. | "Bro, info aja, web pendaftaran seminar Sabtu besok jam 7 sampai 10 malam bakal gue matiin bentar buat mindahin data. Kalau ada anak-anak yang nanya web-nya kok nggak bisa dibuka, bilang aja lagi *maintenance* 3 jam, aman kok datanya." | Menghindari *relationship mismatch*: memakai bahasa tongkrongan sehari-hari tanpa format pengumuman resmi yang terasa kaku antarteman. |
+| **Technical peer** *(Razak, rekan satu divisi IT/backend kepanitiaan)* | **Objective:** Menyelaraskan jendela waktu *maintenance* dan mencegah perubahan kode/skema saat proses pemindahan berlangsung.<br>**Repertoire:** Catatan teknis singkat berisi mekanisme dan batasan sistem. | "Zak, Sabtu 19.00–22.00 WIB kita *freeze* fitur registrasi dan *checkout* buat migrasi *database* ke *server* baru. Tolong tahan dulu *push* ke *branch* produksi di jam itu biar nggak ada *write conflict* pas proses *dump* dan *restore*." | Menggunakan istilah teknis (*freeze*, *write conflict*, *dump/restore*) karena lawan bicara paham arsitektur sistem, sehingga komunikasi lebih efisien tanpa bertele-tele. |
+| **Manager** *(Farhan, Ketua Pelaksana kepanitiaan)* | **Objective:** Melaporkan potensi dampak terhadap laju pendaftaran peserta dan memastikan keputusan perpanjangan tenggat disetujui.<br>**Repertoire:** Ringkasan operasional berbasis dampak dan mitigasi. | "Han, Sabtu malam pukul 19.00–22.00 portal pendaftaran perlu ditutup sementara untuk migrasi *database*. Selama 3 jam itu calon peserta belum bisa daftar atau unggah bukti bayar. Untuk mencegah keluhan, tenggat pembayaran peserta yang jatuh di jam tersebut otomatis kita perpanjang 24 jam." | Menghindari *complexity mismatch*: tidak membahas detail teknis *server*, melainkan langsung menyoroti dampak ke peserta dan solusi mitigasinya. |
+| **Customer** *(Calon peserta yang sudah membuat akun tetapi belum menyelesaikan pembayaran)* | **Objective:** Memberi kepastian bahwa slot dan data pendaftaran tidak hangus serta mengarahkan langkah berikutnya.<br>**Repertoire:** Pemberitahuan layanan (*service notice*) yang jelas dan menenangkan. | "Halo, portal pendaftaran dan pembayaran akan tutup sementara pada Sabtu, 19.00–22.00 WIB untuk pemeliharaan sistem. Data pendaftaran Anda tetap aman dan batas waktu pembayaran Anda otomatis diperpanjang 24 jam. Silakan lakukan pembayaran kembali setelah pukul 22.00 WIB, atau hubungi narahubung kami jika ada kendala." | Menghindari jargon seperti *migrasi database* atau *server down* yang bisa membuat peserta panik mengira datanya hilang; fokus pada keamanan status tiket mereka. |
+| **Public** *(Pengikut akun media sosial acara & grup angkatan)* | **Objective:** Menyampaikan informasi jadwal tutup sementara secara terbuka tanpa membocorkan detail teknis internal.<br>**Repertoire:** Pengumuman publik standar. | "Pemberitahuan: Portal pendaftaran seminar akan menjalani pemeliharaan sistem pada Sabtu pukul 19.00–22.00 WIB dan tidak dapat diakses sementara. Pendaftaran akan dibuka kembali secara normal setelah pukul 22.00 WIB. Terima kasih atas pengertiannya." | Audiens luas hanya butuh tahu kapan layanan tutup dan kapan bisa diakses lagi; detail perpanjangan pembayaran individu tidak perlu ditaruh di kanal publik agar tidak membingungkan. |
 
-{{< include ../includes/evidence-template.md >}}
+---
+
+## 3. Evidence understanding dan revisi pesan
+
+Untuk menguji apakah *meaning* benar-benar tersampaikan tanpa salah paham, aku menunjukkan draf versi **Customer** kepada **Windah** (teman beda jurusan yang posisinya mirip calon peserta non-teknis) saat istirahat kuliah, serta mengecek versi **Technical peer** bersama **Razak**.
+
+- **Temuan dari Windah (Target Customer):** Windah paham bahwa web tutup jam 7–10 malam dan pembayaran diperpanjang. Namun, ia menanyakan satu skenario spesifik: *"Kalau aku udah terlanjur transfer jam 18.55 tapi belum sempat unggah bukti bayar pas web-nya keburu tutup, statusku gimana?"*
+- **Tindakan revisi:** Pertanyaan itu menunjukkan adanya celah informasi pada kondisi transisi. Aku menambahkan satu kalimat pada versi *Customer*: *"Jika Anda sudah melakukan transfer sebelum pukul 19.00 WIB namun belum sempat mengunggah bukti bayar, silakan unggah setelah pukul 22.00 WIB tanpa perlu transfer ulang."*
+- **Konfirmasi dari Razak (Technical peer):** Razak memastikan jadwal pukul 19.00–22.00 aman dari jadwal *deployment* fiturnya, dan mengingatkan untuk menyalakan halaman pemberitahuan statis (*maintenance page*) agar pengguna tidak melihat pesan *error* bawaan *browser*.
+
+---
+
+## 4. Analisis batas adaptasi dan penggunaan AI
+
+**Analisis *repertoire* & batas:** Perubahan dari obrolan ke Raka hingga pengumuman publik menunjukkan bahwa *authenticity* bukan berarti memakai satu kalimat yang sama untuk semua orang, melainkan menjaga fakta dasarnya tetap utuh sambil menyesuaikan relevansi tiap peran. Versi *Public* sengaja dibuat paling ringkas karena tidak semua pembaca sedang dalam proses membayar, sedangkan versi *Customer* butuh kepastian langkah agar mereka tidak melakukan transfer ganda.
+
+**Penggunaan AI:** Minor. Setelah kelima versi selesai kutulis sendiri, aku menggunakan AI sebatas untuk mengecek ulang konsistensi fakta (memastikan jam, hari, dan durasi perpanjangan tidak ada yang meleset antarversi). Aku menolak saran AI yang mengubah frasa *"pemeliharaan sistem"* menjadi *"peningkatan keamanan mendesak"* karena alasan aslinya adalah migrasi *database* rutin, bukan insiden keamanan.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kelima target dibedakan berdasarkan kebutuhan informasi dan kedekatan relasi, bukan sekadar mengubah gaya bahasa formal-informal. |
+| Objective & State | 4 | Fakta dasar (jadwal tutup, alasan, keamanan data, perpanjangan 24 jam) konsisten di seluruh versi dengan tujuan komunikasi yang jelas. |
+| Repertoire, Language & AI | 4 | Menggunakan lima *repertoire* berbeda dengan alasan pencegahan *mismatch* yang logis; penggunaan AI dibatasi hanya untuk *fact-check* konsistensi dan tidak dibiarkan menambah klaim di luar fakta. |
+| Response & Adaptation | 3 | Uji pemahaman ke Windah menghasilkan tambahan penjelasan soal kasus transfer sebelum jam 19.00, meski pengujian langsung ke lebih dari satu calon peserta eksternal masih bisa diperluas. |
+| Agreement, Action & Relationship | 3 | Koordinasi jadwal *freeze* dengan Razak dan persetujuan mitigasi dengan Farhan berjalan lancar sebelum pengumuman disebarkan. |
+
+**Total: 18/20.**

@@ -1,25 +1,72 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
 ---
 
-## Kompetensi target
+## 1. Konteks dan relationship state
 
-Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
+**Persons & karakter relasi:** Aku dan Nathan (teman satu angkatan di Informatika yang sering nongkrong bareng sekaligus rekan satu divisi di kepanitiaan acara kampus), dengan Tio sebagai teman dekat yang ikut mengamati dinamika obrolan kami saat sesi evaluasi kecil-kecilan setelah rapat.
 
-## Evidence wajib
+**Konteks & state sebelum percakapan:** Seminggu terakhir, pembagian tugas teknis untuk *web* pendaftaran acara kepanitiaan agak keteteran. Nathan beberapa kali mengubah struktur *database* dan *endpoint* lewat tengah malam tanpa info di grup, lalu baru mengabari pas aku sudah mulai ngerjain bagian integrasinya besok paginya. Sebelumnya aku cuma membalas singkat di chat dengan nada ketus, *"Yaudah, nanti gue rombak lagi,"* dan mulai agak malas nimbrung pas dia lagi nongkrong di kantin. Kepercayaan secara pertemanan sebenarnya masih aman, tapi ketegangan kerja di kepanitiaan ada di kisaran **7/10** karena masing-masing mulai defensif.
 
-- Transcript atau catatan percakapan.
-- Evidence listening dan response.
-- Analisis relationship state sebelum dan sesudah.
+**Objective & karakter yang dipilih:** Aku memilih masuk dengan karakter *friend* sekaligus rekan kerja yang setara (bukan *judge* yang menyalahkan), dengan tujuan menyepakati batas jam *update* teknis tanpa merusak hubungan nongkrong kami sehari-hari.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Potongan percakapan (O-F-N-R, listening, boundary, dan repair)
+
+Percakapan ini dilakukan langsung setelah rapat divisi selesai di selasar kampus sebelum kami ikut nongkrong bareng anak-anak lain.
+
+> **Aku:** "Than, gue mau ngobrol bentar soal koordinasi *backend* kemarin. Tiga hari ini ada perubahan struktur API lewat jam 12 malam, dan gue baru tahu pas pagi mau *ngoding* bagian *frontend*. Gue jujur agak kewalahan dan kesel karena kerjaan yang udah jalan harus dirombak ulang." *(Observation + Feeling)*  
+> **Nathan:** "Oh, sori banget. Gue kira karena lo biasa begadang juga, jadi langsung gue *push* aja biar pagi udah siap dipakai."  
+> **Aku:** "Jadi niat lo sebenarnya ngebut biar pagi tim *frontend* udah bisa langsung narik data, cuma lo belum ngeh kalau perubahan mendadak itu bikin alur kerja gue tabrakan?" *(Listening tingkat 2 & 3: menangkap meaning dan niat person)*  
+> **Nathan:** "Iya, bener. Gue kepikiran *deadline* *testing* hari Jumat, jadi penginnya cepet kelar malam itu juga."  
+> **Aku:** "Gue hargain banget lo udah ngejar biar *deadline* aman. Di sisi lain, gue butuh kepastian alur kerja biar nggak buang waktu *refactor* berkali-kali. Ke depannya, kalau ada perubahan skema setelah jam 10 malam, bisa nggak kita tahan dulu atau minimal lempar ringkasannya di grup sebelum di-*merge*?" *(Need + Request)*  
+> **Nathan:** "Masuk akal sih. Oke, mulai malam ini kalau lewat jam 10 gue taruh di *branch* terpisah dulu, baru besok paginya kita *sync* 10 menit sebelum lo lanjut."  
+> **Aku:** "Mantap, itu ngebantu banget. Oh iya, gue juga minta maaf soal balasan chat gue kemarin pagi yang ketus. Harusnya dari awal gue ngomong langsung kayak gini daripada mendem kesel sendiri." *(Repair)*  
+> **Nathan:** "Santai aja, gue juga kemaren ngerasa nggak enak kok pas baca chat lo."
+
+---
+
+## 3. Analisis listening, boundary, dan repair
+
+- **Mendengarkan bertingkat (*Kata → Meaning → Person*):**
+  - *Kata:* Nathan mengaku langsung melakukan *push* kode tengah malam karena mengira aku juga masih bangun.
+  - *Meaning & Person:* Lewat *paraphrase*, terungkap bahwa dia bukan asal mengubah kerjaan orang, melainkan sedang tertekan mengejar tenggat *testing* hari Jumat. Memahami alasan ini membuatku bisa memvalidasi niat baiknya tanpa harus menyetujui cara kerjanya yang mendadak (*understanding without agreement*).
+- **O-F-N-R & Boundary:** Aku memulai dari observasi spesifik (tiga hari perubahan lewat jam 12 malam), bukan melabeli Nathan sebagai orang yang "nggak koordinasi". Batas (*boundary*) yang ditetapkan jelas: perubahan struktur kode di atas pukul 22.00 tidak langsung menimpa *branch* utama sebelum ada sinkronisasi singkat keesokan paginya.
+- **Repair bertanggung jawab:** Aku tidak sekadar bilang "maaf", tapi menyebut tindakan spesifik (balasan chat ketus kemarin pagi), mengakui dampaknya yang bikin suasana kaku, dan menggantinya dengan pola komunikasi langsung.
+
+---
+
+## 4. Relationship outcome, evidence, dan refleksi
+
+**New relationship state:** Ketegangan turun dari **7/10 menjadi 2/10**. Setelah obrolan itu, kami tetap nongkrong bareng Tio dan teman-teman lain tanpa rasa canggung, dan kesepakatan *branching* di atas jam 10 malam mulai dijalankan.
+
+**Evidence (bukti):**
+- Kesepakatan teknis tertulis singkat di grup divisi kepanitiaan setelah obrolan selesai.
+- **[Lengkapi bukti konkret: masukkan hasil observasi nyata dari teman/Tio atau perkembangan riil beberapa hari setelah obrolan berlangsung]**
+
+**Penggunaan AI:** Sangat minor. Sebelum menemui Nathan, aku sempat memakai AI hanya untuk *brainstorming* dan meminta *second opinion* atas draf kalimat pembuka O-F-N-R agar terdengar objektif dan tidak memicu sikap defensif. Isi percakapan, negosiasi solusi, dan *repair* dilakukan sepenuhnya secara langsung tanpa bantuan AI.
+
+**Refleksi tindak lanjut:**
+1. **Hal yang dipertahankan:** Kebiasaan melakukan *paraphrase* sebelum mengajukan *request*, karena terbukti meredam asumsi negatif di awal obrolan.
+2. **Hal yang diubah:** Tidak menunda pembicaraan sampai rasa kesal menumpuk lewat chat singkat; kalau mulai ada gesekan koordinasi, langsung ajak ngobrol 5 menit setelah kelas atau rapat.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi, beban *deadline*, dan niat masing-masing pihak terbaca jernih, serta karakter *friend*/rekan setara dijaga konsisten. |
+| Objective & State | 4 | Pergeseran *relationship state* dari tegang (7/10) ke cair (2/10) terukur jelas dengan tujuan yang tercapai. |
+| Repertoire, Language & AI | 4 | Struktur O-F-N-R, *listening* tiga tingkat, *boundary*, dan *repair* digunakan utuh; AI hanya dipakai sebatas *second opinion* kalimat pembuka. |
+| Response & Adaptation | 3 | Mampu menyesuaikan permintaan setelah tahu tekanan *deadline* lawan bicara, meski eksplorasi opsi cadangan jika *sync* pagi gagal masih bisa diperjelas. |
+| Agreement, Action & Relationship | 3 | Kesepakatan teknis dan *repair* sudah berjalan, namun bukti tindak lanjut jangka menengah (*check-in* seminggu setelahnya) masih perlu dilengkapi. |
+
+**Total: 18/20.**

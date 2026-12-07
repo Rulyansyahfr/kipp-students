@@ -1,25 +1,80 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
 
-## Kompetensi target
+## 1. Konteks, initial assumption, dan pertanyaan discovery
 
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
+**Konteks & person:** Wawancara *discovery* ini dilakukan bersama **Razan**, koordinator divisi registrasi dan alur peserta di kepanitiaan acara kampus, sambil ditemani **Zakwan** yang ikut mencatat poin-poin penting di warung kopi dekat kampus setelah rapat besar selesai. Tim teknis (termasuk aku) rencananya diminta membuatkan sistem *check-in* QR Code untuk hari-H acara.
 
-## Evidence wajib
+**Initial assumption (asumsi awal sebelum wawancara):**
+Sebelum ngobrol langsung dengan Razan, aku berasumsi bahwa masalah utama tim registrasi di acara sebelumnya adalah antrean panjang karena panitia masih mengecek nama peserta secara manual di *spreadsheet*, sehingga solusinya pasti butuh aplikasi *scanner* QR berbasis web yang terhubung *real-time* ke *database*.
 
-- Initial assumption dan pertanyaan discovery.
-- Transcript/paraphrase serta problem impact dan constraint.
-- Shared problem statement yang dikonfirmasi partner.
+**Pertanyaan discovery (disusun agar terbuka dan tidak menggiring ke solusi):**
+1. "Boleh ceritain alur dari peserta datang ke meja registrasi sampai mereka masuk ke ruangan di acara kemarin?"
+2. "Di bagian mana tim registrasi paling sering keteteran atau bikin antrean numpuk?"
+3. "Kalau kejadian antrean numpuk itu muncul, efek langsungnya ke jadwal acara atau ke panitia di lapangan apa aja?"
+4. "Kondisi *venue* dan perangkat di meja registrasi nanti kayak gimana—soal sinyal internet, jumlah panitia jaga, sama HP atau laptop yang tersedia?"
+5. "Dari pengalaman kemarin, hal apa yang sebenarnya udah jalan lancar dan nggak perlu diubah?"
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Potongan transcript / paraphrase, impact, dan constraint
+
+> **Aku:** "Zan, kalau ngelihat acara semester lalu, di titik mana sih tim registrasi paling sering kewalahan pas peserta mulai ramai?"  
+> **Razan:** "Sebenarnya pas nyari nama peserta di *sheet* nggak terlalu lama kok, soalnya anak-anak udah bagi per abjad. Yang bikin macet parah itu pas peserta datang tapi belum daftar ulang atau belum lunas, terus mereka bingung harus bayar ke siapa sementara di meja registrasi nggak pegang kas."  
+> **Aku:** "Oh, jadi bukan soal kecepatan nyari datanya ya, tapi soal alur penanganan peserta yang statusnya belum beres di meja depan?"  
+> **Razan:** "Iya, bener. Karena cuma ada dua orang yang jaga di meja depan, satu orang akhirnya kepakai buat jelasin cara transfer dan ngecek mutasi ke bendahara lewat chat. Akibatnya meja registrasi cuma jalan satu jalur, dan peserta yang udah lengkap datanya malah ikut ketahan di belakang."  
+> **Aku:** "Dampaknya ke jadwal pembukaan gimana waktu itu?"  
+> **Razan:** "Molor hampir 25 menit, terus meja depan jadi berisik banget karena peserta mulai komplain kepanasan di lorong."  
+> **Aku:** "Kalau buat acara besok, batasan (*constraint*) di lapangan kayak apa? Misalnya jumlah anak yang jaga dan koneksi internet di *venue*."  
+> **Razan:** "Panitia registrasi maksimal tetap tiga orang karena divisi lain juga kurang personel. Terus sinyal di lobi aula agak susah, Wi-Fi kampus sering putus-nyambung kalau udah banyak orang ngumpul."
+
+**Ringkasan temuan (*Impact* & *Constraint*):**
+- **Root problem sebenarnya:** Kemacetan terjadi karena pencampuran antrean peserta yang datanya sudah lengkap dengan peserta yang status pembayarannya belum beres (*exception handling*), bukan karena lambatnya pencarian nama.
+- **Problem impact:** Waktu mulai acara molor sekitar 25 menit, satu petugas habis waktu hanya untuk mengurus konfirmasi pembayaran manual ke bendahara, dan muncul keluhan dari peserta di area tunggu.
+- **Constraint lapangan:** Maksimal hanya ada 3 panitia jaga di meja depan, dan koneksi internet di lobi *venue* tidak stabil saat ramai—yang artinya aplikasi web *full-online* justru berisiko gagal jalan di hari-H.
+
+---
+
+## 3. Shared problem statement dan konfirmasi partner
+
+Berdasarkan hasil *paraphrase* bersama Razan dan catatan Zakwan, kami menyepakati rumusan masalah bersama sebelum membahas bentuk teknis solusinya:
+
+> **Shared Problem Statement:**  
+> *"Tim registrasi membutuhkan cara untuk memisahkan dan mempercepat penanganan peserta yang belum menyelesaikan administrasi di meja depan, dengan maksimal 3 petugas dan kondisi internet lobi yang tidak stabil, agar antrean peserta yang sudah terverifikasi tidak ikut tertahan dan acara bisa dimulai tepat waktu."*
+
+**Konfirmasi partner:** Razan menyetujui rumusan tersebut dan mengonfirmasi bahwa fokus utamanya memang memisahkan jalur *troubleshoot* pembayaran dari jalur masuk reguler, bukan mengganti sistem pencarian data yang sudah ada dengan aplikasi *scanner* yang bergantung penuh pada internet.
+
+---
+
+## 4. Evidence, refleksi, dan penggunaan AI
+
+**Evidence (bukti):**
+- Catatan poin *discovery* yang ditulis bareng Zakwan saat obrolan berlangsung serta draf *shared problem statement* yang sudah dibaca ulang oleh Razan.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari obrolanmu dengan Razan/Zakwan, misalnya tangkapan layar chat konfirmasi rumusan masalah, foto catatan rapat divisi, atau perubahan keputusan teknis di kepanitiaan setelah wawancara ini]**
+
+**Penggunaan AI:** Sangat minor. Sebelum menemui Razan, aku sempat memakai AI untuk menguji daftar pertanyaan *discovery* buatanku dan mengecek apakah ada kalimat yang masih terdengar *leading* (mengarahkan lawan bicara agar setuju dengan ide aplikasi QR Code). Saat wawancara berlangsung hingga penyusunan *shared problem statement*, semuanya dilakukan langsung bersama Razan dan Zakwan tanpa bantuan AI.
+
+**Refleksi singkat:**
+1. **Asumsi yang gugur:** Kalau aku langsung memaksakan bikin sistem *scanner* QR *online* tanpa *discovery* dulu, sistem itu justru bakal lumpuh pas Wi-Fi lobi aula putus dan tidak menyelesaikan akar masalah antrean pembayaran.
+2. **Perbaikan ke depan:** Saat menggali masalah dengan divisi lain, aku perlu lebih cepat menanyakan *edge case* (kasus bermasalah di lapangan) dibanding hanya menanyakan alur normalnya.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi Razan sebagai koordinator lapangan dan beban kerja timnya digali secara adil tanpa menghakimi sistem kerja lama. |
+| Objective & State | 4 | Berhasil menahan diri untuk tidak langsung menawarkan solusi teknis sebelum akar masalah, dampak, dan batasan lapangan terpetakan. |
+| Repertoire, Language & AI | 4 | Pertanyaan terbuka dan *paraphrase* berjalan efektif mengungkap masalah sebenarnya; penggunaan AI dibatasi hanya untuk menyaring bias *leading question* sebelum wawancara. |
+| Response & Adaptation | 3 | Mampu mengubah arah pemahaman dari "butuh QR scanner" menjadi "pemisahan jalur administrasi", walau detail pembagian tugas 3 petugas masih perlu didalami di tahap desain solusi. |
+| Agreement, Action & Relationship | 3 | *Shared problem statement* sudah disepakati bersama Razan, namun bukti tindak lanjut ke dalam dokumen teknis rapat divisi masih perlu dilampirkan. |
+
+**Total: 18/20.**

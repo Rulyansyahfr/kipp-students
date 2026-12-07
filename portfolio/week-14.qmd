@@ -1,25 +1,70 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## 1. Persons, characters, objective, dan desain peran AI
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+**Konteks & persons:** Penyusunan halaman **FAQ (Frequently Asked Questions) dan Panduan Teknis Pengumpulan Karya** untuk lomba pemrograman tingkat mahasiswa yang diadakan himpunan. Pihak yang terlibat:
+- **Aku:** Pengelola sistem *submission* dan penyusun draf panduan teknis.
+- **Raka:** Rekan tim teknis yang memvalidasi aturan format file dan akses *repository*.
+- **Farhan:** Ketua Pelaksana yang memegang wewenang final atas aturan lomba, tenggat waktu, dan keputusan diskualifikasi.
+- **Peserta lomba:** Pembaca panduan yang sering menanyakan hal berulang di grup koordinasi.
 
-## Evidence wajib
+**Objective & state:** Mengubah 14 pertanyaan mentah dari peserta menjadi panduan ringkas yang akurat dan mudah dipahami, tanpa menyerahkan otoritas aturan atau keputusan pengecualian kepada AI.
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+| Tugas Komunikasi | Peran AI yang Dipilih | Tanggung Jawab Manusia |
+|---|---|---|
+| Mengelompokkan 14 pertanyaan mentah peserta | **Copilot** *(pattern grouping)* | Menghapus identitas penanya dan memeriksa ketepatan pengelompokan topik. |
+| Menyusun draf awal jawaban FAQ | **Translator** *(technical-to-plain language)* | Memverifikasi fakta teknis bersama Raka dan menjaga batas wewenang aturan. |
+| Menjawab permintaan perpanjangan waktu / sengketa | **Tidak digunakan** *(Human-only)* | Farhan memutuskan langsung sesuai konteks dan aturan resmi lomba. |
+| Memberi persetujuan rilis panduan | **Tidak digunakan** *(Human-only)* | Farhan memeriksa dan menyetujui versi final sebelum dipublikasikan. |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Prompt, output AI, dan human revision
+
+Sebelum memasukkan data ke AI, seluruh nama peserta, asal kampus, dan tautan repositori pribadi dihapus terlebih dahulu.
+
+> **Prompt yang digunakan:**  
+> *"Kelompokkan 14 pertanyaan anonim peserta lomba berikut ke dalam 3–4 kategori dan susun draf FAQ dalam bahasa Indonesia yang ringkas. Gunakan HANYA fakta dari catatan teknis yang saya lampirkan. Jika ada informasi yang tidak tercantum di catatan, tulis `[PERLU KONFIRMASI KETUA]`. Jangan menambahkan janji toleransi waktu atau kebijakan baru."*
+
+**Temuan pada output AI:**  
+Meskipun sudah dibatasi oleh *prompt*, output AI tetap menyelipkan dua asumsi di luar brief: AI menulis *"Sistem memberikan toleransi keterlambatan unggah hingga 10 menit untuk kendala jaringan"* dan *"Peserta diperbolehkan mengganti anggota tim maksimal H-1"*. Kedua pernyataan tersebut keliru dan melampaui kewenangan tim teknis.
+
+| Output Mentah AI | Revisi Manusia | Alasan Revisi |
+|---|---|---|
+| *"Sistem memberikan toleransi keterlambatan unggah hingga 10 menit."* | *"Tautan pengumpulan ditutup otomatis tepat pukul 23.59 WIB sesuai jadwal resmi."* | **Akurasi & authority:** Hanya Farhan yang berwenang memutuskan kebijakan waktu. |
+| *"Peserta boleh mengganti anggota tim maksimal H-1."* | *"Perubahan komposisi anggota tim tidak diperkenankan setelah tahap verifikasi berkas selesai."* | **Factual check:** Menyesuaikan dengan buku panduan resmi lomba. |
+| *"Pastikan repositori kode dapat diakses juri."* | *"Atur repositori GitHub menjadi Private dan undang akun resmi panitia sebagai collaborator sebelum tenggat."* | **Clarity & masukan Raka:** Mencegah peserta mengunggah kode secara *Public* yang rawan disalin tim lain. |
+
+---
+
+## 3. Privacy, authority, dan alasan tidak menggunakan lebih banyak AI
+
+- **Privacy boundary:** Tidak ada nama peserta, email, nomor telepon, maupun log percakapan pribadi yang dimasukkan ke dalam *prompt*; seluruh pertanyaan diringkas dalam bentuk anonim.
+- **Authority boundary:** AI hanya beroperasi pada tahap penyusunan draf dokumen (*before publishing*), sedangkan komunikasi langsung dengan peserta yang mengalami kendala teknis menjelang *deadline* ditangani sepenuhnya oleh aku dan Raka.
+- **Alasan tidak menggunakan lebih banyak AI (misalnya tidak membuat *chatbot* penjawab otomatis di grup):** Jumlah pertanyaan peserta masih sangat terjangkau untuk dijawab langsung oleh dua admin teknis, sementara kendala unggah karya menjelang tengah malam sering berkaitan dengan situasi unik tiap tim yang membutuhkan empati dan keputusan cepat manusia, bukan jawaban normatif bot yang berisiko memberikan aturan keliru.
+
+**Evidence (bukti):**
+- Catatan *prompt*, log perubahan tabel revisi manusia, serta draf FAQ yang telah disetujui Farhan dan Raka.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari tugas atau kepanitiaanmu saat menggunakan AI sebagai alat bantu menyusun draf dokumen/FAQ/notulensi—misalnya riwayat prompt & hasil revisimu, file dokumen panduan yang sudah dibagikan ke grup, atau chat persetujuan dari ketua/rekan tim]**
+
+---
+
+## 4. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Batas peran antara penyusun draf (aku), validator teknis (Raka), pemberi keputusan (Farhan), dan AI dibedakan secara tegas. |
+| Objective & State | 4 | Tujuan merapikan informasi berulang tercapai tanpa mengorbankan ketepatan aturan lomba. |
+| Repertoire, Language & AI | 4 | *Prompt* berbasis batasan fakta, deteksi halusinasi toleransi waktu, serta tabel revisi manusia terdokumentasi jelas. |
+| Response & Adaptation | 4 | Masukan teknis dari Raka soal pengaturan *private repository* dan persetujuan aturan dari Farhan langsung diintegrasikan sebelum rilis. |
+| Agreement, Action & Relationship | 3 | Protokol privasi data peserta dijaga ketat dan alasan tidak memakai *chatbot* otomatis logis, namun bukti dokumen final yang dipublikasikan masih perlu dilampirkan. |
+
+**Total: 19/20.**

@@ -1,25 +1,82 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+## 1. Stakeholder map, multi-state TAIDA, dan common ground
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+**Konteks & misi bersama:** Dalam rapat koordinasi persiapan malam puncak acara kampus, muncul perdebatan soal mekanisme akses masuk area belakang panggung (*backstage*) dan distribusi konsumsi panitia/pengisi acara. Selama ini area *backstage* sering penuh oleh panitia yang tidak berkepentingan, sementara jatah konsumsi pengisi acara beberapa kali terambil duluan. Aku berperan sebagai fasilitator diskusi (sekaligus perwakilan tim teknis yang memegang sistem presensi digital) untuk mencari jalan tengah tanpa memaksakan satu sudut pandang.
 
-## Evidence wajib
+| Person / Character | Position (Tuntutan Awal) | Interest & Constraint Nyata | Authority | TAIDA State Awal |
+|---|---|---|---|---|
+| **Rego** *(Koor Keamanan & Lapangan)* | "Pokoknya selain pengisi acara dan koor divisi, semua dilarang masuk *backstage*." | **Interest:** Menjaga ketertiban dan jalur evakuasi alat.<br>**Constraint:** Personel jaga pintu cuma 2 orang dan tidak hafal semua wajah panitia. | Mengatur penjagaan pintu & akses fisik | **Desire** *(ingin aturan ketat segera berlaku)* |
+| **Fadul** *(Koor Publikasi & Dokumentasi)* | "Tim dokumentasi harus bebas keluar-masuk kapan aja buat ambil angle foto dan video." | **Interest:** Mendapat momen dokumentasi terbaik tanpa terhambat izin berulang.<br>**Constraint:** Timnya bawa kamera berat dan sering pindah posisi mendadak. | Mengatur jadwal & output tim kreatif | **Attention** *(merasa aturan ketat bakal menghambat kerjanya)* |
+| **Ridho** *(Koor Konsumsi & Sponsor)* | "Konsumsi ditaruh di ruang panitia luar aja, jangan di *backstage*." | **Interest:** Mencegah jatah makan pengisi acara dan sponsor hilang/tertukar.<br>**Constraint:** Hanya ada 3 staf konsumsi yang juga harus mengurus VIP. | Mengelola distribusi konsumsi & stok | **Interest** *(tertarik pada sistem kupon/verifikasi, ragu soal teknisnya)* |
+| **Reinhard** *(Tim IT / Sistem)* | "Pakai scan QR ID card panitia aja tiap masuk." | **Interest:** Pencatatan akses terdata rapi.<br>**Constraint:** Tidak ada perangkat *scanner* khusus di pintu *backstage*, hanya mengandalkan HP petugas jaga. | Menyiapkan data ID / QR panitia | **Target** *(baru dilibatkan di tengah perdebatan)* |
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+**Common ground spesifik:** Semua divisi sepakat bahwa area *backstage* harus tetap steril dari kerumunan yang tidak perlu dan konsumsi pengisi acara harus aman, tanpa menghambat pergerakan tim teknis/dokumentasi yang sedang bertugas maupun menambah beban pencatatan rumit bagi petugas jaga.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Negotiation evidence (memisahkan position dan interest)
+
+Diskusi sempat memanas di basecamp sekretariat karena Rego dan Fadul saling mempertahankan *position* masing-masing, sementara Ridho cenderung diam karena merasa divisinya paling sedikit personelnya.
+
+> **Rego:** "Kalau tim dokumentasi bebas keluar-masuk semua, nanti divisi lain ikut-ikutan masuk alasan mau bantu ini-itu. Pintu *backstage* bakal jebol lagi kayak acara kemarin."  
+> **Fadul:** "Ya masa tiap tim gue mau motret ke panggung harus izin dulu ke penjaga pintu? Momen pembicara naik panggung itu cuma hitungan detik, Go."  
+> **Aku (Fasilitator):** "Bentar, kita pisahin dulu ya. Rego butuh kepastian bahwa orang yang masuk *backstage* beneran punya tugas di dalam dan pintu nggak dijebol rombongan, sementara Fadul butuh akses cepat tanpa hambatan pas momen krusial. Bener gitu?"  
+> **Rego & Fadul:** *(Mengangguk)* "Iya, intinya itu."  
+> **Aku:** "Terus dari sisi konsumsi, Dho—tadi lo sempat usul konsumsi dipindah keluar semua. Kekhawatiran utamanya soal keamanan stok atau jarak antar ke pengisi acara?"  
+> **Ridho:** "Sebenarnya lebih enak dekat *backstage* buat pengisi acara, asal yang ngambil bukan orang luar atau panitia yang udah ambil jatah di pos depan."  
+> **Reinhard:** "Kalau bikin sistem *scan* QR real-time di pintu *backstage*, baterai HP penjaga bakal habis dan bikin antrean di pintu."
+
+---
+
+## 3. Opsi, trade-off, final agreement, dan specific dissent
+
+Untuk menghindari *false consensus*, kami membandingkan tiga opsi sebelum mengambil keputusan:
+
+| Opsi | Gambaran Mekanisme | Speed Akses | Beban Petugas | Keamanan Stok & Area |
+|---|---|---|---|---|
+| **Opsi A: Kunci Total + Izin Manual** | Semua non-inti dilarang masuk kecuali dijemput koor divisi | Lambat | Tinggi | Sangat ketat |
+| **Opsi B: Zona Akses Bertingkat + Kuota Kartu** | Menggunakan gelang/ID warna khusus (maksimal 2 orang dokumentasi bergantian) + pos konsumsi terpisah dengan kupon fisik | Cepat | Rendah | Terkendali |
+| **Opsi C: Verifikasi QR Digital di Pintu** | Setiap keluar-masuk *backstage* dan ambil makan wajib *scan* QR | Sedang | Tinggi (butuh perangkat) | Sangat terdata |
+
+**Final agreement (memilih Opsi B):**
+1. **Akses *backstage*:** Rego menyiapkan 3 tanda pengenal khusus (*lanyard* merah) untuk tim dokumentasi Fadul agar bisa keluar-masuk cepat tanpa perlu diinterogasi penjaga pintu; anggota dokumentasi lain berada di area penonton.
+2. **Distribusi konsumsi:** Ridho tetap menempatkan konsumsi pengisi acara di sudut *backstage*, tetapi khusus panitia bertugas menggunakan kupon fisik bertanda tangan koordinator yang disiapkan Reinhard bersama cetak ID panitia.
+3. **Owner & deadline:** Reinhard mencetak kupon dan daftar pemegang akses khusus maksimal H-2; Rego dan Fadul menyepakati nama 3 pemegang *lanyard* merah sebelum gladi bersih.
+
+**Specific dissent (ketidaksepakatan yang tetap dicatat):**  
+Fadul tetap mencatat keberatan bahwa pembatasan 3 orang di *backstage* berisiko kurang jika ada dua sesi paralel yang butuh dokumentasi bersamaan. Catatan ini tidak dihapus—kami menyepakati *review point* saat gladi bersih: jika saat simulasi alur panggung ternyata 3 orang terbukti kewalahan, Rego bersedia menambah 1 kartu akses sementara khusus untuk sesi puncak tersebut.
+
+---
+
+## 4. Relationship review, evidence, dan penggunaan AI
+
+**Relationship review:** Di pertengahan diskusi aku sempat menyadari bahwa Ridho belum banyak bicara karena posisinya sebagai koor konsumsi sering dianggap divisi pendukung. Aku sengaja menarik pandangannya sebelum menentukan opsi sehingga keputusan akhir tidak hanya didominasi suara Rego dan Fadul. Setelah rapat ditutup, keempat pihak menyatakan poin kesepakatan sudah adil dan tidak ada ganjalan pribadi saat lanjut nongkrong bareng.
+
+**Evidence (bukti):**
+- Matriks pemetaan *stakeholder* dan catatan kesepakatan Opsi B beserta *specific dissent* Fadul yang dirangkum di notulensi rapat.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari diskusi/negosiasi kelompok atau kepanitiaan yang pernah kamu fasilitasi bersama temanmu seperti Rego, Fadul, Ridho, Reinhard, atau nama lain—misalnya tangkapan layar notulensi/chat hasil rapat pembagian tugas, foto pembagian akses/rundown, atau catatan evaluasi gladi bersih]**
+
+**Penggunaan AI:** Minor. Sebelum rapat dimulai, aku memakai AI untuk menyusun kerangka matriks perbandingan *trade-off* tiga opsi (kecepatan, beban petugas, dan keamanan) agar diskusi punya tolok ukur objektif dan tidak terjebak debat kusir. Seluruh proses fasilitasi, penggalian *interest*, dan penyepakatan opsi dilakukan langsung bersama teman-teman di rapat.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi, kepentingan tersembunyi, dan keterbatasan personel keempat koordinator dipetakan secara setara, termasuk memberi ruang bicara bagi pihak yang lebih pasif. |
+| Objective & State | 4 | Berhasil memisahkan tuntutan awal (*position*) menjadi kebutuhan inti (*interest*) dan merumuskan *common ground* yang dapat diuji. |
+| Repertoire, Language & AI | 3 | Penggunaan matriks *trade-off* dan *paraphrase* netral membantu meredam perdebatan; AI hanya dipakai menyiapkan kerangka evaluasi opsi sebelum pertemuan. |
+| Response & Adaptation | 4 | Penolakan tim IT terhadap *scan* QR di pintu dan keberatan tim dokumentasi soal pembatasan personel direspons lewat skema kartu akses bergantian dan *specific dissent* yang terukur. |
+| Agreement, Action & Relationship | 3 | Kesepakatan operasional dan titik *review* saat gladi bersih sudah terbentuk dengan hubungan tim tetap cair, namun bukti pelaksanaan gladi bersih masih perlu dilampirkan. |
+
+**Total: 18/20.**

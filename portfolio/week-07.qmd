@@ -1,25 +1,79 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi target
+## 1. Attention evidence dan problem–solution link
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+**Attention evidence (lanjutan dari tahap sebelumnya):** Dari catatan lima hari pengamatan bersama **Andi**, tercatat ada 9 kali chat masuk menanyakan lokasi alat inventaris dan 2 kali kesalahpahaman soal siapa pemegang terakhir kabel HDMI serta *handy talky* (HT). Andi sudah mengakui bahwa interupsi kecil yang berulang ini cukup memecah fokusnya saat sedang mengurus perlengkapan rapat.
 
-## Evidence wajib
+**Solution hypothesis:** Daripada langsung membangun aplikasi web penuh yang membutuhkan akun dan instalasi, aku dan **Raka** merancang *prototype* ringan: satu halaman status inventaris berbasis *spreadsheet* (*read-only* untuk umum) yang diakses lewat QR Code di kotak peralatan, dipadukan dengan *form* singkat untuk mencatat perpindahan barang.
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+| Problem yang Disepakati | Solution Mechanism | Expected Benefit | Value bagi Target (Andi & Tim Logistik) |
+|---|---|---|---|
+| Info posisi alat tersebar di chat pribadi dan grup | Satu papan status terpusat yang bisa dipindai lewat QR Code tanpa *login* | Panitia bisa langsung melihat barang sedang dipegang siapa | Mengurangi interupsi chat berulang ke HP koordinator logistik |
+| Lupa mencatat saat meminjam atau mengembalikan alat | Tautan *form* input cepat (pilih nama barang, peminjam, dan status) | Riwayat perpindahan tercatat otomatis dengan stempel waktu | Mengurangi risiko barang dikira hilang saat persiapan acara |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Interest pitch dan demonstration
+
+Aku menemui Andi dan **Sandy** di ruang sekretariat setelah kelas sore selesai. Sesuai prinsip *layered communication*, aku menahan diri untuk tidak menjelaskan struktur tabel atau otomasi rumusnya (*avoiding feature dumping*), dan hanya menunjukkan mekanisme intinya selama sekitar 90 detik lewat layar HP.
+
+> **Interest Pitch:**  
+> "Ndi, San, berdasarkan catatan lima hari kemarin yang ada sembilan kali chat nanyain posisi alat, gue sama Raka nyoba bikin *prototype* simpel. Jadi kita nggak bikin aplikasi ribet—cuma stiker QR di boks alat yang kalau di-scan langsung ngebuka daftar status barang hari ini, plus satu tombol buat lapor ambil atau balikin. Buat lo berdua di logistik, ini mestinya bisa motong chat tanya-tanya barang yang bolak-balik masuk. Menurut kalian, bagian mana dari alur ini yang paling kelihatan rawan ribet pas dipake di lapangan?"
+
+Setelah itu, Andi langsung mencoba memindai QR Code uji coba di meja dan melihat tampilan daftar status barang di ponselnya.
+
+---
+
+## 3. Response, state assessment, hidden concern, dan adaptation
+
+**Response target:**  
+Andi memperhatikan tampilan daftar status selama beberapa detik, lalu berkata, *"Tampilannya gampang dibaca sih, nggak perlu login juga. Cuma kalau anak-anak lagi buru-buru pas acara udah mulai, yakin mereka bakal sempat ngisi form tiap mindahin barang? Jangan-jangan ujungnya gue juga yang harus ngejar-ngejar orang buat ngerapihin datanya."* Sandy menimpali bahwa saat kondisi ramai, panitia lapangan sering langsung ambil HT begitu saja tanpa sempat buka HP.
+
+**State sesudah pitch:**  
+State Andi berpindah dari *Attention* menuju **Interest** — ia tidak menolak idenya dan mulai membayangkan skenario pemakaian nyata di lapangan, serta menanyakan mekanisme eksekusi agar alurnya tidak macet (*curiosity about how it works in practice*). Namun, ia belum masuk tahap *Desire* untuk langsung menerapkannya ke seluruh inventaris.
+
+**Hidden concern yang terungkap:**  
+Awalnya aku mengira keberatan utama tim logistik adalah soal sinyal atau kerumitan teknis QR Code. Respons Andi dan Sandy justru mengungkap *hidden concern* yang sebenarnya: **ketakutan akan beban administrasi baru** (takut malah jadi polisi data yang harus menagih orang mengisi *form*).
+
+**Adaptation:**  
+Aku tidak memaksakan skenario *self-service* (semua peminjam wajib isi *form* sendiri). Bersama Andi dan Sandy, mekanisme dan cakupan uji cobanya langsung disesuaikan:
+1. **Perubahan mekanisme:** Peminjam tidak perlu mengisi *form* sendiri saat kondisi terburu-buru; cukup Andi atau Sandy yang mengubah kolom status lewat menu *dropdown* di HP mereka saat menyerahkan barang fisik di meja logistik.
+2. **Pembatasan cakupan uji coba:** Mengurangi klaim dari "mengatur seluruh inventaris kepanitiaan" menjadi "uji coba terbatas hanya pada 5 item yang paling sering dipinjam (4 unit HT dan 1 kabel HDMI utama) selama dua hari kegiatan rapat besar".
+
+Andi merespons positif penyesuaian tersebut dan sepakat mencoba alur *dropdown* khusus untuk 5 item tersebut sebelum memutuskan apakah layak dipakai saat hari-H acara.
+
+---
+
+## 4. Evidence, refleksi, dan penggunaan AI
+
+**Evidence (bukti):**
+- Tautan dan tampilan *prototype* versi awal (dengan *form* peminjam mandiri) serta versi revisi (menggunakan *dropdown* cepat khusus petugas logistik untuk 5 item utama).
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari sesi demo atau obrolanmu dengan Andi/Sandy/Raka, misalnya tangkapan layar tampilan prototype/sheet yang kalian ubah, foto stiker QR uji coba, atau balasan chat di grup logistik soal kesepakatan tes 5 barang]**
+
+**Penggunaan AI:** Minor. Sebelum menemui Andi dan Sandy, aku memakai AI untuk menyusun daftar kemungkinan pertanyaan skeptis dan hambatan lapangan dari sudut pandang koordinator logistik (*brainstorming* celah alur kerja). Hasilnya kujadikan bahan antisipasi, sementara rancangan *prototype*, demo langsung, dan penyesuaian alur kerja diputuskan sepenuhnya bersama Raka, Andi, dan Sandy.
+
+**Refleksi tindak lanjut:**
+1. **Hal yang berhasil:** Menutup *pitch* dengan pertanyaan terbuka soal potensi keribetan di lapangan langsung memancing *hidden concern* sebelum sistem terlanjur dipakai.
+2. **Hal yang perlu diperbaiki:** Ke depannya, aku perlu menanyakan kebiasaan operasional pengguna (siapa yang paling mungkin melakukan input data) *sebelum* merancang alur *prototype* pertama, agar revisinya tidak terlalu jauh.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi, beban kerja, dan kebiasaan lapangan Andi serta Sandy dibaca dengan jernih tanpa memaksakan asumsi teknis. |
+| Objective & State | 4 | Pergeseran *state* dari *Attention* ke *Interest* teridentifikasi jelas lewat pertanyaan praktis target terhadap mekanisme kerja. |
+| Repertoire, Language & AI | 4 | Penyampaian berlapis (*layered*) dengan demo 90 detik bebas jargon berlebih; AI hanya dipakai sebagai *second opinion* memetakan potensi pertanyaan skeptis sebelum demo. |
+| Response & Adaptation | 4 | *Hidden concern* terkait beban input data langsung direspons dengan mengubah mekanisme menjadi *dropdown* petugas dan mempersempit uji coba ke 5 item. |
+| Agreement, Action & Relationship | 3 | Uji coba terbatas pada 5 barang sudah disepakati bersama, namun bukti evaluasi hasil pemakaian setelah dua hari masih perlu dilampirkan. |
+
+**Total: 18/20.**

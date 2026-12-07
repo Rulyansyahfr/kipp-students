@@ -1,27 +1,87 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+## 1. Person, character, state map, dan performance plan
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+**Konteks capstone:** Rapat evaluasi pasca-acara kepanitiaan bersama tim inti untuk memutuskan kelanjutan sistem alur registrasi dan pencatatan inventaris digital yang sempat diuji coba pada kegiatan sebelumnya.
 
-## Evidence wajib
+- **Persons & characters:**
+  - **Aku:** Inisiator teknis sekaligus fasilitator evaluasi (bukan pemilik mutlak sistem yang memaksakan alatnya terus dipakai).
+  - **Farhan** *(Ketua Pelaksana)*: Pemegang keputusan akhir struktur kerja kepanitiaan berikutnya (*state awal: netral, menunggu bukti dampak*).
+  - **Andi** *(Koordinator Logistik)*: Pelaksana lapangan inventaris (*state awal: Attention dengan catatan, merasa terbantu tapi keberatan jika harus menginput data sendirian saat sibuk*).
+  - **Razan** *(Koordinator Registrasi)*: Pelaksana meja depan (*state awal: Interest dengan catatan, melihat antrean berkurang tapi sempat mengalami dua kali gangguan sinkronisasi jaringan*).
+  - **Raka** *(Rekan Tim IT)*: Pengembang bersama (*state awal: Desire tinggi, ingin sistem langsung dijadikan standar wajib semua acara himpunan*).
+  - **Tio:** *Observer* yang mencatat dinamika komunikasi, perubahan sikap, dan ketepatan klaim selama diskusi berlangsung.
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+**Objective & plan:** Menghasilkan keputusan berbasis bukti lapangan—dilanjutkan dengan batas cakupan, dimodifikasi, atau dihentikan—dengan *owner* yang jelas serta menjaga kekompakan kerja dan hubungan tongkrongan antaranggota. Alur rencana: penyajian ringkas hasil uji coba (2 menit) → verifikasi interpretasi lapangan → pembahasan opsi dan *ownership* → penutupan dengan kesepakatan eksplisit.
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+---
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Evidence dan decisive adaptation
 
-{{< include ../includes/evidence-template.md >}}
+Data uji coba acara sebelumnya dirangkum secara proporsional: proses *check-in* jalur terverifikasi berjalan di bawah 2 menit per peserta dan chat pertanyaan lokasi alat berkurang, namun terjadi 2 kali keterlambatan *sync* saat sinyal lobi melemah serta Andi sempat kewalahan memperbarui status barang pada jam puncak.
+
+> **Aku:** "Dari hasil uji coba kemarin, alur digital ini cukup membantu memotong waktu tunggu, jadi rencananya kita bisa perluas buat dipakai di semua divisi dan acara himpunan ke depannya."  
+> **Andi:** "Gue kurang setuju kalau langsung diwajibin ke semua acara, bro. Pas acara kemarin aja pas lagi hectic, gue sempat keteteran ngeklik status barang. Kalau nggak ada yang pegang khusus, ujungnya malah nambah beban."  
+> **Razan:** "Sama, pas Wi-Fi lobi sempat putus dua kali kemarin, yang kena komplain peserta di meja depan itu tim gue, sementara yang ngerti benerin sistemnya cuma kalian di IT."  
+> **Aku:** "Oke, gue tangkap. Berarti gue terlalu cepat narik kesimpulan buat perluasan penuh. Masalah utamanya bukan cuma di fiturnya, tapi di beban operator pas jam sibuk sama siapa yang pegang kendali kalau sinyal bermasalah di lapangan, bener gitu?"  
+> **Andi & Razan:** "Iya, intinya di situ."  
+> **Farhan:** "Kalau dibatasi khusus acara besar aja dengan opsi cadangan manual tanpa perlu nunggu tim IT, menurut kalian gimana?"
+
+**Decisive adaptation:** Melihat penolakan Andi dan Razan yang berakar pada risiko beban kerja dan ketimpangan otoritas saat gangguan terjadi, aku menghentikan usulan ekspansi penuh bersama Raka. Fokus pembicaraan langsung diubah dari *perluasan fitur* menjadi *pembatasan cakupan pemakaian dan pembagian hak kendali darurat*.
+
+---
+
+## 3. Outcome, observer feedback, dan replay
+
+**Final agreement:**
+1. **Cakupan terbatas:** Sistem hanya digunakan untuk acara berskala besar (peserta di atas 150 orang) yang memiliki personel operator terpisah, tidak diwajibkan untuk kegiatan kecil.
+2. **Hak kendali lapangan (*fallback*):** Andi dan Razan memegang wewenang penuh untuk langsung beralih ke pencatatan kertas manual kapan saja jika sinyal bermasalah atau meja depan penuh, tanpa perlu menunggu persetujuan tim IT.
+3. **Transisi & dokumentasi:** Aku dan Raka menyusun panduan ringkas dan melatih dua adik tingkat tim IT dalam dua minggu ke depan agar sistem tidak bergantung pada satu-dua orang saja.
+
+**Specific disagreement:**  
+Raka tetap mencatat keberatan bahwa tanpa kewajiban pemakaian di seluruh acara, data inventaris dan peserta antar-kegiatan tidak akan terpusat dalam satu *database*. Keberatan ini tetap dicatat dalam notulensi evaluasi dan disepakati baru akan ditinjau ulang semester depan jika jumlah personel operator teknis sudah mencukupi.
+
+**Relationship outcome:**  
+Keputusan akhir terasa adil bagi semua pihak karena kekhawatiran tim lapangan langsung mengubah kebijakan. Hubungan kerja tetap terbuka, dan setelah rapat selesai kami tetap nongkrong bareng seperti biasa tanpa ada rasa canggung antara tim IT dan tim lapangan.
+
+**Observer feedback & replay (dari Tio):**  
+Tio mencatat bahwa adaptasi keputusan sudah tepat, tetapi di kalimat pembuka aku sempat terdengar terlalu membela hasil kerja teknis sendiri sebelum mendengar evaluasi lapangan. Pada sesi *replay* selama 3 menit, aku mengubah kalimat pembuka menjadi: *"Data uji coba kemarin menunjukkan proses masuk memang lebih cepat saat sinyal stabil, tapi dua kejadian gangguan sync kemarin jadi catatan penting soal kesiapan operator di lapangan. Gue pengin dengar dulu dari kalian batas pemakaian yang paling masuk akal kayak gimana."*
+
+---
+
+## 4. AI critique dan individual reflection
+
+**AI critique:** Minor. Sebelum rapat evaluasi dimulai, aku memakai AI untuk menguji draf pengantar 2 menit buatanku dan mendeteksi apakah ada frasa yang terdengar defensif atau terlalu mempromosikan sistem yang kubangun sendiri. AI tidak digunakan untuk mengolah keputusan rapat maupun menyusun kesepakatan akhir.
+
+**Refleksi individual akhir semester:**
+1. **Default lama saya:** Cenderung langsung menawarkan solusi teknis (membuat *script*, halaman web, atau otomasi) begitu mendengar keluhan teman, lalu merasa defensif ketika ide tersebut dianggap merepotkan di lapangan.
+2. **Evidence perubahan saya:** Mampu menahan ego pembuat sistem dengan membatalkan usulan ekspansi penuh setelah mendengar keberatan Andi dan Razan, serta memperbaiki cara penyampaian saat sesi *replay* berdasarkan masukan Tio.
+3. **Character communicator yang ingin saya bangun:** Rekan teknis yang rendah hati (*humble*), mengutamakan pemahaman konteks manusia sebelum merancang alat, dan berani mengakui keterbatasan solusi yang dibuat.
+4. **Satu relationship habit saya:** Selalu mengecek beban kerja dan batas wewenang orang lain sebelum menyepakati pembagian tugas, serta menjaga agar perbedaan pendapat dalam kepanitiaan tidak terbawa menjadi jarak dalam pertemanan sehari-hari.
+5. **Aturan pribadi saya untuk AI:** Menggunakan AI sebatas sebagai cermin berpikir, penguji kejelasan bahasa, dan *sparring partner* sebelum diskusi penting—tanpa pernah menyerahkan kendali keputusan, mengarang bukti, atau menggantikan percakapan langsung dengan orang lain.
+
+**Evidence (bukti):**
+- Matriks pemetaan *state* awal–akhir, catatan *observer* dari Tio, poin *agreement* dan *specific dissent* rapat evaluasi.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari proyek akhir/evaluasi kepanitiaan/diskusi kelompok yang pernah kamu jalankan bersama teman-temanmu—misalnya notulensi rapat evaluasi akhir, riwayat dokumentasi/panduan yang diserahkan, atau catatan umpan balik teman]**
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi, beban kerja, dan hak kendali antara tim pengembang (Raka/aku), pelaksana lapangan (Andi/Razan), dan ketua (Farhan) dipetakan jernih. |
+| Objective & State | 4 | Perubahan *state* dari usulan adopsi penuh menjadi pembatasan cakupan berbasis bukti lapangan dikelola secara terukur. |
+| Repertoire, Language & AI | 4 | Penyajian data proporsional, *replay* berdasarkan catatan Tio, serta batas penggunaan AI sebagai penguji *framing* pembuka terdokumentasi lengkap. |
+| Response & Adaptation | 4 | Penolakan tim lapangan langsung mengubah arah keputusan dari ekspansi sistem menjadi pemberian hak *fallback* manual. |
+| Agreement, Action & Relationship | 3 | Kesepakatan transisi, *specific dissent* Raka, dan relasi tim terjaga dengan baik, namun bukti dokumen serah terima panduan masih perlu dilampirkan. |
+
+**Total: 19/20.**

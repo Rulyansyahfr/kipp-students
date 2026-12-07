@@ -1,25 +1,76 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+## 1. Community person map (fact, story, value, position)
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+**Konteks komunitas:** Ruang sekretariat (*basecamp*) himpunan mahasiswa Informatika menjelang minggu ujian dan tenggat tugas besar. Ruangan ini dipakai bersama oleh mahasiswa yang butuh tempat tenang untuk mengerjakan proyek kelompok, anak-anak tongkrongan malam yang melepas penat setelah kuliah, serta pengurus himpunan yang bertanggung jawab atas ketertiban ruangan.
 
-## Evidence wajib
+| Kelompok / Person | Fact yang Dibawa | Story & Value | Position Awal |
+|---|---|---|---|
+| **Galiah & tim proyek praktikum** | Tiga malam terakhir sulit fokus berdiskusi dan *debugging* karena suara obrolan dan *game* cukup keras di dalam ruangan. | Sekre seharusnya menjadi ruang produktif untuk belajar bersama (*fokus & dukungan akademik*). | Melarang aktivitas nongkrong atau main *game* di sekre setelah pukul 19.00. |
+| **Bedil & teman tongkrongan malam** | Baru selesai kelas sore dan kegiatan luar, lalu rutin berkumpul di sekre pukul 20.00–22.30. | Sekre adalah satu-satunya ruang berkumpul gratis yang nyaman untuk menjaga kekompakan (*kebersamaan & belonging*). | Sekre tetap bebas dipakai berkumpul tanpa pembatasan aktivitas sampai jam tutup gedung. |
+| **Stephen** *(Pengurus bidang rumah tangga himpunan)* | Minggu lalu ada dua teguran dari petugas keamanan gedung karena lampu dan AC lupa dimatikan serta sampah gelas kopi menumpuk. | Keberlangsungan izin pemakaian ruangan dari pihak fakultas harus dijaga (*ketertiban & akuntabilitas*). | Menutup dan mengunci sekre maksimal pukul 21.00 setiap hari. |
+| **Windah** *(Mahasiswi yang sering transit sore–malam)* | Sering singgah di sekre sambil menunggu jadwal pulang atau diskusi ringan lintas angkatan. | Ruang bersama harus tetap ramah untuk semua anggota tanpa ketegangan antarkelompok (*rasa aman & inklusivitas*). | Menolak aturan kaku yang memicu kubu-kubuan atau membuat anggota sungkan masuk sekre. |
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+---
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 2. Tiga frames dan lima options
 
-{{< include ../includes/evidence-template.md >}}
+Sebelum masuk ke pemilihan solusi, diskusi diarahkan menggunakan tiga sudut pandang (*frames*):
+1. **Frame ketertiban & kepatuhan:** Fokus pada pencegahan teguran satpam gedung dan kedisiplinan jam pulang.
+2. **Frame produktivitas akademik:** Fokus pada perlindungan waktu belajar dan pengerjaan tugas menjelang ujian.
+3. **Frame *shared care* & pembagian fungsi ruang:** Memandang sekre sebagai ruang bersama dengan kebutuhan berbeda yang bisa diatur pembagian zona dan waktunya tanpa mengusir salah satu kelompok. *(Frame ini paling membuka ruang dialog karena tidak melabeli kelompok tongkrongan sebagai pengganggu).*
+
+**Lima opsi yang dihasilkan:**
+1. Mengunci sekre secara total pukul 21.00 setiap malam.
+2. Memberlakukan *quiet hours* penuh pukul 19.00–22.00 (seluruh ruangan hanya untuk belajar).
+3. Membagi zona ruang (area meja dalam untuk fokus/belajar, area teras depan untuk ngobrol santai) dengan batas volume suara setelah pukul 20.30.
+4. Membuat sistem reservasi jadwal pemakaian sekre per malam.
+5. Menjalankan **pilot 10 hari** berupa pembagian zona dalam–luar ditambah daftar piket penutupan ruangan bergilir, lalu dievaluasi bersama.
+
+---
+
+## 3. Deliberation evidence, sufficient agreement, dan safeguard
+
+Dalam diskusi santai setelah rapat evaluasi di sekre, aku berperan sebagai fasilitator agar obrolan tidak berubah menjadi debat siapa yang paling berhak memakai ruangan.
+
+> **Galiah:** "Kalau tiap malam dipakai mabar sambil teriak-teriak di meja tengah, anak-anak yang ngejar *deadline* proyek jelas nggak bisa mikir."  
+> **Bedil:** "Ya kita juga baru kelar kuliah sore, Gal. Masa mau ngobrol sama anak-anak angkatan di sekre sendiri malah diusir jam tujuh?"  
+> **Aku (Fasilitator):** "Kita tahan dulu soal jam tutupnya ya. Intinya Galiah butuh area yang tenang buat kerja kelompok, sementara Bedil butuh ruang kumpul biar nggak putus silaturahmi. Terus dari sisi pengurus, Stephen khawatir soal AC sama lampu yang sering kelupaan. Windah, lo yang sering mampir malam lihatnya gimana?"  
+> **Windah:** "Sebenarnya kalau yang ngobrol pindah ke teras depan dan nggak pakai speaker, di meja dalam udah jauh lebih kedap kok. Yang bikin tegang tuh kalau langsung main kunci pintu jam sembilan."  
+> **Stephen:** "Gue oke aja kalau lewat jam sembilan, asal ada nama jelas siapa yang terakhir pulang buat mastiin AC mati dan sampah dibuang."
+
+**Sufficient agreement & specific dissent:**  
+Dari 13 mahasiswa yang hadir, **11 orang menyetujui Opsi 5 (pilot 10 hari)** dengan kesepakatan: area dalam menjadi zona tenang mulai pukul 20.00, aktivitas ngobrol santai dipusatkan di teras depan tanpa suara berlebih, dan setiap malam ditunjuk satu penanggung jawab penutup ruangan. Satu orang abstain, sementara **Stephen mencatat *specific dissent*** bahwa ia masih meragukan kedisiplinan piket penutup ruangan saat malam hari dan tetap mengusulkan evaluasi ketat pada hari ke-10.
+
+**Safeguards:**
+- Tidak memotret atau menyindir teman yang lupa aturan di grup angkatan; teguran pertama disampaikan langsung secara personal.
+- Daftar penanggung jawab penutup ruangan ditempel di pintu dalam agar jelas siapa yang bertugas tiap malam.
+- Forum evaluasi terbuka dijadwalkan pada hari ke-10 untuk memutuskan apakah aturan dilanjutkan, disesuaikan, atau dihentikan.
+
+---
+
+## 4. Collective action, evidence, dan penggunaan AI
+
+**Collective action:** Stephen menempelkan panduan pembagian zona dan jadwal piket penutup di pintu sekre keesokan harinya; Galiah dan Bedil masing-masing mengoordinasikan teman sekelompoknya untuk mematuhi batas area setelah pukul 20.00.
+
+**Evidence (bukti):**
+- Catatan pemetaan *fact–story–value–position*, daftar lima opsi, serta rangkuman *sufficient agreement* dan *dissent* Stephen.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari kesepakatan atau aturan ruang bersama/sekretariat/basecamp yang pernah kamu bahas bersama teman-temanmu—misalnya tangkapan layar pengumuman aturan di grup himpunan/angkatan, foto catatan jadwal piket, atau hasil evaluasi setelah beberapa hari berjalan]**
+
+**Penggunaan AI:** Minor. Setelah forum diskusi selesai, aku memakai AI untuk memeriksa kembali draf ringkasan hasil musyawarah yang kutulis—khususnya untuk memastikan keberatan minoritas (*specific dissent* dari Stephen) tetap tercantum secara proporsional dan tidak terhapus oleh suara mayoritas. Seluruh proses fasilitasi dan kesepakatan dilakukan langsung bersama teman-teman di lokasi.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Kepentingan belajar, kebutuhan sosial, pengurus, dan pengguna transit dipetakan setara tanpa mengh

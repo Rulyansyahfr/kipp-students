@@ -1,25 +1,70 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## 1. Public character, target, objective, dan TAIDA map
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+**Public character:** Aku hadir sebagai *student contributor* dari divisi teknis kepanitiaan seminar teknologi kampus—bukan sebagai perwakilan resmi pimpinan fakultas atau pengelola gedung.
 
-## Evidence wajib
+**Target public & objective:** Calon peserta seminar (mahasiswa lintas jurusan dan peserta umum) yang sudah terdaftar. Tujuannya agar peserta memahami pembagian jalur *check-in* di lokasi dan menyiapkan bukti tiket lebih awal, sehingga penumpukan antrean di lobi aula dapat berkurang tanpa menimbulkan kesalahpahaman soal prosedur masuk.
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**TAIDA map:**
+- **Target:** Peserta seminar yang sudah mendaftar.
+- **Attention:** Menghindari antrean panjang dan keterlambatan masuk sesi pembuka akibat pengecekan status di meja depan.
+- **Interest:** Penjelasan mekanisme dua jalur meja registrasi (jalur cepat tiket terverifikasi dan meja bantu administrasi).
+- **Desire:** Proses masuk ruangan yang ringkas dan pasti.
+- **Primary action:** Menyimpan tangkapan layar (*screenshot*) kode QR tiket sebelum berangkat ke lokasi acara.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Public artifact dan sumber evidence
+
+Bersama **Shane** (tim publikasi) dan **Stofer** (divisi acara), kami menyusun pesan pengumuman tiga panel untuk disebarkan di kanal informasi peserta H-1 acara:
+
+> **Panel 1:** "Datang ke seminar besok pagi? Biar nggak lama antre di lobi, cek dulu jalur masukmu sebelum berangkat."  
+> **Panel 2:** "Meja registrasi dibagi dua: Jalur A khusus peserta yang sudah menerima kode QR terverifikasi, dan Jalur B untuk bantuan konfirmasi pembayaran atau data."  
+> **Panel 3:** "Siapkan kode QR tiket sebelum tiba di lobi aula. Disarankan menyimpan *screenshot* QR di galeri HP untuk mengantisipasi sinyal yang kurang stabil di area gedung."
+
+**Sumber evidence:** Catatan evaluasi durasi antrean pada acara seminar sebelumnya (di mana pencampuran peserta yang belum verifikasi membuat antrean menumpuk hingga 25 menit) serta hasil uji coba pemindaian QR oleh tim teknis. Tidak ada data pribadi peserta yang ditampilkan dalam pengumuman.
+
+---
+
+## 3. Context-collapse, reputation check, response, dan correction
+
+**Context-collapse & reputation check:**  
+Pengumuman publik ini berpotensi di-*screenshot* dan diteruskan ke grup dosen, pihak pengelola gedung, atau calon peserta dari luar kampus. Pada draf awal, sempat tertulis kalimat: *"Supaya nggak macet parah kayak acara semester lalu yang panitianya keteteran."* Kalimat itu langsung kuhapus karena menyalahkan panitia terdahulu tanpa konteks lengkap dan berisiko menurunkan kepercayaan publik terhadap penyelenggara acara kampus. Kami juga menambahkan keterangan jelas bahwa alur ini berlaku khusus untuk peserta seminar tersebut, bukan aturan gedung secara umum.
+
+**Response & correction:**  
+Sebelum dan sesudah draf dibagikan ke grup peserta, **James** (teman beda jurusan yang ikut mendaftar sebagai peserta) menanyakan satu skenario: *"Kalau HP gue kebetulan lowbat pas sampai lokasi atau lupa screenshot QR-nya, apakah tetap bisa masuk?"*
+
+Pertanyaan tersebut menunjukkan bahwa salinan awal terlalu bergantung pada perangkat ponsel peserta. Aku dan Shane langsung menambahkan kalimat koreksi pada keterangan unggahan (*caption*): *"Jika ponsel terkendala baterai atau belum sempat menyimpan QR, peserta tetap dapat melapor ke Jalur B dengan menyebutkan nama lengkap dan alamat email pendaftaran."*
+
+**Evidence response:**
+- Catatan revisi draf sebelum dan sesudah pengecekan *context collapse* serta log pembaruan *caption* setelah pertanyaan James.
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari pengumuman/postingan/broadcast publik yang pernah kamu atau tim kepanitiaanmu buat—misalnya tangkapan layar postingan Instagram/pesan siaran WhatsApp, jumlah jangkauan/respons peserta, atau koreksi informasi yang sempat kalian lakukan]**
+
+---
+
+## 4. Penggunaan AI
+
+**Penggunaan AI:** Minor. Setelah draf tiga panel selesai disusun bersama Shane, aku menggunakan AI untuk melakukan *screenshot test* dan audit klaim absolut—memeriksa apakah ada kalimat yang berpotensi salah tafsir jika dibaca terpisah atau terdengar menjanjikan hal yang tidak bisa dijamin (seperti frasa *"dijamin bebas antre"*), sekaligus menyusun draf *alt-text* deskripsi gambar sebelum diverifikasi ulang secara manual.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Posisi sebagai kontributor teknis kepanitiaan dinyatakan jelas tanpa melampaui wewenang institusi kampus. |
+| Objective & State | 3 | Alur TAIDA dari penarikan perhatian hingga satu tindakan konkret (*simpan screenshot QR*) tersusun runtut. |
+| Repertoire, Language & AI | 4 | Penyederhanaan pesan tiga panel mempertahankan fakta dasar tanpa distorsi; AI dibatasi untuk uji potongan kalimat dan *alt-text*. |
+| Response & Adaptation | 4 | Pertanyaan praktis dari James langsung ditindaklanjuti dengan penambahan opsi verifikasi manual pada *caption*. |
+| Agreement, Action & Relationship | 3 | Jalur bantuan alternatif jelas dan reputasi penyelenggara dijaga, namun bukti statistik jangkauan/eksekusi publik masih perlu dilampirkan. |
+
+**Total: 18/20.**

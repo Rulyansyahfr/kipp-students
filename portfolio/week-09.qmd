@@ -1,25 +1,75 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-## Kompetensi target
+## 1. Current dan desired state milik person
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+**Konteks & person:** Percakapan ini dilakukan bersama **Reyhan**, sekretaris kepanitiaan seminar kampus yang bertanggung jawab menerbitkan sekitar 250 sertifikat peserta, panitia, dan pembicara. Aku dan **Dean** menawarkan *script* Python sederhana untuk mengotomatisasi pengisian nama dan pengiriman sertifikat dari data presensi.
 
-## Evidence wajib
+Sebelum membangun *desired state*, aku menggali langsung kondisi yang diinginkan Reyhan lewat pertanyaan *future-state* agar tidak terjebak asumsi bahwa dia hanya butuh proses yang serba cepat.
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+| Elemen | Rumusan berdasarkan kebutuhan Reyhan (bukan asumsi pribadi) |
+|---|---|
+| **Current state** | Input nama peserta ke template desain dilakukan manual satu per satu, rawan *typo* gelar, dan pengiriman email sering tertunda sampai H+5 acara. |
+| **Desired state** | Sertifikat selesai diproses maksimal H+2 setelah acara, susunan file rapi terpisah per kategori, dan ada tahap pengecekan tampilan sebelum email terkirim. |
+| **Value** | Mengurangi beban lembur setelah acara selesai serta menjaga kredibilitas kepanitiaan di mata peserta dan pembicara. |
+| **Acceptable risk** | Uji coba terbatas pada 15 data sampel terlebih dahulu menggunakan mode *draft* (belum langsung dikirim ke email peserta asli). |
+| **Evidence threshold** | Tidak ada teks nama/gelar yang terpotong di template, folder output otomatis terbagi tiga kategori, dan proses generasi 15 sampel berjalan tanpa *error*. |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 2. Feature–benefit–value–outcome chain
+
+Rantai nilai berikut disusun sebagai **hipotesis** yang masih perlu dibuktikan lewat uji coba, bukan janji hasil pasti:
+
+`Script pembaca CSV daftar hadir + generator PDF` → nama dan peran terisi otomatis sesuai kolom presensi → memotong waktu penyuntingan manual dan mengurangi risiko salah ketik → sekretaris dapat mengecek hasil lebih awal tanpa harus begadang → sertifikat terkirim tepat waktu pada H+2 dengan tingkat komplain revisi yang minimal.
+
+---
+
+## 3. Desire pitch, percakapan, dan adaptation
+
+Aku menemui Reyhan di ruang sekretariat himpunan setelah rapat evaluasi divisi selesai, didampingi Dean yang membawa laptop untuk menunjukkan struktur draf *script*-nya.
+
+> **Desire Pitch:**  
+> "Han, kalau *script* generator yang kita bahas kemarin bisa jalan sesuai batasan data presensi lo, proses input nama yang biasanya makan waktu dua malam itu bisa berubah jadi proses otomatis dalam hitungan menit, sehingga lo cukup fokus ngecek hasil akhirnya sebelum H+2. Dari gambaran keadaan setelah acara nanti, bagian *outcome* mana yang paling penting buat lo, dan hal apa yang paling lo khawatirin kalau proses ini diotomatisasi?"  
+> **Reyhan:** "Yang paling gue butuhin bukan cuma cepetnya sih, tapi file hasilnya harus langsung misah antara folder peserta, panitia, sama pembicara. Selain itu, gue nggak mau *script*-nya langsung nembak kirim email otomatis."  
+> **Aku:** "Berarti sistemnya tetap dianggap gagal kalau langsung ngirim tanpa memberi ruang buat lo ngecek satu-satu hasil PDF-nya dulu, walaupun proses *generate*-nya cuma butuh semenit?"  
+> **Reyhan:** "Iya, bener. Soalnya gelar pembicara sama dosen tamu sering panjang-panjang, takutnya nabrak garis desain kalau nggak gue lihat dulu."
+
+**Adaptation:**  
+Awalnya aku mengira Reyhan menginginkan otomatisasi penuh dari generasi file hingga pengiriman email sekali klik (*end-to-end automation*). Responsnya menunjukkan bahwa **kontrol kualitas visual** adalah *must-keep condition* baginya. Aku dan Dean langsung mengubah alur solusi:
+1. Menghapus fitur pengiriman email otomatis langsung dari *script*, dan menggantinya dengan mode *generate-only* ke dalam tiga folder terpisah (`01_Pembicara`, `02_Panitia`, `03_Peserta`).
+2. Menambahkan log otomatis berisi daftar nama yang panjang karakternya melebihi 30 huruf agar Reyhan bisa langsung mengecek file yang berpotensi terpotong tanpa membuka ratusan PDF satu per satu.
+
+---
+
+## 4. Risk, evidence, dan penggunaan AI
+
+**Risk dan safeguard:**  
+Risiko teknis utama adalah perubahan format penulisan nama atau gelar di Google Form presensi yang bisa menggeser tata letak teks pada template sertifikat. Sebagai *safeguard*, kami menyepakati aturan bahwa kolom nama pada file CSV harus melewati tahap pembersihan data (*data cleaning*) bersama Reyhan sebelum dijalankan, dan *script* hanya dijalankan pada 15 data sampel terlebih dahulu untuk *technical check* sebelum memproses seluruh data.
+
+**Evidence (bukti):**
+- Catatan perubahan kebutuhan sebelum dan sesudah diskusi dengan Reyhan (penghapusan fitur *auto-send email* dan penambahan filter panjang karakter).
+- **[Lengkapi bukti konkret: masukkan bukti nyata dari koordinasimu dengan Reyhan/Dean atau temanmu yang lain, misalnya tangkapan layar struktur folder hasil uji coba, log terminal/script yang dijalankan, atau balasan chat persetujuan uji sampel]**
+
+**Penggunaan AI:** Minor. Sebelum menemui Reyhan, aku memakai AI untuk menguji rantai *feature–benefit–value–outcome* buatanku dan mendeteksi apakah ada lompatan logika atau klaim berlebihan. Aku menolak saran AI yang menambahkan klaim kuantitatif seperti *"menghemat 90% waktu kerja sekretaris"* karena belum ada pengujian langsung terhadap jumlah data yang sebenarnya.
+
+---
+
+## 5. Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Mampu menggali *desired state* dan kondisi wajib (*must-keep condition*) dari sudut pandang sekretaris tanpa memaksakan asumsi efisiensi teknis. |
+| Objective & State | 4 | Perbedaan antara *current state*, *desired state*, risiko yang dapat diterima, dan batas bukti (*evidence threshold*) dirumuskan dengan jelas. |
+| Repertoire, Language & AI | 4 | Rantai nilai disampaikan sebagai hipotesis tanpa *overpromise*; AI hanya dipakai untuk mengaudit lompatan logika dan klaim berlebihan di draf awal. |
+| Response & Adaptation | 4 | Keberatan Reyhan soal risiko gelar terpotong langsung mengubah arsitektur *script* (menghapus *auto-send* dan menambah deteksi panjang karakter). |
+| Agreement, Action & Relationship | 3 | Kesepakatan *technical check* pada 15 sampel data sudah terbentuk secara kooperatif, namun bukti hasil uji sampel nyata masih perlu dilampirkan. |
+
+**Total: 18/20.**

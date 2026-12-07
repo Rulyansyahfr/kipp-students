@@ -1,25 +1,46 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
+## 1. Desire–action gap, barrier map, dan authority map
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+**Konteks & desire evidence:** Dalam rapat koordinasi H-10 seminar kampus, **Kate** (Koordinator Acara) sudah menyatakan ketertarikannya memakai halaman web *live Q&A* agar peserta bisa mengirim pertanyaan lewat HP tanpa harus mengoper mikrofon keliling ruangan, yang biasanya memakan waktu 10–15 menit sendiri. Namun, keinginan itu baru berhenti sebatas ucapan (*wish/intention*) dan belum bergerak menjadi eksekusi karena ada beberapa hambatan (*barrier*) dan batas kewenangan (*authority*).
 
-## Evidence wajib
+Aku bersama **Rizki** memetakan hambatan berdasarkan aspek *affordability* dan siapa yang memegang otoritas untuk memutuskan masing-masing bagian:
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+| Barrier yang Ditemukan | Aspek Affordability | Person dengan Authority | Respons & Kondisi Nyata |
+|---|---|---|---|
+| Biaya sewa *server* atau domain tambahan di luar anggaran awal | *Money* | **Janah** *(Bendahara kepanitiaan)* | Kas acara sudah dikunci untuk kebutuhan konsumsi dan *venue*; pengajuan dana mendadak sulit disetujui. |
+| Siapa yang menyaring pertanyaan masuk agar tidak muncul *spam* di layar utama | *Effort & Risk* | **Kate** *(Koordinator Acara)* | Tim acara kekurangan personel di panggung jika harus merangkap jadi moderator web. |
+| Perubahan alur teknis sesi tanya jawab di *rundown* utama | *Change & Authority* | **Farhan** *(Ketua Pelaksana)* | Harus memberi persetujuan akhir apakah sesi utama memakai web atau tetap cara konvensional. |
+| Pembuatan halaman web dan uji beban koneksi saat peserta mengakses bersamaan | *Capability & Time* | **Aku & Rizki** *(Tim IT)* | Mampu dikerjakan dalam 3 hari, asalkan *scope* fiturnya tidak melebar. |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Sebelumnya aku sempat mengira cukup meyakinkan Kate saja agar sistem ini jalan. Pemetaan ini memperjelas bahwa **authority** anggaran ada di Janah dan keputusan akhir *rundown* ada di Farhan, sehingga negosiasi tidak bisa dilakukan sepihak.
 
-{{< include ../includes/evidence-template.md >}}
+---
+
+## 2. Negosiasi opsi dan trade-off
+
+Daripada mendesak agar sistem langsung dipakai di seluruh sesi acara (*avoiding pressure closing*), aku dan Rizki mengajak Kate, Janah, dan Farhan duduk sebentar di kantin setelah rapat untuk membahas tiga opsi beserta konsekuensinya:
+
+1. **Opsi 1 — Web Q&A penuh untuk seluruh sesi dengan *hosting* berbayar:** Fitur paling lengkap dan stabil untuk ratusan akses bersamaan, tetapi butuh pencairan dana kas tambahan dan waktu uji coba lebih panjang.
+2. **Opsi 2 — Web Q&A ringan (*free-tier hosting*) khusus untuk satu sesi panel utama:** Biaya Rp0 (memakai *free-tier* Vercel dan Supabase), waktu pengerjaan cepat, serta risiko beban *server* lebih terkendali karena hanya dipakai pada satu sesi puncak; namun tetap butuh satu staf acara untuk menekan tombol moderasi.
+3. **Opsi 3 — Tetap memakai metode mikrofon keliling manual:** Nol biaya dan nol risiko teknis jaringan, tetapi waktu sesi tanya jawab tetap terpotong antrean mikrofon dan pertanyaan tertulis sulit direkap.
+
+**Hasil negosiasi:** Janah menolak Opsi 1 karena kendala anggaran, sementara Kate tidak ingin kembali ke Opsi 3. Keempat pihak akhirnya menyepakati **Opsi 2** sebagai *pilot* terbatas pada satu sesi panel utama, dengan kesepakatan bahwa satu staf tim Kate akan bertugas menjadi moderator di meja operator.
+
+---
+
+## 3. Agreement eksplisit
+
+Kesepakatan dirumuskan secara operasional agar tidak berhenti sebagai janji lisan:
+
+> **Scope:** Halaman web *live Q&A* khusus untuk Sesi Panel Utama (durasi 45 menit) tanpa biaya anggaran tambahan (Rp0).  
+> **Owner:** Aku dan Rizki membangun halaman input & tampilan moderator; Kate menunjuk satu staf acara (Raski) sebagai operator moderasi; Farhan memfinalisasi alur di *rundown*.  
+> **Deadline:** Versi *staging* selesai Rabu pukul 20.00 WIB; uji coba bareng operator dilaksanakan Kamis pukul 1
