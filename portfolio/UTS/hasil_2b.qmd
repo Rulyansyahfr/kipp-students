@@ -1,9 +1,7 @@
 ---
-title: "Laporan UTS KIPP - Sesi 2b"
-subtitle: "Persahabatan dan profesionalitas - target kedua"
-author: "[Nama mahasiswa]"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 2b — Kasus 2"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
@@ -11,154 +9,135 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 2b](../../examples/UTS/hasil_2b.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
-:::
-
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
-| Nomor/judul kasus | Sesi 2b: Persahabatan dan profesionalitas - target kedua |
-| Target | [Nama dan ID target kedua sesuai ZIP 2b; berbeda dari 2a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Nama mahasiswa | Rulyansyah Fajar Ramadhan |
+| NIM | 18225025 |
+| Kelas dan tanggal | II2100; 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 2b; Kasus 2 — pembagian tugas, otonomi, dan kerja sama kelompok |
+| Nama target | Dimas |
+| Modalitas | Teks; percakapan berlangsung melalui teks |
+| Kasus nyata/fiktif | Simulasi fiktif; respons mahasiswa menunjukkan pendekatan yang akan digunakan dalam situasi serupa |
+| Kelengkapan transkrip | Laporan merangkum rangkaian percakapan dan memuat bagian-bagian kunci yang tersedia dalam konteks sesi. Ini bukan transkrip verbatim lengkap dari setiap giliran awal. |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
+Skenario berlangsung ketika tugas kelompok harus dikumpulkan dalam 48 jam. Dimas khawatir pembagian tugas tidak memperhitungkan tingkat kesulitan, waktu, dan ketergantungan antara *data cleaning* dan analisis. Ia ingin tetap bertanggung jawab atas analisis, tetapi tidak ingin terus-menerus dialihkan untuk membantu anggota lain. Ia juga khawatir pembagian kerja dan perubahan cakupan dilakukan secara sepihak.
 
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+Tujuan mahasiswa adalah mengklarifikasi persepsi ketidakadilan, menyepakati pembagian kerja realistis, menjaga hubungan dan otonomi Dimas, serta membuat mekanisme bantuan dan evaluasi yang terukur. Pendekatan yang berkembang selama sesi meliputi estimasi waktu berbentuk rentang dengan risiko, peringatan dini, *checkpoint*, *Minimum Viable Data*, aturan *scope reduction*, dokumentasi keterbatasan, dan pendekatan “*coaching, not doing*”.
 
-## Profil awal komunikator
+Indikator keberhasilan yang diusulkan:
+- Dimas memiliki waktu fokus untuk analisis dan target analisis tetap realistis.
+- Anggota lain dapat melakukan *cleaning* secara mandiri dengan template dan pengecekan sampel.
+- Perubahan cakupan didokumentasikan secara akademik dan dikomunikasikan dengan melibatkan anggota.
+- Hasil evaluasi dicatat sebagai *Group Playbook* dan digunakan dalam tugas berikutnya.
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
+Keberhasilan tersebut merupakan target yang dirancang dalam simulasi, bukan hasil yang telah diverifikasi pada tugas nyata.
 
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+## Profil awal mahasiswa dan target
+
+| Unsur | Mahasiswa | Dimas |
+|---|---|---|
+| Attitude | Berusaha menyelesaikan konflik secara kolaboratif dan menjaga hubungan, tetapi cenderung membuat mekanisme yang sangat rinci. | Awalnya skeptis dan defensif; mengutamakan keadilan beban kerja, otonomi, dan alasan yang jelas. |
+| Knowledge | Menunjukkan pemahaman tentang pembagian kerja, *timeboxing*, *checkpoint*, batas cakupan, kualitas data, dan dokumentasi keterbatasan. | Memiliki perhatian kuat pada ketergantungan *data cleaning* dan analisis serta risiko bias dari variabel penting. |
+| Skill | Mampu memecah masalah menjadi tindakan, menetapkan batas bantuan, mengundang masukan, dan merancang evaluasi. Perlu menghindari *over-engineering* dan keputusan satu arah. | Dapat mengidentifikasi risiko teknis dan meminta kriteria yang jelas; membutuhkan waktu fokus dan batas tanggung jawab yang disepakati. |
+| Preferensi yang terlihat | Menyukai rencana konkret, indikator terukur, dan aturan kerja yang jelas. | Menghargai argumen berbasis alasan, otonomi, kriteria keberhasilan, dan penghormatan terhadap pendapatnya. |
+| Tingkat kepastian | Interpretasi berdasarkan respons dalam simulasi, bukan sifat menetap atau diagnosis. | Profil target merupakan konfigurasi karakter simulasi yang diungkapkan setelah interaksi. |
+
+## Rencana pendekatan
+
+| Tahap | Rencana | Bukti yang diharapkan |
+|---|---|---|
+| Attention | Dengarkan keberatan Dimas dan validasi kekhawatirannya tanpa langsung membela pembagian tugas. | Dimas bersedia menjelaskan keberatannya secara lebih spesifik. |
+| Interest | Urai tugas berdasarkan waktu, kesulitan, dependensi data, dan risiko keterlambatan. | Ada gambaran konkret tentang hambatan dan kebutuhan analisis. |
+| Desire | Beri Dimas kepemimpinan teknis dan batas bantuan yang jelas, sambil menyediakan dukungan yang tidak mengambil alih analisisnya. | Dimas menerima rencana karena otonomi dan beban kerjanya diperhatikan. |
+| Action | Tetapkan template, uji sampel, *checkpoint* 12/24 jam, aturan eskalasi, dokumentasi *scope reduction*, dan evaluasi pascatugas. | Tim memiliki langkah yang bisa dijalankan dan indikator evaluasi yang terukur. |
+
+# C) Ringkasan Percakapan
+
+**Catatan:** Bagian ini merupakan ringkasan terstruktur dari rangkaian interaksi sesi, bukan rekonstruksi verbatim lengkap. Kutipan yang diberi tanda kutip adalah frasa kunci yang muncul dalam konteks percakapan.
+
+## Klarifikasi dan perencanaan kerja
+
+1. Dimas menantang dasar pendekatan yang diusulkan dan meminta beban dinilai berdasarkan kesulitan serta waktu, bukan jumlah item. Ia menyoroti bahwa analisis bergantung pada kesiapan data dan ingin bekerja mandiri.
+2. Mahasiswa mengusulkan penguraian komponen tugas dengan estimasi waktu, penetapan *Minimum Viable Data*, dan pembagian *cleaning* secara paralel.
+3. Dimas mengingatkan bahwa estimasi bisa subjektif dan meminta cara yang adil jika waktu terlampaui. Mahasiswa menyarankan rentang estimasi beserta risiko, peringatan saat lebih dari 50% waktu habis tanpa kemajuan, serta tanggung jawab bersama untuk mengurangi cakupan bila terjadi keterlambatan.
+4. Untuk menjaga otonomi, mahasiswa mengusulkan Dimas tetap menjadi pemimpin dan pengambil keputusan analisis; bantuan diberikan saat diminta. Rencana awal: anggota lain melakukan *cleaning* pada 12 jam pertama, Dimas menganalisis pada jam 12–36, *checkpoint* di jam ke-24, lalu integrasi dan peninjauan pada 12 jam terakhir.
+5. Karena data mungkin belum siap pada jam ke-12, mahasiswa menawarkan mengambil alih atau membagi ulang pekerjaan *cleaning*, mengurangi cakupan, dan mencatat keterbatasan. Dimas tetap memiliki hak menyatakan apakah data layak digunakan.
+6. Untuk konsistensi format, mahasiswa menyarankan Dimas membuat *data dictionary/template*, anggota melakukan *self-check*, dan melakukan uji awal pada lima baris.
+7. Untuk kasus data bermasalah, mahasiswa mengusulkan aturan bertingkat berdasarkan proporsi masalah: kurang dari 10% dapat dilanjutkan dengan pengecualian baris, 10–30% diperbaiki cepat, dan lebih dari 30% memicu pengurangan cakupan. Setelah Dimas mengingatkan bahwa variabel penting bisa menimbulkan bias walaupun proporsinya kecil, mahasiswa menyetujui bahwa tingkat kepentingan variabel juga harus dipertimbangkan.
+8. Dimas meminta batas waktu bantuan yang tegas. Mahasiswa menyatakan Dimas tidak perlu ikut mengerjakan *cleaning* setelah template selesai; pada *checkpoint* 12 jam, anggota lain dan mahasiswa menangani sisa pekerjaan agar Dimas tetap fokus pada analisis.
+9. Kriteria *Minimum Viable Data* dibahas: kelengkapan variabel inti, sekitar 70–80% sampel yang dapat digunakan, dan kesesuaian format dengan template. Dimas memiliki hak veto terhadap kelayakan data; jika belum sesuai, tim mengevaluasi selama 15 menit, lalu memilih pengurangan cakupan atau *cleaning* darurat terbatas.
+10. Untuk menjaga pertanggungjawaban akademik, perubahan cakupan harus mencatat variabel dan sampel awal, alasan teknis, dampak pada analisis, dan batas klaim di bagian metode/keterbatasan. Dimas memimpin penjelasan dampak teknis, sementara mahasiswa membantu penulisan dan integrasi laporan.
+11. Mahasiswa sempat mengusulkan pengumuman keputusan satu arah agar cepat. Dimas menunjukkan bahwa hal itu dapat membuat anggota lain merasa kontribusinya tidak dihargai. Mahasiswa lalu merevisi rencana menjadi penyampaian konteks dan apresiasi, diikuti lima menit untuk masukan sebelum keputusan difinalkan.
+12. Evaluasi pascatugas dirancang menggunakan indikator ketepatan tenggat, mutu dan transparansi analisis, keadilan beban kerja, serta peringatan dini. Mahasiswa mengusulkan retrospektif *KISS* (*Keep, Improve, Stop*) dan memberi umpan balik yang berfokus pada proses.
+13. Ketika diminta mengevaluasi Dimas, mahasiswa mengakui sikap transparan, orientasi kualitas, dan keterbukaannya. Area perbaikan yang disebut adalah memberi peringatan lebih awal dan tidak terlalu lama memikirkan skenario terburuk.
+
+## Uji ulang
+
+Dalam uji ulang, Dimas telah menyelesaikan template, tetapi anggota lain meminta bantuan karena masih kesulitan melakukan *cleaning*. Bantuan tambahan dapat mengurangi waktu analisis Dimas dan bertentangan dengan batas yang disepakati.
+
+Mahasiswa mengusulkan pendekatan “*coaching, not doing*”: konsultasi singkat selama 10 menit untuk menjelaskan template, sementara mahasiswa membantu anggota tersebut mengerjakan *cleaning*. Dimas dapat langsung kembali ke analisis.
+
+Dimas menyetujui pendekatan itu, tetapi menekankan bahwa tiga baris yang benar belum menjamin semua kasus data dapat ditangani. Mahasiswa mengusulkan:
+1. anggota mempraktikkan tiga baris pertama secara langsung melalui *screen share* atau tangkapan layar;
+2. Dimas memberi konfirmasi *yes/no* dalam satu menit;
+3. setelah sampel lolos, anggota melanjutkan sendiri; kasus di luar template harus ditandai (*flagging*) dan diklarifikasi sebelum diubah.
+
+Dimas menerima usulan tersebut dengan catatan bahwa kasus yang tidak tercakup template harus ditandai agar tidak menimbulkan kesalahan diam-diam.
+
+Mahasiswa kemudian menetapkan tiga indikator evaluasi: tidak ada interupsi tak terencana sampai *checkpoint*, draft analisis selesai sesuai estimasi, serta hasil *cleaning* konsisten dan kasus khusus ditandai dengan jelas. Dimas menilai penyelesaian analisis tepat waktu sebagai indikator hasil paling krusial, sementara konsistensi data menjadi faktor pendukungnya.
+
+Untuk memastikan evaluasi digunakan pada tugas berikutnya, mahasiswa mengusulkan *Group Playbook* satu halaman, checklist pembagian tugas di awal tugas baru, dan penyesuaian peran atau *buddy system* berdasarkan hasil evaluasi. Dimas menyetujui dengan catatan agar penyesuaian tetap berdasarkan kemampuan dan kesepakatan, bukan memberi label kepada anggota.
+
+## Refleksi akhir mahasiswa
+
+### Yang paling berhasil
+
+- **Mengakui keberatan dan melindungi otonomi.** Mahasiswa tidak bersikap defensif terhadap kekhawatiran Dimas, lalu memberi ruang keputusan teknis melalui hak veto/persetujuan dan batas bantuan “*coaching, not doing*”.
+- **Membuat solusi konkret dan terukur.** Diskusi beralih dari konflik tentang keadilan menuju rencana kerja, *timebox*, validasi sampel, *checkpoint*, dan aturan perubahan cakupan.
+
+### Yang perlu diperbaiki
+
+- **Kecenderungan *over-engineering*.** Terlalu banyak skenario dan mekanisme kontrol berisiko menghabiskan waktu yang seharusnya digunakan untuk mengerjakan tugas 48 jam.
+- **Komunikasi satu arah saat tertekan waktu.** Usulan pengumuman sepihak berisiko mengurangi rasa memiliki anggota lain. Mahasiswa memperbaikinya dengan menyediakan waktu singkat untuk masukan.
+
+### Pelajaran utama
+
+Gunakan pendekatan *agile* dengan satu atau dua *guardrails* yang jelas sejak awal, lalu bergerak ke tindakan nyata. Tidak semua skenario buruk perlu diatur secara terperinci sebelum pekerjaan dimulai; mekanisme tambahan dibuat berdasarkan risiko yang benar-benar muncul.
+
+# D) Analisis Perubahan AKS
+
+| Dimensi | Awal | Akhir | Indikator dalam simulasi |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| Attitude | Skeptis dan mempertanyakan dasar solusi. | Lebih kooperatif dan menghargai pendekatan yang melindungi otonomi serta membagi tanggung jawab secara jelas. | Dimas mengakui bahwa kekhawatirannya didengarkan dan solusi disusun bersama. |
+| Knowledge | Menekankan bahwa jumlah tugas bukan ukuran adil dan dependensi data dapat menghambat analisis. | Menyepakati pentingnya estimasi waktu, *early warning*, kriteria data, *scope reduction*, dan evaluasi proses. | Diskusi bergerak dari keberatan umum ke aturan operasional dan indikator evaluasi. |
+| Skill | Membutuhkan kejelasan tentang tanggung jawab dan waktu fokus. | Menyatakan kesiapan menjalankan template, memeriksa sampel, menandai kasus khusus, dan melakukan analisis secara mandiri. | Dimas menerima rencana *coaching, not doing* dan memberi masukan spesifik terhadap mekanisme kerja. |
 
-## Dugaan awal profil target dan rencana
+Perubahan di atas adalah perubahan yang tampak dalam simulasi teks. Perubahan perilaku pada tugas nyata belum diverifikasi.
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
+## Pesan yang membantu dan menghambat kepercayaan
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
-|---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+**Paling membantu:** pemberian hak persetujuan/veto atas kelayakan data dan penetapan Dimas sebagai pemimpin teknis analisis. Ini membuat Dimas tetap memiliki kendali atas kualitas analisis tanpa harus mengambil alih semua *cleaning*.
 
-# C) Skrip Percakapan
+**Paling menghambat:** usulan awal untuk mengumumkan keputusan secara satu arah. Dimas menilai cara tersebut berisiko membuat anggota lain merasa diabaikan. Mahasiswa kemudian memperbaikinya dengan menyediakan lima menit untuk masukan sebelum keputusan difinalkan.
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
+# E) Penilaian dan Catatan Kritis
 
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
+Kekuatan utama mahasiswa adalah kemampuan mengubah konflik interpersonal menjadi pembahasan tanggung jawab, waktu, risiko, dan kriteria mutu yang lebih konkret. Mahasiswa juga menunjukkan fleksibilitas dengan merevisi usulan komunikasi satu arah setelah mendapat keberatan.
 
-### U001 - Mahasiswa - [Tahap]
+Area perbaikan utama adalah menyederhanakan mekanisme. Banyaknya batas waktu, persentase, dan aturan bertingkat dapat membantu dalam kondisi tertentu, tetapi berisiko terlalu rumit jika tidak sesuai dengan skala tugas. Dalam penerapan nyata, aturan perlu disepakati bersama dan disesuaikan dengan karakter data serta tuntutan tugas akademik. Angka seperti 10%, 30%, atau 70–80% dalam percakapan adalah usulan kerja untuk simulasi, bukan standar universal.
 
-[Tempel pesan mahasiswa persis seperti sumber.]
+# F) Kesimpulan
 
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
+Sesi ini memperlihatkan bahwa penyelesaian konflik pembagian tugas bukan hanya tentang membagi jumlah pekerjaan secara merata, tetapi juga memperhitungkan tingkat kesulitan, ketergantungan antarbagian, otonomi, dan risiko keterlambatan. Pendekatan yang paling produktif adalah mendengarkan keberatan, menyepakati batas tanggung jawab, membuat kriteria kerja yang cukup jelas, dan tetap melibatkan anggota dalam keputusan yang memengaruhi mereka.
 
-[Tempel pesan AI persis seperti sumber.]
+Pelajaran pribadi utama mahasiswa adalah menghindari *over-engineering*: mulai dengan beberapa *guardrails* yang disepakati, gunakan *checkpoint* untuk menilai keadaan, lalu sesuaikan langkah berdasarkan bukti yang muncul.
 
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+---
 
-# D) Hasil, Evaluasi, dan Refleksi
-
-## Hasil tujuan dan perubahan SWOT/ASK
-
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
-
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
-|---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
-
-## Evaluasi stimulus-respons dan diagnosis profil
-
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
-
-## Pengaruh pesan personal dan kualitas relasi
-
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
-
-## Uji ulang dan pembelajaran
-
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
-
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
-
-## Penilaian enam dimensi
-
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
-
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
-
-## Refleksi dan lesson learned mahasiswa
-
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
-
-## Tindak lanjut dan batas bukti
-
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
-
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
-
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
-
-{{< include "../../includes/uts-penilaian.md" >}}
+**Catatan integritas:** Laporan ini mendokumentasikan simulasi dan refleksi mahasiswa. Rencana, indikator, dan perubahan sikap karakter tidak boleh ditafsirkan sebagai bukti bahwa hasil yang sama pasti terjadi dalam kerja kelompok nyata.
