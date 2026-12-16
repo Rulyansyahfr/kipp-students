@@ -1,0 +1,92 @@
+---
+title: "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01"
+subtitle: "Paper TAIDA — UAS II2100 Komunikasi Interpersonal dan Publik"
+author: "Rulyansyah Fajar Ramadhan (18225025) — Tim 03 (AI for Literature Research)"
+date: "2026-12-16"
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+## Abstrak
+
+Penggunaan model bahasa besar (LLM) untuk meringkas artikel ilmiah sering mempercepat tahap awal penelusuran pustaka, tetapi menimbulkan risiko sitasi fiktif, penyamarataan desain penelitian, dan kesalahan pembacaan statistik. Paper ini merumuskan protokol audit literatur berbasis studi kasus **C-R01 (`02.04.01`)** pada proyek *Triune Academic Commons* yang memadukan enam artefak pembelajaran ke dalam siklus **PUDAL** (*Perceive, Understand, Decide, Act, Learn*). Melalui penerapan pada sepuluh paper terverifikasi (lima paper substantif mengenai video pendek dan atensi, serta lima paper metodologis mengenai AI untuk tinjauan literatur), protokol ini menargetkan mahasiswa S1 mampu menyusun matriks perbandingan dan satu paragraf sintesis terverifikasi dalam **35–45 menit untuk 2–3 paper awal** dengan **100% DOI tervalidasi** dan **3/3 angka kunci tertelusur ke PDF asli**.
+
+**Kata kunci:** tinjauan literatur, verifikasi sitasi, sintesis ilmiah, PUDAL, TAIDA
+
+---
+
+## Target: Siapa yang Dibantu dan Ukuran Keberhasilannya
+
+Paper ini ditujukan bagi **mahasiswa S1 tingkat awal hingga menengah** (prasyarat: mampu membaca artikel ilmiah berbahasa Inggris tingkat dasar dan mengoperasikan alat LLM generatif) yang sedang menyusun tinjauan pustaka atau sintesis **5 sampai 10 paper ilmiah** untuk tugas kuliah maupun proposal penelitian.
+
+Setelah mengikuti alur kerja yang dirumuskan dalam studi kasus **C-R01 (*Sintesis Sepuluh Paper Terverifikasi*, kode indeks `02.04.01`)**, pengguna ditargetkan mampu menghasilkan **satu matriks perbandingan lintas-paper dan satu paragraf sintesis berimbang** dalam waktu **35–45 menit untuk 2–3 paper awal**, dengan **tiga indikator keberhasilan operasional**:
+
+1. **100% identitas publikasi tervalidasi:** setiap paper yang dikutip memiliki judul, penulis, tahun, dan DOI aktif yang dicocokkan langsung ke laman penerbit atau basis data primer (bukan hanya dari keluaran AI).
+2. **Ketertelusuran klaim dan angka:** minimal **3 dari 3 angka kunci** atau klaim metodologis per paper menunjuk pada bagian, tabel, atau gambar spesifik pada naskah asli.
+3. **Pemisahan desain dan batas inferensi:** sintesis akhir membedakan secara eksplisit antara temuan korelasional potong lintang (*cross-sectional*), pengukuran fisiologis laboratorium, dan model longitudinal tanpa menarik klaim kausalitas berlebihan.
+
+---
+
+## Attention: Mengapa Ringkasan AI Saja Berisiko dalam Tinjauan Literatur
+
+Penggunaan LLM untuk meringkas PDF dan membandingkan paper sering menciptakan ilusi kecepatan, padahal menyimpan tiga risiko konkret yang ditemukan dalam pengembangan proyek *AI for Literature Research* (Tim 03 dan Tim 04):
+
+* **Referensi fiktif pada tahap pencarian:** dalam wawancara kebutuhan Tim 04, Responden 1 (mahasiswa STI) melaporkan pernah menerima **tiga referensi paper yang ternyata tidak ada** saat meminta AI melakukan *brainstorming* literatur. Temuan lapangan ini sejalan dengan eksperimen Adel dan Alani (2025) yang mendokumentasikan tingkat halusinasi sitasi yang signifikan ketika model bahasa generatif diminta menyintesis literatur tanpa penambatan sumber primer.
+* **Penyamarataan desain penelitian yang berbeda:** dalam korpus substantif Kelompok A tentang penggunaan video pendek dan atensi mahasiswa, lima paper terverifikasi menggunakan rancangan yang tidak dapat digabung begitu saja:
+  * Xie dkk. (2023) memakai survei potong lintang (*N* = 1.047) dengan model mediasi termoderasi dan menemukan korelasi negatif antara kecanduan video pendek dan kontrol atensi (*r* = −0,23), tetapi desainnya tidak membuktikan arah sebab-akibat jangka panjang.
+  * Yan dkk. (2024) menggunakan pengukuran elektroensefalografi (EEG) dan *Attention Network Test* (ANT) di laboratorium, yang menangkap perubahan komponen atensi eksekutif secara objektif dalam durasi paparan singkat, namun dengan ukuran sampel kecil (*N* = 45 pada analisis akhir, berbeda dari total perekrutan awal) sehingga generalisasi populasinya terbatas.
+  * Qiu dkk. (2026) menerapkan model longitudinal tiga gelombang (*RI-CLPM*) pada mahasiswi untuk memisahkan efek dalam-individu (*within-person*) dari perbedaan antar-individu.
+* **Keluaran AI yang terlalu panjang dan menyembunyikan hasil tidak signifikan:** dalam uji berbasis skenario (`U02` dan `U03`), pengguna pemula sempat keliru menyimpulkan bahwa *"video pendek menurunkan kontrol atensi secara langsung"* serta melewatkan hasil tidak signifikan pada Tabel 3 karena keluaran AI tidak memisahkan antara temuan utama dan batas statistik.
+
+Kontras antara efisiensi AI dan kerapuhan akurasinya menuntut protokol kerja yang menempatkan manusia sebagai verifikator utama pada setiap titik keputusan.
+
+---
+
+## Interest: Mekanisme Alur Enam Artefak dalam Siklus PUDAL
+
+Alih-alih menyerahkan seluruh proses tinjauan pustaka ke dalam satu *prompt* tunggal, studi kasus **C-R01 (`02.04.01`)** mengikat enam artefak dari Tim 03 dan Tim 04 ke dalam siklus kerja **PUDAL (*Perceive, Understand, Decide, Act, Learn*)**:
+
+| Tahap PUDAL | Peran Artefak & Mekanisme Kerja | Alternatif yang Dibandingkan & Alasan Pilihan |
+| :--- | :--- | :--- |
+| **Perceive & Understand** | **`K-R01` (`02.01.01`)** & **`K-R02` (`02.01.02`)**: membekali pembaca cara membedah struktur IMRaD, membedakan korelasi vs. kausalitas, serta menyusun kata kunci dan memvalidasi DOI sebelum memakai AI. | *Alternatif:* langsung mengunggah PDF ke AI. *Keputusan:* ditolak karena tanpa pemahaman struktur metode, pengguna tidak tahu bagian mana yang harus diverifikasi (terbukti pada `U01` yang membutuhkan penjelasan istilah efek tidak langsung dan selang kepercayaan). |
+| **Decide & Act (Ekstraksi)** | **`S-R01` (`02.02.01`)** & **`P-R01` (`02.03.01`)**: mengekstrak rancangan, sampel, instrumen, hasil statistik, dan keterbatasan tiap paper secara terpisah dengan wajib menyertakan lokasi bukti (bagian/tabel). | *Alternatif:* ringkasan bebas 1 paragraf. *Keputusan:* dipilih ekstraksi terstruktur berbasis bukti agar setiap angka (misal *N* = 1.047 pada Xie dkk., 2023 atau perbedaan 45 vs. 48 partisipan pada Yan dkk., 2024) dapat diaudit ulang. |
+| **Act (Sintesis)** | **`S-R02` (`02.02.02`)** & **`P-R02` (`02.03.02`)**: memetakan 10 paper (5 substantif Kelompok A + 5 metodologis Kelompok B seperti Bolaños dkk., 2024; Asai dkk., 2026; Fabiano dkk., 2024; Nguyen-Trung dkk., 2024) ke dalam matriks perbandingan dan merumuskan *research gap*. | *Alternatif:* menggabungkan 10 paper dalam satu kali prompt sintesis. *Keputusan:* dipisah menjadi dua kelompok bukti (substantif vs. metodologis) supaya evaluasi alat AI tidak bercampur dengan klaim psikologi kognitif. |
+| **Learn (Audit & Revisi)** | **Pemeriksaan Kedua (*Second Verification*) & Uji Pembaca Luar (`UR4`)**: mengaudit konsistensi angka antar-tabel, menandai ketidaksesuaian statistik, dan menguji keterbacaan matriks pada pengguna di luar tim. | *Alternatif:* mengandalkan pemeriksaan tunggal pembuat draf. *Keputusan:* pemeriksaan kedua dan uji eksternal (`UR4`, terdokumentasi pada `Issue #73` dan `PR #74`) berhasil menangkap asumsi tersembunyi pada keterbacaan matriks bagi pembaca baru. |
+
+---
+
+## Desire: Manfaat Realistis, Bukti Uji, dan Batas Keterbatasan
+
+Penerapan alur C-R01 memberikan manfaat praktis yang terukur, tetapi tetap memiliki batasan yang harus dinyatakan secara transparan:
+
+1. **Peningkatan ketertelusuran dan ketepatan interpretasi:**
+   * Pada uji berbasis skenario (`U01–U03`, durasi 19–27 menit), **2 dari 3 profil** mencapai 3 dari 3 indikator keberhasilan (ketertelusuran lokasi bukti, kehati-hatian membedakan korelasi vs. kausalitas, dan identifikasi perbedaan metode antarpaper), sedangkan 1 profil (`U03`) mencapai 2 dari 3 indikator setelah mengoreksi klaim kausalnya menggunakan daftar periksa.
+   * Pada pengujian eksternal **`UR4`** yang saya laksanakan pada bagian akhir integrasi `C-R01` (`Issue #73` dan `PR #74`), pembaca di luar tim penyusun dapat menelusuri hubungan antara matriks literatur dan kesimpulan sintesis tanpa penjelasan lisan tambahan, sekaligus memberikan masukan untuk memperjelas catatan batas desain penelitian.
+2. **Trade-off waktu vs. reliabilitas:**
+   * Menggunakan protokol C-R01 memang **lebih lambat** dibanding meminta ringkasan instan 30 detik dari LLM, karena pengguna wajib membuka PDF asli untuk memverifikasi minimal tiga klaim kunci per paper. Namun, *trade-off* waktu 15–20 menit ini mencegah risiko fatal berupa sitasi fiktif dan salah tafsir statistik dalam karya ilmiah.
+3. **Keterbatasan yang masih terbuka (kejujuran akademik):**
+   * Data `U01–U03` merupakan skenario terstruktur atas persetujuan pengampu terhadap versi `S-R01` sebelum 7 Desember 2026 (yang masih memakai contoh Xie dkk., 2023 sebelum diperbarui menjadi Sci-Surf oleh Guo dkk., 2026), sehingga **uji ulang pasca-revisi** belum dilakukan.
+   * Pengujian eksternal (`UR4`) baru melibatkan skala pembaca terbatas dan belum mengukur retensi kemampuan pengguna dalam jangka panjang.
+
+---
+
+## Action: Langkah Pertama yang Dapat Langsung Anda Jalankan (30 Menit)
+
+Jika Anda sedang menyusun tinjauan pustaka dengan bantuan AI hari ini, jalankan **empat langkah audit berikut dalam 30 menit** pada **2 paper utama** Anda:
+
+1. **Menit 0–5 — Validasi Identitas Primer (`K-R02`):** ambil dua referensi dari daftar bacaan atau saran AI Anda, buka DOI-nya langsung di laman jurnal/Crossref, dan pastikan judul, tahun, serta nama penulis cocok 100%. Ganti referensi apa pun yang tidak memiliki DOI terverifikasi.
+2. **Menit 5–15 — Ekstraksi Terstruktur Berlokasi Bukti (`P-R01`):** jalankan *prompt* `Critical Paper Reader` pada teks PDF masing-masing paper. Wajibkan keluaran mencantumkan nomor bagian atau nomor tabel untuk setiap angka sampel, instrumen, dan hasil uji statistik.
+3. **Menit 15–25 — Audit Tiga Klaim Kunci terhadap PDF Asli (`S-R01`):** pilih **3 angka atau klaim terpenting** dari keluaran AI, lalu cocokkan langsung ke tabel/paragraf pada PDF asli. Tandai jika AI mengubah hubungan korelasional menjadi kalimat sebab-akibat atau melewatkan hasil yang tidak signifikan.
+4. **Menit 25–30 — Isi Matriks & Tulis 1 Paragraf Sintesis (`S-R02` & `P-R02`):** masukkan kedua paper ke dalam kolom matriks (*Desain, Sampel, Instrumen, Temuan Utama, Keterbatasan*), lalu tulis satu paragraf perbandingan yang diawali dengan perbedaan desainnya.
+
+**Jalur Umpan Balik dan Replikasi:**
+Seluruh artefak, matriks 10 paper, dan catatan pemeriksaan kedua dapat diakses pada repositori proyek **`azral1962/kipp-triune-academic-commons`** pada berkas `topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd` serta jejak diskusi pada **Issue #73** dan **PR #74**. Jika Anda menemukan ketidaksesuaian angka atau kesulitan mengikuti langkah matriks, buka Issue baru dengan menyertakan kode artefak (`02.04.01`), lokasi tabel yang diuji, dan hasil pengamatan Anda.
+
+---
+
+## Daftar Rujukan Terverifikasi (Korpus C-R01)
+
+* **Kelompok A (Substantif — Video Pendek & Atensi):** Xie dkk. (2023), *Frontiers in Psychology* (`10.3389/fpsyg.2023.1298361`); Yan dkk. (2024), *Frontiers in Human Neuroscience* (`10.3389/fnhum.2024.1383913`); Luo dkk. (2025), *Behavioral Sciences* (`10.3390/bs15081070`); Qiu dkk. (2026), *Behavioral Sciences* (`10.3390/bs16112195`); Wang dkk. (2026), *Discover Psychology* (`10.1007/s44202-026-00867-5`).
+* **Kelompok B (Metodologis — AI untuk Penelitian Literatur):** Bolaños dkk. (2024), *Artificial Intelligence Review* (`10.1007/s10462-024-10902-3`); Adel & Alani (2025), *AI & Society* (`10.1007/s00146-025-02406-7`); Asai dkk. (2026), *Nature* (`10.1038/s41586-025-10072-4`); Fabiano dkk. (2024), *JCPP Advances* (`10.1002/jcv2.12234`); Nguyen-Trung dkk. (2024), *Human Behavior and Emerging Technologies* (`10.1155/2024/8815424`).

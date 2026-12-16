@@ -1,8 +1,24 @@
 ---
-title: "Contoh — Showcase dan Hasil"
+title: "Showcase UAS — AI for Literature Research (Tim 03)"
 ---
 
-[Indeks](index.qmd) · [Template](../../portfolio/UAS/03-showcase.qmd)
+[Indeks UAS](index.qmd) · [Penugasan & Kontribusi](01-penugasan-kontribusi.qmd) · [Review & Uji Pengguna](02-review-dan-uji.qmd) · [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Paper dan Slide TAIDA (Individual)
 
-Tim memperagakan latihan memilih dua abstrak. Setelah menunjukkan pilihan, pengguna diminta menunjuk kalimat yang mendukung keputusan dan menjelaskan batas klaimnya. Pertanyaan panel contoh: apakah latihan berlaku untuk bidang lain? Tim menjelaskan bahwa uji hanya memakai dua abstrak dan mengusulkan perluasan contoh sebelum mengklaim transfer. Dalam submisi nyata, tautkan materi dan bukti showcase serta tanggapan reviewer.
+- **Paper TAIDA:** [Buka Paper TAIDA — Rulyansyah Fajar Ramadhan (18225025)](bukti/paper-taida-ruly.qmd)
+- **Slide Presentasi TAIDA (5 Menit):** [Buka Slide RevealJS (Layar Penuh)](bukti/slide-taida-ruly.html) · [Sumber QMD](bukti/slide-taida-ruly.qmd)
+
+<iframe src="bukti/slide-taida-ruly.html" width="100%" height="520px" style="border: 1px solid #d0d7de; border-radius: 6px; margin-top: 8px;"></iframe>
+
+---
+
+## Ringkasan Demonstrasi Siklus PUDAL (C-R01 — `02.04.01`)
+
+| Tahap PUDAL | Fokus Kegiatan | Bukti & Tautan Repositori |
+| :--- | :--- | :--- |
+| **Perceive** | Mengidentifikasi kendala mahasiswa (referensi fiktif AI, sulit memahami metode teknis, dan kesulitan menyintesis banyak paper) dari wawancara R1–R3. | `topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd` |
+| **Understand** | Memetakan struktur IMRaD (`K-R01`) dan prosedur validasi DOI/sumber primer (`K-R02`) untuk 10 paper (5 substantif video pendek & atensi, 5 metodologis AI literatur). | PR #40 (`K-R01`), PR #12 (`P-R01`), PR #13 (`S-R01`) |
+| **Decide** | Memilih alur ekstraksi terstruktur berbasis bukti dan memisahkan matriks Kelompok A (substantif) dan Kelompok B (metodologis) dibanding sintesis satu langkah. | Bagian *Alternatif dan Keputusan* pada `C-R01` |
+| **Act** | Menjalankan pemeriksaan kedua (*second verification*) terhadap 10 paper korpus `C-R01` dan mengintegrasikan matriks ke dalam studi kasus bersama Tim 03 + Tim 04. | [Issue #73](https://github.com/azral1962/kipp-triune-academic-commons/issues/73) dan [PR #74](https://github.com/azral1962/kipp-triune-academic-commons/pull/74) |
+| **Learn** | Mengevaluasi keterbacaan matriks melalui uji pembaca luar (`UR4`), menindaklanjuti checklist integrasi, dan mendokumentasikan keterbatasan uji ulang pasca-revisi 7 Des 2026. | [PR #70](https://github.com/azral1962/kipp-triune-academic-commons/pull/70) dan [PR #74](https://github.com/azral1962/kipp-triune-academic-commons/pull/74) |

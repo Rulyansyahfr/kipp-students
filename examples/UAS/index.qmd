@@ -1,12 +1,19 @@
 ---
-title: "Contoh Portfolio Triune"
+title: "Portofolio UAS — II2100 KIPP"
 ---
 
-Contoh fiktif tentang modul membaca abstrak secara kritis. Semua nama, percakapan, review dan hasil uji merupakan ilustrasi; tidak ada Issue atau PR nyata.
+**Mahasiswa:** Rulyansyah Fajar Ramadhan (`18225025`)  
+**Kelompok & Tema:** Tim 03 — *AI for Literature Research* (Artefak `02.04.01` / `C-R01`)
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+## Daftar Dokumen UAS
 
-[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
+1. [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+2. [02 — Peer Review dan Uji Pengguna](02-review-dan-uji.qmd)
+3. [03 — Showcase UAS (Paper & Slide TAIDA + PUDAL)](03-showcase.qmd)
+4. [04 — Refleksi Individual](04-refleksi-individual.qmd)
+
+## Tautan Langsung Bukti TAIDA
+
+- **Paper TAIDA:** [bukti/paper-taida-ruly.qmd](bukti/paper-taida-ruly.qmd)
+- **Slide Presentasi TAIDA (RevealJS HTML):** [bukti/slide-taida-ruly.html](bukti/slide-taida-ruly.html)
+- **Sumber Slide QMD:** [bukti/slide-taida-ruly.qmd](bukti/slide-taida-ruly.qmd)

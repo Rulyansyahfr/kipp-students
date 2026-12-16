@@ -1,0 +1,62 @@
+---
+title: "Dari Ringkasan AI ke Sintesis Terverifikasi"
+subtitle: "Studi Kasus C-R01 (02.04.01) — Audit 10 Paper dengan Siklus PUDAL"
+author: "Rulyansyah Fajar Ramadhan (18225025) | Tim 03 — AI for Literature Research"
+date: "2026-12-16"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+---
+
+## 1. Target: Sasaran & Indikator Keberhasilan
+
+* **Pengguna:** Mahasiswa S1 (prasyarat: bacaan ilmiah dasar & LLM) yang menyusun tinjauan **5–10 paper**.
+* **Keluaran Operasional (35–45 menit untuk 2–3 paper awal):**
+  1. **100% DOI & identitas publikasi tervalidasi** pada sumber primer.
+  2. **3/3 angka atau klaim kunci** per paper tertelusur hingga nomor bagian/tabel PDF asli.
+  3. **1 matriks perbandingan + 1 paragraf sintesis** yang memisahkan korelasi potong lintang, eksperimen lab, dan studi longitudinal.
+
+---
+
+## 2. Attention: Mengapa Ringkasan AI Saja Berbahaya?
+
+* **Bukti Wawancara (R1, Tim 04):** AI memunculkan **3 referensi paper fiktif** saat *brainstorming* literatur (selaras dengan temuan halusinasi Adel & Alani, 2025).
+* **Jebakan Penyamarataan Metode pada Korpus Video Pendek & Atensi:**
+  * *Xie dkk. (2023):* survei potong lintang (*N* = 1.047, *r* = −0,23) $\rightarrow$ **bukan bukti kausalitas**.
+  * *Yan dkk. (2024):* studi EEG/ANT lab (*N* = 45 akhir) $\rightarrow$ objektif, tapi sampel kecil.
+  * *Qiu dkk. (2026):* longitudinal 3 gelombang (*RI-CLPM*) $\rightarrow$ memisahkan efek *within-person*.
+* **Temuan Uji (`U03`):** Tanpa daftar periksa, pembaca langsung menyimpulkan *"video pendek menurunkan atensi"* secara kausal.
+
+---
+
+## 3. Interest: Alur 6 Artefak C-R01 dalam Siklus PUDAL
+
+| Tahap PUDAL | Artefak Tim 03 + Tim 04 | Mekanisme & Keputusan Desain |
+| :--- | :--- | :--- |
+| **Perceive & Understand** | `K-R01` & `K-R02` | Validasi DOI & pembedahan struktur IMRaD sebelum memakai AI. |
+| **Decide & Act (Ekstraksi)** | `S-R01` & `P-R01` | Ekstraksi terstruktur wajib menyertakan lokasi bagian/tabel PDF. |
+| **Act (Sintesis)** | `S-R02` & `P-R02` | Matriks terpisah: 5 paper substantif (Kel. A) vs. 5 paper AI literatur (Kel. B). |
+| **Learn (Audit)** | *Second Verification* & `UR4` | Audit ulang angka tabel + uji keterbacaan pembaca luar (`Issue #73`, `PR #74`). |
+
+---
+
+## 4. Desire: Bukti Manfaat, Trade-Off, & Batas Jujur
+
+* **Bukti Hasil Uji:**
+  * **Skenario `U01–U03` (19–27 menit):** 2/3 profil mencapai **3/3 indikator**; 1 profil mencapai 2/3 indikator setelah koreksi klaim kausal.
+  * **Uji Pembaca Luar `UR4` (`Issue #73` / `PR #74`):** pembaca di luar Tim 03–04 mampu menelusuri angka matriks ke sintesis tanpa pendampingan lisan.
+* **Trade-Off Nyata:** Menambah **15–20 menit** verifikasi manual dibanding ringkasan AI instan, tetapi mencegah sitasi fiktif & salah tafsir statistik.
+* **Batas Keterbatasan:** `U01–U03` adalah skenario sebelum revisi `S-R01` (7 Des 2026); **uji ulang pasca-revisi** dan uji skala luas belum dilakukan.
+
+---
+
+## 5. Action: Uji Protokol Ini dalam 30 Menit
+
+1. **Menit 0–5 (`K-R02`):** Cek DOI 2 paper pilihan Anda langsung di laman jurnal/Crossref.
+2. **Menit 5–15 (`P-R01`):** Jalankan *Critical Paper Reader* dengan syarat wajib mencantumkan lokasi bagian/tabel.
+3. **Menit 15–25 (`S-R01`):** Cocokkan **3 angka kunci** dari AI ke PDF asli; koreksi bahasa kausal yang tidak berdasar.
+4. **Menit 25–30 (`S-R02` & `P-R02`):** Isi 5 kolom matriks (*Desain, Sampel, Instrumen, Temuan, Batas*) dan tulis 1 paragraf sintesis.
+
+> **Repositori & Umpan Balik:** `azral1962/kipp-triune-academic-commons` (`topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd`) — laporkan temuan audit Anda melalui **Issue** dengan tag kode `02.04.01`.

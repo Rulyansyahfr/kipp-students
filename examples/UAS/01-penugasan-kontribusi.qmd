@@ -1,8 +1,23 @@
 ---
-title: "Contoh — Penugasan dan Kontribusi"
+title: "Penugasan dan Kontribusi Proyek UAS"
 ---
 
-[Indeks](index.qmd) · [Template](../../portfolio/UAS/01-penugasan-kontribusi.qmd)
+[Indeks UAS](index.qmd) · [Review & Uji Pengguna](02-review-dan-uji.qmd) · [Showcase](03-showcase.qmd) · [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Identitas Penugasan
 
-Tim contoh mendapat modul konsep **K-R01** dan berkontribusi pada alur literatur dan riset. Dari tiga percakapan ilustratif, calon pengguna kesulitan membedakan judul yang relevan dari klaim yang benar-benar didukung abstrak. Tim menyusun latihan membaca kritis dengan artikel akses terbuka. Rani merancang pertanyaan, Eko menyusun contoh, dan Maya memeriksa sumber. Dalam submisi nyata, lampirkan kebutuhan pengguna yang disamarkan, Issue, PR, status, dan kontribusi seluruh anggota.
+- **Nama / NIM:** Rulyansyah Fajar Ramadhan / `18225025`
+- **Tema:** Tema 02 — *AI for Literature Research*
+- **Tim & Pasangan:** Tim 03 (pasangan integrasi: Tim 04)
+- **Peran Resmi:** `C` — Pengembang Studi Kasus Integratif (`02.04.01` / `C-R01`: *Sintesis Sepuluh Paper Terverifikasi*)
+- **Repositori Utama:** `https://github.com/azral1962/kipp-triune-academic-commons`
+
+## Rincian Kontribusi Teratribusi
+
+| Kode / Artefak | Peran & Pekerjaan Spesifik | Bukti Tautan |
+| :--- | :--- | :--- |
+| `02.04.01` (`C-R01`) | Melaksanakan pemeriksaan kedua (*second verification*) terhadap konsistensi identitas publikasi, lokasi bukti tabel/bagian, dan angka statistik pada 10 paper korpus C-R01. | [Issue #73](https://github.com/azral1962/kipp-triune-academic-commons/issues/73) · [PR #74](https://github.com/azral1962/kipp-triune-academic-commons/pull/74) |
+| `02.04.01` (`C-R01`) & `LP-02` | Melaksanakan pengujian pembaca eksternal (`UR4`) untuk menilai keterbacaan matriks literatur dan alur sintesis lintas paper bagi pengguna di luar Tim 03 dan Tim 04. | [PR #70](https://github.com/azral1962/kipp-triune-academic-commons/pull/70) · [PR #74](https://github.com/azral1962/kipp-triune-academic-commons/pull/74) |
+| Portofolio Individual UAS | Menyusun Paper TAIDA dan Slide Presentasi TAIDA 5 menit berbasis studi kasus `C-R01`. | [Paper TAIDA](bukti/paper-taida-ruly.qmd) · [Slide TAIDA](bukti/slide-taida-ruly.html) |
+
+*Catatan akuntabilitas:* Draf awal kerangka kasus `C-R01` dan matriks Kelompok A disusun oleh Kezia Josephine Manik (`18225001`), sedangkan integrasi wawancara dan artefak Tim 04 disusun oleh Keisha Nazla Ananta Putri (`18225059`). Kontribusi saya berfokus pada pemeriksaan kedua (*second verification*), pelaksanaan uji pembaca eksternal `UR4`, dan tindak lanjut revisi pada Issue #73 serta PR #74.

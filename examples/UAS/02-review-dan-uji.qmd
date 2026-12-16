@@ -1,8 +1,19 @@
 ---
-title: "Contoh — Review, Uji Pengguna, dan Revisi"
+title: "Peer Review dan Uji Pengguna"
 ---
 
-[Indeks](index.qmd) · [Template](../../portfolio/UAS/02-review-dan-uji.qmd)
+[Indeks UAS](index.qmd) · [Penugasan & Kontribusi](01-penugasan-kontribusi.qmd) · [Showcase](03-showcase.qmd) · [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Ringkasan Pengujian Pengguna Eksternal (`UR4`)
 
-Reviewer tim lain meminta peserta menuliskan kalimat abstrak yang mendukung pilihan mereka. Pada uji ilustratif, dua pengguna dapat memilih abstrak, tetapi satu menyamakan relevansi dengan kekuatan bukti. Maya menambahkan contoh tandingan dan Eko memperjelas petunjuk. Uji ulang pada satu pengguna memberi jawaban lebih spesifik; hasil ini belum menunjukkan efektivitas umum. AI membantu variasi pertanyaan; tim memeriksa contoh terhadap abstrak asli. Submisi nyata menautkan komentar review, catatan uji dan revisi.
+- **Kode Penguji:** `UR4` (mahasiswa S1 di luar Tim 03 dan Tim 04)
+- **Artefak yang Diuji:** Studi kasus integratif `C-R01` (`02.04.01` — *Sintesis Sepuluh Paper Terverifikasi*) beserta matriks perbandingan Kelompok A (5 paper substantif video pendek & atensi) dan Kelompok B (5 paper metodologis AI untuk penelitian literatur).
+- **Tujuan Uji:** Memeriksa apakah pembaca baru di luar tim pembuat mampu menelusuri hubungan antara klaim di dalam matriks literatur, lokasi bukti pada sumber primer, dan kesimpulan sintesis tanpa penjelasan lisan tambahan.
+
+### Hasil Pengamatan dan Tindak Lanjut
+
+| Aspek Pemeriksaan | Temuan Pengamatan (`UR4`) | Tindak Lanjut Revisi (`Issue #73` / `PR #74`) |
+| :--- | :--- | :--- |
+| **Ketertelusuran lokasi bukti** | Penguji dapat melacak angka utama pada matriks apabila nomor bagian atau tabel dicantumkan secara eksplisit di setiap baris. | Menambahkan dan memverifikasi ulang kolom lokasi bukti (bagian/tabel) pada seluruh sepuluh paper. |
+| **Pemisahan desain studi** | Penguji berpotensi menyamakan bobot bukti survei potong lintang dengan studi EEG laboratorium jika tidak diberi penanda sejak awal paragraf sintesis. | Memperjelas pemisahan interpretasi antara bukti korelasional, eksperimental, dan longitudinal pada bagian sintesis lintas sepuluh paper. |
+| **Kejujuran status pengujian** | Skenario `U01–U03` merujuk pada contoh `S-R01` versi sebelum 7 Desember 2026 (Xie dkk., 2023) sebelum pembaruan contoh menjadi Sci-Surf (Guo dkk., 2026). | Mencatat secara eksplisit bahwa uji ulang pasca-revisi 7 Desember 2026 belum dilakukan. |
