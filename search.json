@@ -3374,28 +3374,136 @@
   {
     "objectID": "examples/UAS/index.html",
     "href": "examples/UAS/index.html",
-    "title": "Contoh Portfolio Triune",
+    "title": "Portofolio UAS — II2100 KIPP",
     "section": "",
-    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nContoh fiktif tentang modul membaca abstrak secara kritis. Semua nama, percakapan, review dan hasil uji merupakan ilustrasi; tidak ada Issue atau PR nyata.\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual\n\nPanduan UAS · Penilaian\n\n\n\n Kembali ke atas",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\nMahasiswa: Rulyansyah Fajar Ramadhan (18225025)\nKelompok & Tema: Tim 03 — AI for Literature Research (Artefak 02.04.01 / C-R01)",
     "crumbs": [
       "Beranda",
       "Contoh UAS",
-      "Contoh Portfolio Triune"
+      "Portofolio UAS — II2100 KIPP"
     ]
+  },
+  {
+    "objectID": "examples/UAS/index.html#daftar-dokumen-uas",
+    "href": "examples/UAS/index.html#daftar-dokumen-uas",
+    "title": "Portofolio UAS — II2100 KIPP",
+    "section": "Daftar Dokumen UAS",
+    "text": "Daftar Dokumen UAS\n\n01 — Penugasan dan Kontribusi\n02 — Peer Review dan Uji Pengguna\n03 — Showcase UAS (Paper & Slide TAIDA + PUDAL)\n04 — Refleksi Individual",
+    "crumbs": [
+      "Beranda",
+      "Contoh UAS",
+      "Portofolio UAS — II2100 KIPP"
+    ]
+  },
+  {
+    "objectID": "examples/UAS/index.html#tautan-langsung-bukti-taida",
+    "href": "examples/UAS/index.html#tautan-langsung-bukti-taida",
+    "title": "Portofolio UAS — II2100 KIPP",
+    "section": "Tautan Langsung Bukti TAIDA",
+    "text": "Tautan Langsung Bukti TAIDA\n\nPaper TAIDA: bukti/paper-taida-ruly.qmd\nSlide Presentasi TAIDA (RevealJS HTML): bukti/slide-taida-ruly.html\nSumber Slide QMD: bukti/slide-taida-ruly.qmd",
+    "crumbs": [
+      "Beranda",
+      "Contoh UAS",
+      "Portofolio UAS — II2100 KIPP"
+    ]
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#abstrak",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#abstrak",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "1 Abstrak",
+    "text": "1 Abstrak\nPenggunaan model bahasa besar (LLM) untuk meringkas artikel ilmiah sering mempercepat tahap awal penelusuran pustaka, tetapi menimbulkan risiko sitasi fiktif, penyamarataan desain penelitian, dan kesalahan pembacaan statistik. Paper ini merumuskan protokol audit literatur berbasis studi kasus C-R01 (02.04.01) pada proyek Triune Academic Commons yang memadukan enam artefak pembelajaran ke dalam siklus PUDAL (Perceive, Understand, Decide, Act, Learn). Melalui penerapan pada sepuluh paper terverifikasi (lima paper substantif mengenai video pendek dan atensi, serta lima paper metodologis mengenai AI untuk tinjauan literatur), protokol ini menargetkan mahasiswa S1 mampu menyusun matriks perbandingan dan satu paragraf sintesis terverifikasi dalam 35–45 menit untuk 2–3 paper awal dengan 100% DOI tervalidasi dan 3/3 angka kunci tertelusur ke PDF asli.\nKata kunci: tinjauan literatur, verifikasi sitasi, sintesis ilmiah, PUDAL, TAIDA"
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#target-siapa-yang-dibantu-dan-ukuran-keberhasilannya",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#target-siapa-yang-dibantu-dan-ukuran-keberhasilannya",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "2 Target: Siapa yang Dibantu dan Ukuran Keberhasilannya",
+    "text": "2 Target: Siapa yang Dibantu dan Ukuran Keberhasilannya\nPaper ini ditujukan bagi mahasiswa S1 tingkat awal hingga menengah (prasyarat: mampu membaca artikel ilmiah berbahasa Inggris tingkat dasar dan mengoperasikan alat LLM generatif) yang sedang menyusun tinjauan pustaka atau sintesis 5 sampai 10 paper ilmiah untuk tugas kuliah maupun proposal penelitian.\nSetelah mengikuti alur kerja yang dirumuskan dalam studi kasus C-R01 (Sintesis Sepuluh Paper Terverifikasi, kode indeks 02.04.01), pengguna ditargetkan mampu menghasilkan satu matriks perbandingan lintas-paper dan satu paragraf sintesis berimbang dalam waktu 35–45 menit untuk 2–3 paper awal, dengan tiga indikator keberhasilan operasional:\n\n100% identitas publikasi tervalidasi: setiap paper yang dikutip memiliki judul, penulis, tahun, dan DOI aktif yang dicocokkan langsung ke laman penerbit atau basis data primer (bukan hanya dari keluaran AI).\nKetertelusuran klaim dan angka: minimal 3 dari 3 angka kunci atau klaim metodologis per paper menunjuk pada bagian, tabel, atau gambar spesifik pada naskah asli.\nPemisahan desain dan batas inferensi: sintesis akhir membedakan secara eksplisit antara temuan korelasional potong lintang (cross-sectional), pengukuran fisiologis laboratorium, dan model longitudinal tanpa menarik klaim kausalitas berlebihan."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "3 Attention: Mengapa Ringkasan AI Saja Berisiko dalam Tinjauan Literatur",
+    "text": "3 Attention: Mengapa Ringkasan AI Saja Berisiko dalam Tinjauan Literatur\nPenggunaan LLM untuk meringkas PDF dan membandingkan paper sering menciptakan ilusi kecepatan, padahal menyimpan tiga risiko konkret yang ditemukan dalam pengembangan proyek AI for Literature Research (Tim 03 dan Tim 04):\n\nReferensi fiktif pada tahap pencarian: dalam wawancara kebutuhan Tim 04, Responden 1 (mahasiswa STI) melaporkan pernah menerima tiga referensi paper yang ternyata tidak ada saat meminta AI melakukan brainstorming literatur. Temuan lapangan ini sejalan dengan eksperimen Adel dan Alani (2025) yang mendokumentasikan tingkat halusinasi sitasi yang signifikan ketika model bahasa generatif diminta menyintesis literatur tanpa penambatan sumber primer.\nPenyamarataan desain penelitian yang berbeda: dalam korpus substantif Kelompok A tentang penggunaan video pendek dan atensi mahasiswa, lima paper terverifikasi menggunakan rancangan yang tidak dapat digabung begitu saja:\n\nXie dkk. (2023) memakai survei potong lintang (N = 1.047) dengan model mediasi termoderasi dan menemukan korelasi negatif antara kecanduan video pendek dan kontrol atensi (r = −0,23), tetapi desainnya tidak membuktikan arah sebab-akibat jangka panjang.\nYan dkk. (2024) menggunakan pengukuran elektroensefalografi (EEG) dan Attention Network Test (ANT) di laboratorium, yang menangkap perubahan komponen atensi eksekutif secara objektif dalam durasi paparan singkat, namun dengan ukuran sampel kecil (N = 45 pada analisis akhir, berbeda dari total perekrutan awal) sehingga generalisasi populasinya terbatas.\nQiu dkk. (2026) menerapkan model longitudinal tiga gelombang (RI-CLPM) pada mahasiswi untuk memisahkan efek dalam-individu (within-person) dari perbedaan antar-individu.\n\nKeluaran AI yang terlalu panjang dan menyembunyikan hasil tidak signifikan: dalam uji berbasis skenario (U02 dan U03), pengguna pemula sempat keliru menyimpulkan bahwa “video pendek menurunkan kontrol atensi secara langsung” serta melewatkan hasil tidak signifikan pada Tabel 3 karena keluaran AI tidak memisahkan antara temuan utama dan batas statistik.\n\nKontras antara efisiensi AI dan kerapuhan akurasinya menuntut protokol kerja yang menempatkan manusia sebagai verifikator utama pada setiap titik keputusan."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "4 Interest: Mekanisme Alur Enam Artefak dalam Siklus PUDAL",
+    "text": "4 Interest: Mekanisme Alur Enam Artefak dalam Siklus PUDAL\nAlih-alih menyerahkan seluruh proses tinjauan pustaka ke dalam satu prompt tunggal, studi kasus C-R01 (02.04.01) mengikat enam artefak dari Tim 03 dan Tim 04 ke dalam siklus kerja PUDAL (Perceive, Understand, Decide, Act, Learn):\n\n\n\n\n\n\n\n\nTahap PUDAL\nPeran Artefak & Mekanisme Kerja\nAlternatif yang Dibandingkan & Alasan Pilihan\n\n\n\n\nPerceive & Understand\nK-R01 (02.01.01) & K-R02 (02.01.02): membekali pembaca cara membedah struktur IMRaD, membedakan korelasi vs. kausalitas, serta menyusun kata kunci dan memvalidasi DOI sebelum memakai AI.\nAlternatif: langsung mengunggah PDF ke AI. Keputusan: ditolak karena tanpa pemahaman struktur metode, pengguna tidak tahu bagian mana yang harus diverifikasi (terbukti pada U01 yang membutuhkan penjelasan istilah efek tidak langsung dan selang kepercayaan).\n\n\nDecide & Act (Ekstraksi)\nS-R01 (02.02.01) & P-R01 (02.03.01): mengekstrak rancangan, sampel, instrumen, hasil statistik, dan keterbatasan tiap paper secara terpisah dengan wajib menyertakan lokasi bukti (bagian/tabel).\nAlternatif: ringkasan bebas 1 paragraf. Keputusan: dipilih ekstraksi terstruktur berbasis bukti agar setiap angka (misal N = 1.047 pada Xie dkk., 2023 atau perbedaan 45 vs. 48 partisipan pada Yan dkk., 2024) dapat diaudit ulang.\n\n\nAct (Sintesis)\nS-R02 (02.02.02) & P-R02 (02.03.02): memetakan 10 paper (5 substantif Kelompok A + 5 metodologis Kelompok B seperti Bolaños dkk., 2024; Asai dkk., 2026; Fabiano dkk., 2024; Nguyen-Trung dkk., 2024) ke dalam matriks perbandingan dan merumuskan research gap.\nAlternatif: menggabungkan 10 paper dalam satu kali prompt sintesis. Keputusan: dipisah menjadi dua kelompok bukti (substantif vs. metodologis) supaya evaluasi alat AI tidak bercampur dengan klaim psikologi kognitif.\n\n\nLearn (Audit & Revisi)\nPemeriksaan Kedua (Second Verification) & Uji Pembaca Luar (UR4): mengaudit konsistensi angka antar-tabel, menandai ketidaksesuaian statistik, dan menguji keterbacaan matriks pada pengguna di luar tim.\nAlternatif: mengandalkan pemeriksaan tunggal pembuat draf. Keputusan: pemeriksaan kedua dan uji eksternal (UR4, terdokumentasi pada Issue #73 dan PR #74) berhasil menangkap asumsi tersembunyi pada keterbacaan matriks bagi pembaca baru."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "5 Desire: Manfaat Realistis, Bukti Uji, dan Batas Keterbatasan",
+    "text": "5 Desire: Manfaat Realistis, Bukti Uji, dan Batas Keterbatasan\nPenerapan alur C-R01 memberikan manfaat praktis yang terukur, tetapi tetap memiliki batasan yang harus dinyatakan secara transparan:\n\nPeningkatan ketertelusuran dan ketepatan interpretasi:\n\nPada uji berbasis skenario (U01–U03, durasi 19–27 menit), 2 dari 3 profil mencapai 3 dari 3 indikator keberhasilan (ketertelusuran lokasi bukti, kehati-hatian membedakan korelasi vs. kausalitas, dan identifikasi perbedaan metode antarpaper), sedangkan 1 profil (U03) mencapai 2 dari 3 indikator setelah mengoreksi klaim kausalnya menggunakan daftar periksa.\nPada pengujian eksternal UR4 yang saya laksanakan pada bagian akhir integrasi C-R01 (Issue #73 dan PR #74), pembaca di luar tim penyusun dapat menelusuri hubungan antara matriks literatur dan kesimpulan sintesis tanpa penjelasan lisan tambahan, sekaligus memberikan masukan untuk memperjelas catatan batas desain penelitian.\n\nTrade-off waktu vs. reliabilitas:\n\nMenggunakan protokol C-R01 memang lebih lambat dibanding meminta ringkasan instan 30 detik dari LLM, karena pengguna wajib membuka PDF asli untuk memverifikasi minimal tiga klaim kunci per paper. Namun, trade-off waktu 15–20 menit ini mencegah risiko fatal berupa sitasi fiktif dan salah tafsir statistik dalam karya ilmiah.\n\nKeterbatasan yang masih terbuka (kejujuran akademik):\n\nData U01–U03 merupakan skenario terstruktur atas persetujuan pengampu terhadap versi S-R01 sebelum 7 Desember 2026 (yang masih memakai contoh Xie dkk., 2023 sebelum diperbarui menjadi Sci-Surf oleh Guo dkk., 2026), sehingga uji ulang pasca-revisi belum dilakukan.\nPengujian eksternal (UR4) baru melibatkan skala pembaca terbatas dan belum mengukur retensi kemampuan pengguna dalam jangka panjang."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "6 Action: Langkah Pertama yang Dapat Langsung Anda Jalankan (30 Menit)",
+    "text": "6 Action: Langkah Pertama yang Dapat Langsung Anda Jalankan (30 Menit)\nJika Anda sedang menyusun tinjauan pustaka dengan bantuan AI hari ini, jalankan empat langkah audit berikut dalam 30 menit pada 2 paper utama Anda:\n\nMenit 0–5 — Validasi Identitas Primer (K-R02): ambil dua referensi dari daftar bacaan atau saran AI Anda, buka DOI-nya langsung di laman jurnal/Crossref, dan pastikan judul, tahun, serta nama penulis cocok 100%. Ganti referensi apa pun yang tidak memiliki DOI terverifikasi.\nMenit 5–15 — Ekstraksi Terstruktur Berlokasi Bukti (P-R01): jalankan prompt Critical Paper Reader pada teks PDF masing-masing paper. Wajibkan keluaran mencantumkan nomor bagian atau nomor tabel untuk setiap angka sampel, instrumen, dan hasil uji statistik.\nMenit 15–25 — Audit Tiga Klaim Kunci terhadap PDF Asli (S-R01): pilih 3 angka atau klaim terpenting dari keluaran AI, lalu cocokkan langsung ke tabel/paragraf pada PDF asli. Tandai jika AI mengubah hubungan korelasional menjadi kalimat sebab-akibat atau melewatkan hasil yang tidak signifikan.\nMenit 25–30 — Isi Matriks & Tulis 1 Paragraf Sintesis (S-R02 & P-R02): masukkan kedua paper ke dalam kolom matriks (Desain, Sampel, Instrumen, Temuan Utama, Keterbatasan), lalu tulis satu paragraf perbandingan yang diawali dengan perbedaan desainnya.\n\nJalur Umpan Balik dan Replikasi: Seluruh artefak, matriks 10 paper, dan catatan pemeriksaan kedua dapat diakses pada repositori proyek azral1962/kipp-triune-academic-commons pada berkas topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd serta jejak diskusi pada Issue #73 dan PR #74. Jika Anda menemukan ketidaksesuaian angka atau kesulitan mengikuti langkah matriks, buka Issue baru dengan menyertakan kode artefak (02.04.01), lokasi tabel yang diuji, dan hasil pengamatan Anda."
+  },
+  {
+    "objectID": "examples/UAS/bukti/paper-taida-ruly.html#daftar-rujukan-terverifikasi-korpus-c-r01",
+    "href": "examples/UAS/bukti/paper-taida-ruly.html#daftar-rujukan-terverifikasi-korpus-c-r01",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01",
+    "section": "7 Daftar Rujukan Terverifikasi (Korpus C-R01)",
+    "text": "7 Daftar Rujukan Terverifikasi (Korpus C-R01)\n\nKelompok A (Substantif — Video Pendek & Atensi): Xie dkk. (2023), Frontiers in Psychology (10.3389/fpsyg.2023.1298361); Yan dkk. (2024), Frontiers in Human Neuroscience (10.3389/fnhum.2024.1383913); Luo dkk. (2025), Behavioral Sciences (10.3390/bs15081070); Qiu dkk. (2026), Behavioral Sciences (10.3390/bs16112195); Wang dkk. (2026), Discover Psychology (10.1007/s44202-026-00867-5).\nKelompok B (Metodologis — AI untuk Penelitian Literatur): Bolaños dkk. (2024), Artificial Intelligence Review (10.1007/s10462-024-10902-3); Adel & Alani (2025), AI & Society (10.1007/s00146-025-02406-7); Asai dkk. (2026), Nature (10.1038/s41586-025-10072-4); Fabiano dkk. (2024), JCPP Advances (10.1002/jcv2.12234); Nguyen-Trung dkk. (2024), Human Behavior and Emerging Technologies (10.1155/2024/8815424)."
   },
   {
     "objectID": "examples/UAS/03-showcase.html",
     "href": "examples/UAS/03-showcase.html",
-    "title": "Contoh — Showcase dan Hasil",
+    "title": "Showcase UAS — AI for Literature Research (Tim 03)",
     "section": "",
-    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nTim memperagakan latihan memilih dua abstrak. Setelah menunjukkan pilihan, pengguna diminta menunjuk kalimat yang mendukung keputusan dan menjelaskan batas klaimnya. Pertanyaan panel contoh: apakah latihan berlaku untuk bidang lain? Tim menjelaskan bahwa uji hanya memakai dua abstrak dan mengusulkan perluasan contoh sebelum mengklaim transfer. Dalam submisi nyata, tautkan materi dan bukti showcase serta tanggapan reviewer.\n\n\n\n Kembali ke atas"
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\nIndeks UAS · Penugasan & Kontribusi · Review & Uji Pengguna · Refleksi Individual"
+  },
+  {
+    "objectID": "examples/UAS/03-showcase.html#paper-dan-slide-taida-individual",
+    "href": "examples/UAS/03-showcase.html#paper-dan-slide-taida-individual",
+    "title": "Showcase UAS — AI for Literature Research (Tim 03)",
+    "section": "Paper dan Slide TAIDA (Individual)",
+    "text": "Paper dan Slide TAIDA (Individual)\n\nPaper TAIDA: Buka Paper TAIDA — Rulyansyah Fajar Ramadhan (18225025)\nSlide Presentasi TAIDA (5 Menit): Buka Slide RevealJS (Layar Penuh) · Sumber QMD"
+  },
+  {
+    "objectID": "examples/UAS/03-showcase.html#ringkasan-demonstrasi-siklus-pudal-c-r01-02.04.01",
+    "href": "examples/UAS/03-showcase.html#ringkasan-demonstrasi-siklus-pudal-c-r01-02.04.01",
+    "title": "Showcase UAS — AI for Literature Research (Tim 03)",
+    "section": "Ringkasan Demonstrasi Siklus PUDAL (C-R01 — 02.04.01)",
+    "text": "Ringkasan Demonstrasi Siklus PUDAL (C-R01 — 02.04.01)\n\n\n\nTahap PUDAL\nFokus Kegiatan\nBukti & Tautan Repositori\n\n\n\n\nPerceive\nMengidentifikasi kendala mahasiswa (referensi fiktif AI, sulit memahami metode teknis, dan kesulitan menyintesis banyak paper) dari wawancara R1–R3.\ntopics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd\n\n\nUnderstand\nMemetakan struktur IMRaD (K-R01) dan prosedur validasi DOI/sumber primer (K-R02) untuk 10 paper (5 substantif video pendek & atensi, 5 metodologis AI literatur).\nPR #40 (K-R01), PR #12 (P-R01), PR #13 (S-R01)\n\n\nDecide\nMemilih alur ekstraksi terstruktur berbasis bukti dan memisahkan matriks Kelompok A (substantif) dan Kelompok B (metodologis) dibanding sintesis satu langkah.\nBagian Alternatif dan Keputusan pada C-R01\n\n\nAct\nMenjalankan pemeriksaan kedua (second verification) terhadap 10 paper korpus C-R01 dan mengintegrasikan matriks ke dalam studi kasus bersama Tim 03 + Tim 04.\nIssue #73 dan PR #74\n\n\nLearn\nMengevaluasi keterbacaan matriks melalui uji pembaca luar (UR4), menindaklanjuti checklist integrasi, dan mendokumentasikan keterbatasan uji ulang pasca-revisi 7 Des 2026.\nPR #70 dan PR #74"
   },
   {
     "objectID": "examples/UAS/01-penugasan-kontribusi.html",
     "href": "examples/UAS/01-penugasan-kontribusi.html",
-    "title": "Contoh — Penugasan dan Kontribusi",
+    "title": "Penugasan dan Kontribusi Proyek UAS",
     "section": "",
-    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nTim contoh mendapat modul konsep K-R01 dan berkontribusi pada alur literatur dan riset. Dari tiga percakapan ilustratif, calon pengguna kesulitan membedakan judul yang relevan dari klaim yang benar-benar didukung abstrak. Tim menyusun latihan membaca kritis dengan artikel akses terbuka. Rani merancang pertanyaan, Eko menyusun contoh, dan Maya memeriksa sumber. Dalam submisi nyata, lampirkan kebutuhan pengguna yang disamarkan, Issue, PR, status, dan kontribusi seluruh anggota.\n\n\n\n Kembali ke atas"
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\nIndeks UAS · Review & Uji Pengguna · Showcase · Refleksi Individual"
+  },
+  {
+    "objectID": "examples/UAS/01-penugasan-kontribusi.html#identitas-penugasan",
+    "href": "examples/UAS/01-penugasan-kontribusi.html#identitas-penugasan",
+    "title": "Penugasan dan Kontribusi Proyek UAS",
+    "section": "Identitas Penugasan",
+    "text": "Identitas Penugasan\n\nNama / NIM: Rulyansyah Fajar Ramadhan / 18225025\nTema: Tema 02 — AI for Literature Research\nTim & Pasangan: Tim 03 (pasangan integrasi: Tim 04)\nPeran Resmi: C — Pengembang Studi Kasus Integratif (02.04.01 / C-R01: Sintesis Sepuluh Paper Terverifikasi)\nRepositori Utama: https://github.com/azral1962/kipp-triune-academic-commons"
+  },
+  {
+    "objectID": "examples/UAS/01-penugasan-kontribusi.html#rincian-kontribusi-teratribusi",
+    "href": "examples/UAS/01-penugasan-kontribusi.html#rincian-kontribusi-teratribusi",
+    "title": "Penugasan dan Kontribusi Proyek UAS",
+    "section": "Rincian Kontribusi Teratribusi",
+    "text": "Rincian Kontribusi Teratribusi\n\n\n\nKode / Artefak\nPeran & Pekerjaan Spesifik\nBukti Tautan\n\n\n\n\n02.04.01 (C-R01)\nMelaksanakan pemeriksaan kedua (second verification) terhadap konsistensi identitas publikasi, lokasi bukti tabel/bagian, dan angka statistik pada 10 paper korpus C-R01.\nIssue #73 · PR #74\n\n\n02.04.01 (C-R01) & LP-02\nMelaksanakan pengujian pembaca eksternal (UR4) untuk menilai keterbacaan matriks literatur dan alur sintesis lintas paper bagi pengguna di luar Tim 03 dan Tim 04.\nPR #70 · PR #74\n\n\nPortofolio Individual UAS\nMenyusun Paper TAIDA dan Slide Presentasi TAIDA 5 menit berbasis studi kasus C-R01.\nPaper TAIDA · Slide TAIDA\n\n\n\nCatatan akuntabilitas: Draf awal kerangka kasus C-R01 dan matriks Kelompok A disusun oleh Kezia Josephine Manik (18225001), sedangkan integrasi wawancara dan artefak Tim 04 disusun oleh Keisha Nazla Ananta Putri (18225059). Kontribusi saya berfokus pada pemeriksaan kedua (second verification), pelaksanaan uji pembaca eksternal UR4, dan tindak lanjut revisi pada Issue #73 serta PR #74."
   },
   {
     "objectID": "course/week-14.html",
@@ -4656,16 +4764,65 @@
   {
     "objectID": "examples/UAS/02-review-dan-uji.html",
     "href": "examples/UAS/02-review-dan-uji.html",
-    "title": "Contoh — Review, Uji Pengguna, dan Revisi",
+    "title": "Peer Review dan Uji Pengguna",
     "section": "",
-    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nReviewer tim lain meminta peserta menuliskan kalimat abstrak yang mendukung pilihan mereka. Pada uji ilustratif, dua pengguna dapat memilih abstrak, tetapi satu menyamakan relevansi dengan kekuatan bukti. Maya menambahkan contoh tandingan dan Eko memperjelas petunjuk. Uji ulang pada satu pengguna memberi jawaban lebih spesifik; hasil ini belum menunjukkan efektivitas umum. AI membantu variasi pertanyaan; tim memeriksa contoh terhadap abstrak asli. Submisi nyata menautkan komentar review, catatan uji dan revisi.\n\n\n\n Kembali ke atas"
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\nIndeks UAS · Penugasan & Kontribusi · Showcase · Refleksi Individual"
+  },
+  {
+    "objectID": "examples/UAS/02-review-dan-uji.html#ringkasan-pengujian-pengguna-eksternal-ur4",
+    "href": "examples/UAS/02-review-dan-uji.html#ringkasan-pengujian-pengguna-eksternal-ur4",
+    "title": "Peer Review dan Uji Pengguna",
+    "section": "Ringkasan Pengujian Pengguna Eksternal (UR4)",
+    "text": "Ringkasan Pengujian Pengguna Eksternal (UR4)\n\nKode Penguji: UR4 (mahasiswa S1 di luar Tim 03 dan Tim 04)\nArtefak yang Diuji: Studi kasus integratif C-R01 (02.04.01 — Sintesis Sepuluh Paper Terverifikasi) beserta matriks perbandingan Kelompok A (5 paper substantif video pendek & atensi) dan Kelompok B (5 paper metodologis AI untuk penelitian literatur).\nTujuan Uji: Memeriksa apakah pembaca baru di luar tim pembuat mampu menelusuri hubungan antara klaim di dalam matriks literatur, lokasi bukti pada sumber primer, dan kesimpulan sintesis tanpa penjelasan lisan tambahan.\n\n\nHasil Pengamatan dan Tindak Lanjut\n\n\n\n\n\n\n\n\nAspek Pemeriksaan\nTemuan Pengamatan (UR4)\nTindak Lanjut Revisi (Issue #73 / PR #74)\n\n\n\n\nKetertelusuran lokasi bukti\nPenguji dapat melacak angka utama pada matriks apabila nomor bagian atau tabel dicantumkan secara eksplisit di setiap baris.\nMenambahkan dan memverifikasi ulang kolom lokasi bukti (bagian/tabel) pada seluruh sepuluh paper.\n\n\nPemisahan desain studi\nPenguji berpotensi menyamakan bobot bukti survei potong lintang dengan studi EEG laboratorium jika tidak diberi penanda sejak awal paragraf sintesis.\nMemperjelas pemisahan interpretasi antara bukti korelasional, eksperimental, dan longitudinal pada bagian sintesis lintas sepuluh paper.\n\n\nKejujuran status pengujian\nSkenario U01–U03 merujuk pada contoh S-R01 versi sebelum 7 Desember 2026 (Xie dkk., 2023) sebelum pembaruan contoh menjadi Sci-Surf (Guo dkk., 2026).\nMencatat secara eksplisit bahwa uji ulang pasca-revisi 7 Desember 2026 belum dilakukan."
   },
   {
     "objectID": "examples/UAS/04-refleksi-individual.html",
     "href": "examples/UAS/04-refleksi-individual.html",
-    "title": "Contoh — Refleksi Individual",
+    "title": "Refleksi Individual",
     "section": "",
-    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nRani (fiktif): Saya merancang pertanyaan untuk calon pengguna. Awalnya saya berasumsi mereka membutuhkan daftar istilah. Percakapan memperlihatkan mereka lebih kesulitan menunjukkan bukti yang mendukung klaim. Saya mengganti daftar dengan pertanyaan latihan yang meminta kalimat sumber. Saya memeriksa hasil saran AI terhadap teks dan menolak contoh rujukan yang tidak dapat ditemukan. Berikutnya saya akan menguji latihan pada artikel dari bidang lain. Dalam pengumpulan nyata, saya menautkan kontribusi dan tanggapan terhadap review.\n\n\n\n Kembali ke atas"
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\nIndeks · Contoh"
+  },
+  {
+    "objectID": "examples/UAS/04-refleksi-individual.html#rulyansyah-fajar-ramadhan-18225025",
+    "href": "examples/UAS/04-refleksi-individual.html#rulyansyah-fajar-ramadhan-18225025",
+    "title": "Refleksi Individual",
+    "section": "Rulyansyah Fajar Ramadhan – 18225025",
+    "text": "Rulyansyah Fajar Ramadhan – 18225025\n\nKontribusi: Saya bertugas sebagai anggota pengembang studi kasus integratif C-R01 (02.04.01 — Sintesis Sepuluh Paper Terverifikasi) pada tema AI for Literature Research (Tim 03, pasangan Tim 04). Setelah penyusunan draf awal kerangka kasus dan matriks oleh ketua tim, saya mengambil peran pada tahap akhir integrasi untuk melaksanakan pemeriksaan kedua (second verification) terhadap sepuluh paper korpus C-R01—mencocokkan ulang identitas publikasi, ukuran sampel, instrumen, dan kesesuaian klaim statistik antar-tabel—serta menjalankan pengujian pembaca eksternal (UR4) untuk menilai kejelasan alur matriks bagi pengguna di luar tim penyusun. Seluruh proses tindak lanjut tersebut tercatat pada Issue #73, PR #74, dan komentar integrasi pada PR #70.\nKomunikasi dan kolaborasi: Melalui pengujian pembaca eksternal (UR4) dan sinkronisasi checklist integrasi dengan anggota Tim 03 serta Tim 04, ditemukan bahwa pembaca baru di luar tim masih berisiko menyamakan temuan studi survei potong lintang (cross-sectional) dengan studi eksperimental laboratorium apabila perbedaan rancangan tidak dinyatakan secara eksplisit pada pengantar matriks dan kesimpulan sintesis. Menindaklanjuti temuan tersebut, saya membuka Issue #73 dan mengajukan perubahan melalui PR #74 untuk memperjelas catatan lokasi bukti pada matriks sepuluh paper, menambahkan pembatasan inferensi kausal pada paragraf sintesis, serta melengkapi dokumentasi status evaluasi agar konsisten dengan alur Learning Path tema 02 (LP-02).\nIntegritas AI: Dalam pengerjaan artefak proyek maupun penyusunan Paper dan Slide TAIDA, AI dimanfaatkan secara terbatas sebagai alat bantu untuk memeriksa konsistensi struktur penulisan, membandingkan alternatif kerangka penyajian, dan menyunting keterbacaan bahasa. AI tidak digunakan sebagai sumber rujukan ilmiah; setiap judul artikel, DOI, angka sampel (seperti N = 1.047 pada Xie dkk., 2023 dan N = 45 pada analisis akhir Yan dkk., 2024), serta arah hubungan statistik diverifikasi langsung terhadap sumber primer. Selain itu, keterbatasan pengujian—bahwa skenario U01–U03 disusun atas persetujuan pengampu sebelum pembaruan contoh S-R01 tanggal 7 Desember 2026 dan uji skala luas pasca-revisi belum dilakukan—dicatat secara jujur tanpa merekayasa data.\nPembelajaran: Pengalaman mengaudit keluaran AI pada sepuluh paper menunjukkan bahwa kecepatan ringkasan generatif sering menyembunyikan nuansa metodologis, terutama perbedaan antara korelasi dan kausalitas serta hasil uji yang tidak signifikan. Untuk perbaikan pada kolaborasi proyek berikutnya, pembagian tugas teknis berbasis Git (branch, Issue, dan PR) serta penjadwalan uji pengguna eksternal perlu dimulai sejak minggu pertama pengembangan draf agar setiap revisi memiliki waktu yang cukup untuk diuji ulang sebelum pengumpulan akhir."
+  },
+  {
+    "objectID": "examples/UAS/bukti/slide-taida-ruly.html#target-sasaran-indikator-keberhasilan",
+    "href": "examples/UAS/bukti/slide-taida-ruly.html#target-sasaran-indikator-keberhasilan",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi",
+    "section": "1. Target: Sasaran & Indikator Keberhasilan",
+    "text": "1. Target: Sasaran & Indikator Keberhasilan\n\nPengguna: Mahasiswa S1 (prasyarat: bacaan ilmiah dasar & LLM) yang menyusun tinjauan 5–10 paper.\nKeluaran Operasional (35–45 menit untuk 2–3 paper awal):\n\n100% DOI & identitas publikasi tervalidasi pada sumber primer.\n3/3 angka atau klaim kunci per paper tertelusur hingga nomor bagian/tabel PDF asli.\n1 matriks perbandingan + 1 paragraf sintesis yang memisahkan korelasi potong lintang, eksperimen lab, dan studi longitudinal."
+  },
+  {
+    "objectID": "examples/UAS/bukti/slide-taida-ruly.html#attention-mengapa-ringkasan-ai-saja-berbahaya",
+    "href": "examples/UAS/bukti/slide-taida-ruly.html#attention-mengapa-ringkasan-ai-saja-berbahaya",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi",
+    "section": "2. Attention: Mengapa Ringkasan AI Saja Berbahaya?",
+    "text": "2. Attention: Mengapa Ringkasan AI Saja Berbahaya?\n\nBukti Wawancara (R1, Tim 04): AI memunculkan 3 referensi paper fiktif saat brainstorming literatur (selaras dengan temuan halusinasi Adel & Alani, 2025).\nJebakan Penyamarataan Metode pada Korpus Video Pendek & Atensi:\n\nXie dkk. (2023): survei potong lintang (N = 1.047, r = −0,23) \\(\\rightarrow\\) bukan bukti kausalitas.\nYan dkk. (2024): studi EEG/ANT lab (N = 45 akhir) \\(\\rightarrow\\) objektif, tapi sampel kecil.\nQiu dkk. (2026): longitudinal 3 gelombang (RI-CLPM) \\(\\rightarrow\\) memisahkan efek within-person.\n\nTemuan Uji (U03): Tanpa daftar periksa, pembaca langsung menyimpulkan “video pendek menurunkan atensi” secara kausal."
+  },
+  {
+    "objectID": "examples/UAS/bukti/slide-taida-ruly.html#interest-alur-6-artefak-c-r01-dalam-siklus-pudal",
+    "href": "examples/UAS/bukti/slide-taida-ruly.html#interest-alur-6-artefak-c-r01-dalam-siklus-pudal",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi",
+    "section": "3. Interest: Alur 6 Artefak C-R01 dalam Siklus PUDAL",
+    "text": "3. Interest: Alur 6 Artefak C-R01 dalam Siklus PUDAL\n\n\n\n\n\n\n\n\nTahap PUDAL\nArtefak Tim 03 + Tim 04\nMekanisme & Keputusan Desain\n\n\n\n\nPerceive & Understand\nK-R01 & K-R02\nValidasi DOI & pembedahan struktur IMRaD sebelum memakai AI.\n\n\nDecide & Act (Ekstraksi)\nS-R01 & P-R01\nEkstraksi terstruktur wajib menyertakan lokasi bagian/tabel PDF.\n\n\nAct (Sintesis)\nS-R02 & P-R02\nMatriks terpisah: 5 paper substantif (Kel. A) vs. 5 paper AI literatur (Kel. B).\n\n\nLearn (Audit)\nSecond Verification & UR4\nAudit ulang angka tabel + uji keterbacaan pembaca luar (Issue #73, PR #74)."
+  },
+  {
+    "objectID": "examples/UAS/bukti/slide-taida-ruly.html#desire-bukti-manfaat-trade-off-batas-jujur",
+    "href": "examples/UAS/bukti/slide-taida-ruly.html#desire-bukti-manfaat-trade-off-batas-jujur",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi",
+    "section": "4. Desire: Bukti Manfaat, Trade-Off, & Batas Jujur",
+    "text": "4. Desire: Bukti Manfaat, Trade-Off, & Batas Jujur\n\nBukti Hasil Uji:\n\nSkenario U01–U03 (19–27 menit): 2/3 profil mencapai 3/3 indikator; 1 profil mencapai 2/3 indikator setelah koreksi klaim kausal.\nUji Pembaca Luar UR4 (Issue #73 / PR #74): pembaca di luar Tim 03–04 mampu menelusuri angka matriks ke sintesis tanpa pendampingan lisan.\n\nTrade-Off Nyata: Menambah 15–20 menit verifikasi manual dibanding ringkasan AI instan, tetapi mencegah sitasi fiktif & salah tafsir statistik.\nBatas Keterbatasan: U01–U03 adalah skenario sebelum revisi S-R01 (7 Des 2026); uji ulang pasca-revisi dan uji skala luas belum dilakukan."
+  },
+  {
+    "objectID": "examples/UAS/bukti/slide-taida-ruly.html#action-uji-protokol-ini-dalam-30-menit",
+    "href": "examples/UAS/bukti/slide-taida-ruly.html#action-uji-protokol-ini-dalam-30-menit",
+    "title": "Dari Ringkasan AI ke Sintesis Terverifikasi",
+    "section": "5. Action: Uji Protokol Ini dalam 30 Menit",
+    "text": "5. Action: Uji Protokol Ini dalam 30 Menit\n\nMenit 0–5 (K-R02): Cek DOI 2 paper pilihan Anda langsung di laman jurnal/Crossref.\nMenit 5–15 (P-R01): Jalankan Critical Paper Reader dengan syarat wajib mencantumkan lokasi bagian/tabel.\nMenit 15–25 (S-R01): Cocokkan 3 angka kunci dari AI ke PDF asli; koreksi bahasa kausal yang tidak berdasar.\nMenit 25–30 (S-R02 & P-R02): Isi 5 kolom matriks (Desain, Sampel, Instrumen, Temuan, Batas) dan tulis 1 paragraf sintesis.\n\n\nRepositori & Umpan Balik: azral1962/kipp-triune-academic-commons (topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) — laporkan temuan audit Anda melalui Issue dengan tag kode 02.04.01."
   },
   {
     "objectID": "examples/UTS/hasil_1.html",

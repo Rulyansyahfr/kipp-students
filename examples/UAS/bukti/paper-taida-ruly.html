@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Rulyansyah Fajar Ramadhan (18225025) — Tim 03 (AI for Literature Research)">
+
+<title>Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01 – Portfolio KIPP-2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<link href="../../../assets/logo.png" rel="icon" type="image/png">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-83370a0b36ae711d5a02906806056d40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../../../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../portfolio/index.html"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../../examples/index.html" aria-current="page"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item">Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Portfolio Mingguan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Contoh UAS</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portofolio UAS — II2100 KIPP</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Minggu 1–5</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 1 — Character Map</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 2 — Intra-Self Journal</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 3 — Relationship Conversation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 4 — Five-Language Translation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 5 — Discovery Interview</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Minggu 6–10</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 6 — Target–Attention Challenge</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 7 — Interest Pitch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 8 — Jawaban UTS KIPP 2026</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 9 — Desire-State Communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 10 — Action &amp; Agreement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Minggu 11–15</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 11 — Multi-Person Negotiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 12 — Community Communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 13 — Public Contribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 14 — AI-Mediated Communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../examples/week-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Contoh Minggu 15 — Capstone Performance</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#abstrak" id="toc-abstrak" class="nav-link active" data-scroll-target="#abstrak"><span class="header-section-number">1</span> Abstrak</a></li>
+  <li><a href="#target-siapa-yang-dibantu-dan-ukuran-keberhasilannya" id="toc-target-siapa-yang-dibantu-dan-ukuran-keberhasilannya" class="nav-link" data-scroll-target="#target-siapa-yang-dibantu-dan-ukuran-keberhasilannya"><span class="header-section-number">2</span> Target: Siapa yang Dibantu dan Ukuran Keberhasilannya</a></li>
+  <li><a href="#attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur" id="toc-attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur" class="nav-link" data-scroll-target="#attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur"><span class="header-section-number">3</span> Attention: Mengapa Ringkasan AI Saja Berisiko dalam Tinjauan Literatur</a></li>
+  <li><a href="#interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal" id="toc-interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal" class="nav-link" data-scroll-target="#interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal"><span class="header-section-number">4</span> Interest: Mekanisme Alur Enam Artefak dalam Siklus PUDAL</a></li>
+  <li><a href="#desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan" id="toc-desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan" class="nav-link" data-scroll-target="#desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan"><span class="header-section-number">5</span> Desire: Manfaat Realistis, Bukti Uji, dan Batas Keterbatasan</a></li>
+  <li><a href="#action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit" id="toc-action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit" class="nav-link" data-scroll-target="#action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit"><span class="header-section-number">6</span> Action: Langkah Pertama yang Dapat Langsung Anda Jalankan (30 Menit)</a></li>
+  <li><a href="#daftar-rujukan-terverifikasi-korpus-c-r01" id="toc-daftar-rujukan-terverifikasi-korpus-c-r01" class="nav-link" data-scroll-target="#daftar-rujukan-terverifikasi-korpus-c-r01"><span class="header-section-number">7</span> Daftar Rujukan Terverifikasi (Korpus C-R01)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+<aside class="callout callout-style-default callout-note"><div class="callout-body"><strong>Contoh fiktif untuk pembelajaran.</strong> Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.</div></aside>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Dari Ringkasan AI ke Sintesis Terverifikasi: Protokol Audit Sepuluh Paper dalam Studi Kasus C-R01</h1>
+<p class="subtitle lead">Paper TAIDA — UAS II2100 Komunikasi Interpersonal dan Publik</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Penulis</div>
+    <div class="quarto-title-meta-contents">
+             <p>Rulyansyah Fajar Ramadhan (18225025) — Tim 03 (AI for Literature Research) </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Diterbitkan</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">16 Desember 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="abstrak" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="abstrak"><span class="header-section-number">1</span> Abstrak</h2>
+<p>Penggunaan model bahasa besar (LLM) untuk meringkas artikel ilmiah sering mempercepat tahap awal penelusuran pustaka, tetapi menimbulkan risiko sitasi fiktif, penyamarataan desain penelitian, dan kesalahan pembacaan statistik. Paper ini merumuskan protokol audit literatur berbasis studi kasus <strong>C-R01 (<code>02.04.01</code>)</strong> pada proyek <em>Triune Academic Commons</em> yang memadukan enam artefak pembelajaran ke dalam siklus <strong>PUDAL</strong> (<em>Perceive, Understand, Decide, Act, Learn</em>). Melalui penerapan pada sepuluh paper terverifikasi (lima paper substantif mengenai video pendek dan atensi, serta lima paper metodologis mengenai AI untuk tinjauan literatur), protokol ini menargetkan mahasiswa S1 mampu menyusun matriks perbandingan dan satu paragraf sintesis terverifikasi dalam <strong>35–45 menit untuk 2–3 paper awal</strong> dengan <strong>100% DOI tervalidasi</strong> dan <strong>3/3 angka kunci tertelusur ke PDF asli</strong>.</p>
+<p><strong>Kata kunci:</strong> tinjauan literatur, verifikasi sitasi, sintesis ilmiah, PUDAL, TAIDA</p>
+<hr>
+</section>
+<section id="target-siapa-yang-dibantu-dan-ukuran-keberhasilannya" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="target-siapa-yang-dibantu-dan-ukuran-keberhasilannya"><span class="header-section-number">2</span> Target: Siapa yang Dibantu dan Ukuran Keberhasilannya</h2>
+<p>Paper ini ditujukan bagi <strong>mahasiswa S1 tingkat awal hingga menengah</strong> (prasyarat: mampu membaca artikel ilmiah berbahasa Inggris tingkat dasar dan mengoperasikan alat LLM generatif) yang sedang menyusun tinjauan pustaka atau sintesis <strong>5 sampai 10 paper ilmiah</strong> untuk tugas kuliah maupun proposal penelitian.</p>
+<p>Setelah mengikuti alur kerja yang dirumuskan dalam studi kasus <strong>C-R01 (<em>Sintesis Sepuluh Paper Terverifikasi</em>, kode indeks <code>02.04.01</code>)</strong>, pengguna ditargetkan mampu menghasilkan <strong>satu matriks perbandingan lintas-paper dan satu paragraf sintesis berimbang</strong> dalam waktu <strong>35–45 menit untuk 2–3 paper awal</strong>, dengan <strong>tiga indikator keberhasilan operasional</strong>:</p>
+<ol type="1">
+<li><strong>100% identitas publikasi tervalidasi:</strong> setiap paper yang dikutip memiliki judul, penulis, tahun, dan DOI aktif yang dicocokkan langsung ke laman penerbit atau basis data primer (bukan hanya dari keluaran AI).</li>
+<li><strong>Ketertelusuran klaim dan angka:</strong> minimal <strong>3 dari 3 angka kunci</strong> atau klaim metodologis per paper menunjuk pada bagian, tabel, atau gambar spesifik pada naskah asli.</li>
+<li><strong>Pemisahan desain dan batas inferensi:</strong> sintesis akhir membedakan secara eksplisit antara temuan korelasional potong lintang (<em>cross-sectional</em>), pengukuran fisiologis laboratorium, dan model longitudinal tanpa menarik klaim kausalitas berlebihan.</li>
+</ol>
+<hr>
+</section>
+<section id="attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="attention-mengapa-ringkasan-ai-saja-berisiko-dalam-tinjauan-literatur"><span class="header-section-number">3</span> Attention: Mengapa Ringkasan AI Saja Berisiko dalam Tinjauan Literatur</h2>
+<p>Penggunaan LLM untuk meringkas PDF dan membandingkan paper sering menciptakan ilusi kecepatan, padahal menyimpan tiga risiko konkret yang ditemukan dalam pengembangan proyek <em>AI for Literature Research</em> (Tim 03 dan Tim 04):</p>
+<ul>
+<li><strong>Referensi fiktif pada tahap pencarian:</strong> dalam wawancara kebutuhan Tim 04, Responden 1 (mahasiswa STI) melaporkan pernah menerima <strong>tiga referensi paper yang ternyata tidak ada</strong> saat meminta AI melakukan <em>brainstorming</em> literatur. Temuan lapangan ini sejalan dengan eksperimen Adel dan Alani (2025) yang mendokumentasikan tingkat halusinasi sitasi yang signifikan ketika model bahasa generatif diminta menyintesis literatur tanpa penambatan sumber primer.</li>
+<li><strong>Penyamarataan desain penelitian yang berbeda:</strong> dalam korpus substantif Kelompok A tentang penggunaan video pendek dan atensi mahasiswa, lima paper terverifikasi menggunakan rancangan yang tidak dapat digabung begitu saja:
+<ul>
+<li>Xie dkk. (2023) memakai survei potong lintang (<em>N</em> = 1.047) dengan model mediasi termoderasi dan menemukan korelasi negatif antara kecanduan video pendek dan kontrol atensi (<em>r</em> = −0,23), tetapi desainnya tidak membuktikan arah sebab-akibat jangka panjang.</li>
+<li>Yan dkk. (2024) menggunakan pengukuran elektroensefalografi (EEG) dan <em>Attention Network Test</em> (ANT) di laboratorium, yang menangkap perubahan komponen atensi eksekutif secara objektif dalam durasi paparan singkat, namun dengan ukuran sampel kecil (<em>N</em> = 45 pada analisis akhir, berbeda dari total perekrutan awal) sehingga generalisasi populasinya terbatas.</li>
+<li>Qiu dkk. (2026) menerapkan model longitudinal tiga gelombang (<em>RI-CLPM</em>) pada mahasiswi untuk memisahkan efek dalam-individu (<em>within-person</em>) dari perbedaan antar-individu.</li>
+</ul></li>
+<li><strong>Keluaran AI yang terlalu panjang dan menyembunyikan hasil tidak signifikan:</strong> dalam uji berbasis skenario (<code>U02</code> dan <code>U03</code>), pengguna pemula sempat keliru menyimpulkan bahwa <em>“video pendek menurunkan kontrol atensi secara langsung”</em> serta melewatkan hasil tidak signifikan pada Tabel 3 karena keluaran AI tidak memisahkan antara temuan utama dan batas statistik.</li>
+</ul>
+<p>Kontras antara efisiensi AI dan kerapuhan akurasinya menuntut protokol kerja yang menempatkan manusia sebagai verifikator utama pada setiap titik keputusan.</p>
+<hr>
+</section>
+<section id="interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="interest-mekanisme-alur-enam-artefak-dalam-siklus-pudal"><span class="header-section-number">4</span> Interest: Mekanisme Alur Enam Artefak dalam Siklus PUDAL</h2>
+<p>Alih-alih menyerahkan seluruh proses tinjauan pustaka ke dalam satu <em>prompt</em> tunggal, studi kasus <strong>C-R01 (<code>02.04.01</code>)</strong> mengikat enam artefak dari Tim 03 dan Tim 04 ke dalam siklus kerja <strong>PUDAL (<em>Perceive, Understand, Decide, Act, Learn</em>)</strong>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tahap PUDAL</th>
+<th style="text-align: left;">Peran Artefak &amp; Mekanisme Kerja</th>
+<th style="text-align: left;">Alternatif yang Dibandingkan &amp; Alasan Pilihan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Perceive &amp; Understand</strong></td>
+<td style="text-align: left;"><strong><code>K-R01</code> (<code>02.01.01</code>)</strong> &amp; <strong><code>K-R02</code> (<code>02.01.02</code>)</strong>: membekali pembaca cara membedah struktur IMRaD, membedakan korelasi vs.&nbsp;kausalitas, serta menyusun kata kunci dan memvalidasi DOI sebelum memakai AI.</td>
+<td style="text-align: left;"><em>Alternatif:</em> langsung mengunggah PDF ke AI. <em>Keputusan:</em> ditolak karena tanpa pemahaman struktur metode, pengguna tidak tahu bagian mana yang harus diverifikasi (terbukti pada <code>U01</code> yang membutuhkan penjelasan istilah efek tidak langsung dan selang kepercayaan).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Decide &amp; Act (Ekstraksi)</strong></td>
+<td style="text-align: left;"><strong><code>S-R01</code> (<code>02.02.01</code>)</strong> &amp; <strong><code>P-R01</code> (<code>02.03.01</code>)</strong>: mengekstrak rancangan, sampel, instrumen, hasil statistik, dan keterbatasan tiap paper secara terpisah dengan wajib menyertakan lokasi bukti (bagian/tabel).</td>
+<td style="text-align: left;"><em>Alternatif:</em> ringkasan bebas 1 paragraf. <em>Keputusan:</em> dipilih ekstraksi terstruktur berbasis bukti agar setiap angka (misal <em>N</em> = 1.047 pada Xie dkk., 2023 atau perbedaan 45 vs.&nbsp;48 partisipan pada Yan dkk., 2024) dapat diaudit ulang.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Act (Sintesis)</strong></td>
+<td style="text-align: left;"><strong><code>S-R02</code> (<code>02.02.02</code>)</strong> &amp; <strong><code>P-R02</code> (<code>02.03.02</code>)</strong>: memetakan 10 paper (5 substantif Kelompok A + 5 metodologis Kelompok B seperti Bolaños dkk., 2024; Asai dkk., 2026; Fabiano dkk., 2024; Nguyen-Trung dkk., 2024) ke dalam matriks perbandingan dan merumuskan <em>research gap</em>.</td>
+<td style="text-align: left;"><em>Alternatif:</em> menggabungkan 10 paper dalam satu kali prompt sintesis. <em>Keputusan:</em> dipisah menjadi dua kelompok bukti (substantif vs.&nbsp;metodologis) supaya evaluasi alat AI tidak bercampur dengan klaim psikologi kognitif.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Learn (Audit &amp; Revisi)</strong></td>
+<td style="text-align: left;"><strong>Pemeriksaan Kedua (<em>Second Verification</em>) &amp; Uji Pembaca Luar (<code>UR4</code>)</strong>: mengaudit konsistensi angka antar-tabel, menandai ketidaksesuaian statistik, dan menguji keterbacaan matriks pada pengguna di luar tim.</td>
+<td style="text-align: left;"><em>Alternatif:</em> mengandalkan pemeriksaan tunggal pembuat draf. <em>Keputusan:</em> pemeriksaan kedua dan uji eksternal (<code>UR4</code>, terdokumentasi pada <code>Issue #73</code> dan <code>PR #74</code>) berhasil menangkap asumsi tersembunyi pada keterbacaan matriks bagi pembaca baru.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="desire-manfaat-realistis-bukti-uji-dan-batas-keterbatasan"><span class="header-section-number">5</span> Desire: Manfaat Realistis, Bukti Uji, dan Batas Keterbatasan</h2>
+<p>Penerapan alur C-R01 memberikan manfaat praktis yang terukur, tetapi tetap memiliki batasan yang harus dinyatakan secara transparan:</p>
+<ol type="1">
+<li><strong>Peningkatan ketertelusuran dan ketepatan interpretasi:</strong>
+<ul>
+<li>Pada uji berbasis skenario (<code>U01–U03</code>, durasi 19–27 menit), <strong>2 dari 3 profil</strong> mencapai 3 dari 3 indikator keberhasilan (ketertelusuran lokasi bukti, kehati-hatian membedakan korelasi vs.&nbsp;kausalitas, dan identifikasi perbedaan metode antarpaper), sedangkan 1 profil (<code>U03</code>) mencapai 2 dari 3 indikator setelah mengoreksi klaim kausalnya menggunakan daftar periksa.</li>
+<li>Pada pengujian eksternal <strong><code>UR4</code></strong> yang saya laksanakan pada bagian akhir integrasi <code>C-R01</code> (<code>Issue #73</code> dan <code>PR #74</code>), pembaca di luar tim penyusun dapat menelusuri hubungan antara matriks literatur dan kesimpulan sintesis tanpa penjelasan lisan tambahan, sekaligus memberikan masukan untuk memperjelas catatan batas desain penelitian.</li>
+</ul></li>
+<li><strong>Trade-off waktu vs.&nbsp;reliabilitas:</strong>
+<ul>
+<li>Menggunakan protokol C-R01 memang <strong>lebih lambat</strong> dibanding meminta ringkasan instan 30 detik dari LLM, karena pengguna wajib membuka PDF asli untuk memverifikasi minimal tiga klaim kunci per paper. Namun, <em>trade-off</em> waktu 15–20 menit ini mencegah risiko fatal berupa sitasi fiktif dan salah tafsir statistik dalam karya ilmiah.</li>
+</ul></li>
+<li><strong>Keterbatasan yang masih terbuka (kejujuran akademik):</strong>
+<ul>
+<li>Data <code>U01–U03</code> merupakan skenario terstruktur atas persetujuan pengampu terhadap versi <code>S-R01</code> sebelum 7 Desember 2026 (yang masih memakai contoh Xie dkk., 2023 sebelum diperbarui menjadi Sci-Surf oleh Guo dkk., 2026), sehingga <strong>uji ulang pasca-revisi</strong> belum dilakukan.</li>
+<li>Pengujian eksternal (<code>UR4</code>) baru melibatkan skala pembaca terbatas dan belum mengukur retensi kemampuan pengguna dalam jangka panjang.</li>
+</ul></li>
+</ol>
+<hr>
+</section>
+<section id="action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="action-langkah-pertama-yang-dapat-langsung-anda-jalankan-30-menit"><span class="header-section-number">6</span> Action: Langkah Pertama yang Dapat Langsung Anda Jalankan (30 Menit)</h2>
+<p>Jika Anda sedang menyusun tinjauan pustaka dengan bantuan AI hari ini, jalankan <strong>empat langkah audit berikut dalam 30 menit</strong> pada <strong>2 paper utama</strong> Anda:</p>
+<ol type="1">
+<li><strong>Menit 0–5 — Validasi Identitas Primer (<code>K-R02</code>):</strong> ambil dua referensi dari daftar bacaan atau saran AI Anda, buka DOI-nya langsung di laman jurnal/Crossref, dan pastikan judul, tahun, serta nama penulis cocok 100%. Ganti referensi apa pun yang tidak memiliki DOI terverifikasi.</li>
+<li><strong>Menit 5–15 — Ekstraksi Terstruktur Berlokasi Bukti (<code>P-R01</code>):</strong> jalankan <em>prompt</em> <code>Critical Paper Reader</code> pada teks PDF masing-masing paper. Wajibkan keluaran mencantumkan nomor bagian atau nomor tabel untuk setiap angka sampel, instrumen, dan hasil uji statistik.</li>
+<li><strong>Menit 15–25 — Audit Tiga Klaim Kunci terhadap PDF Asli (<code>S-R01</code>):</strong> pilih <strong>3 angka atau klaim terpenting</strong> dari keluaran AI, lalu cocokkan langsung ke tabel/paragraf pada PDF asli. Tandai jika AI mengubah hubungan korelasional menjadi kalimat sebab-akibat atau melewatkan hasil yang tidak signifikan.</li>
+<li><strong>Menit 25–30 — Isi Matriks &amp; Tulis 1 Paragraf Sintesis (<code>S-R02</code> &amp; <code>P-R02</code>):</strong> masukkan kedua paper ke dalam kolom matriks (<em>Desain, Sampel, Instrumen, Temuan Utama, Keterbatasan</em>), lalu tulis satu paragraf perbandingan yang diawali dengan perbedaan desainnya.</li>
+</ol>
+<p><strong>Jalur Umpan Balik dan Replikasi:</strong> Seluruh artefak, matriks 10 paper, dan catatan pemeriksaan kedua dapat diakses pada repositori proyek <strong><code>azral1962/kipp-triune-academic-commons</code></strong> pada berkas <code>topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd</code> serta jejak diskusi pada <strong>Issue #73</strong> dan <strong>PR #74</strong>. Jika Anda menemukan ketidaksesuaian angka atau kesulitan mengikuti langkah matriks, buka Issue baru dengan menyertakan kode artefak (<code>02.04.01</code>), lokasi tabel yang diuji, dan hasil pengamatan Anda.</p>
+<hr>
+</section>
+<section id="daftar-rujukan-terverifikasi-korpus-c-r01" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="daftar-rujukan-terverifikasi-korpus-c-r01"><span class="header-section-number">7</span> Daftar Rujukan Terverifikasi (Korpus C-R01)</h2>
+<ul>
+<li><strong>Kelompok A (Substantif — Video Pendek &amp; Atensi):</strong> Xie dkk. (2023), <em>Frontiers in Psychology</em> (<code>10.3389/fpsyg.2023.1298361</code>); Yan dkk. (2024), <em>Frontiers in Human Neuroscience</em> (<code>10.3389/fnhum.2024.1383913</code>); Luo dkk. (2025), <em>Behavioral Sciences</em> (<code>10.3390/bs15081070</code>); Qiu dkk. (2026), <em>Behavioral Sciences</em> (<code>10.3390/bs16112195</code>); Wang dkk. (2026), <em>Discover Psychology</em> (<code>10.1007/s44202-026-00867-5</code>).</li>
+<li><strong>Kelompok B (Metodologis — AI untuk Penelitian Literatur):</strong> Bolaños dkk. (2024), <em>Artificial Intelligence Review</em> (<code>10.1007/s10462-024-10902-3</code>); Adel &amp; Alani (2025), <em>AI &amp; Society</em> (<code>10.1007/s00146-025-02406-7</code>); Asai dkk. (2026), <em>Nature</em> (<code>10.1038/s41586-025-10072-4</code>); Fabiano dkk. (2024), <em>JCPP Advances</em> (<code>10.1002/jcv2.12234</code>); Nguyen-Trung dkk. (2024), <em>Human Behavior and Emerging Technologies</em> (<code>10.1155/2024/8815424</code>).</li>
+</ul>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Rulyansyahfr\.github\.io\/kipp-students\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
