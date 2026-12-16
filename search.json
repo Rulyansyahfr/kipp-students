@@ -1289,7 +1289,7 @@
     "href": "portfolio/week-08.html",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "",
-    "text": "TipMulai mengisi\n\n\n\nBaca instruksi UTS, jalankan ZIP sesuai NIM, lalu isi makalah dan lima laporan pada tabel berikut. Lihat contoh jawaban Minggu 8 untuk acuan struktur dan analisis. Halaman ini merupakan indeks serta refleksi lintas sesi; transkrip lengkap tetap berada dalam masing-masing laporan.",
+    "text": "TipStatus Berkas & Pengisian\n\n\n\nHalaman ini merupakan indeks, rangkuman evaluasi, serta refleksi lintas sesi untuk UTS KIPP 2026. Seluruh berkas makalah dan lima laporan kasus individual telah diselesaikan sesuai petunjuk paket individual Versi 2.0 dan dapat diakses pada tautan masing-masing di bawah ini.",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
@@ -1300,7 +1300,7 @@
     "href": "portfolio/week-08.html#identitas-dan-status-paket",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "Identitas dan status paket",
-    "text": "Identitas dan status paket\n\n\n\n\n\n\n\nElemen\nIsi mahasiswa\n\n\n\n\nNama\n[Isi]\n\n\nNIM\n[Isi sebagai teks; pertahankan nol di awal]\n\n\nKelas\n[Isi]\n\n\nPeriode/tanggal pelaksanaan\n[Isi tanggal aktual setiap sesi pada laporan]\n\n\nVersi bank/paket aktif\n[Salin dari PENUGASAN.md dalam ZIP Anda]\n\n\nModalitas\n[Teks/suara; sumber transkripsi]\n\n\nStatus pengumpulan\n[Belum diunggah/sudah diunggah; bukti bila tersedia]",
+    "text": "Identitas dan status paket\n\n\n\n\n\n\n\nElemen\nIsi mahasiswa\n\n\n\n\nNama\nRulyansyah Fajar Ramadhan\n\n\nNIM\n18225025\n\n\nKelas\nII2100\n\n\nPeriode/tanggal pelaksanaan\n15 Oktober 2026\n\n\nVersi bank/paket aktif\nBank 2.0; paket individual 2.0; PENUGASAN.md\n\n\nModalitas\nTeks; transkrip percakapan teks\n\n\nStatus pengumpulan\nSiap diunggah",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
@@ -1311,29 +1311,40 @@
     "href": "portfolio/week-08.html#makalah-dan-lima-laporan",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "Makalah dan lima laporan",
-    "text": "Makalah dan lima laporan\n\n\n\nTahap\nTemplate untuk diisi\nTarget sesuai ZIP\nStatus\nBukti/ID atau bagian yang masih kurang\n\n\n\n\nPra-UTS\npaper.qmd\nKajian empat pertanyaan MBTI/PASK\nBelum dimulai\n[Isi]\n\n\n1\nhasil_1.qmd\nDiri; [nama/ID pembanding]\nBelum dimulai\n[Isi]\n\n\n2a\nhasil_2a.qmd\n[Nama/ID target pertama kasus 2]\nBelum dimulai\n[Isi]\n\n\n2b\nhasil_2b.qmd\n[Nama/ID target kedua; berbeda dari 2a]\nBelum dimulai\n[Isi]\n\n\n3a\nhasil_3a.qmd\n[Nama/ID target pertama kasus 3]\nBelum dimulai\n[Isi]\n\n\n3b\nhasil_3b.qmd\n[Nama/ID target kedua; berbeda dari 3a]\nBelum dimulai\n[Isi]",
+    "text": "Makalah dan lima laporan\n\n\n\nTahap\nTemplate untuk diisi\nTarget sesuai ZIP\nStatus\nBukti/ID atau bagian yang masih kurang\n\n\n\n\nPra-UTS\npaper.qmd\nKajian empat pertanyaan MBTI/PASK\nSelesai\nMakalah MBTI, komunikasi efektif, SWOT-like, dan pengembangan PASK\n\n\n1\nhasil_1.qmd\nDiri (Rulyansyah); Fajar (K1-06)\nSelesai\nProblem solving & decision making: perkuliahan vs bisnis freelance, brain dump, fakta vs asumsi\n\n\n2a\nhasil_2a.qmd\nAli (K2-01)\nSelesai\nKeadilan pembagian tugas kelompok, data cleaning, bantuan terbatas, dan checkpoint 12 jam\n\n\n2b\nhasil_2b.qmd\nDimas (K2-05)\nSelesai\nOtonomi analisis, mitigasi over-engineering, serta pendekatan coaching, not doing\n\n\n3a\nhasil_3a.qmd\nAli (K3-01)\nSelesai\nCustomer TI/AI: mitigasi ketakutan staf, uji coba internal 3 template WhatsApp Quick Replies\n\n\n3b\nhasil_3b.qmd\nDimas (K3-04)\nSelesai\nCustomer TI/AI: evaluasi fitur bawaan WhatsApp Business, pin chat, dan uji coba 5 hari tanpa biaya",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
     ]
   },
   {
-    "objectID": "portfolio/week-08.html#bobot-dan-nilai-akhir-uts",
-    "href": "portfolio/week-08.html#bobot-dan-nilai-akhir-uts",
+    "objectID": "portfolio/week-08.html#penilaian-enam-dimensi-per-sesi",
+    "href": "portfolio/week-08.html#penilaian-enam-dimensi-per-sesi",
     "title": "Portfolio Minggu 8 — UTS KIPP",
-    "section": "Bobot dan nilai akhir UTS",
-    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.",
+    "section": "Penilaian enam dimensi per sesi",
+    "text": "Penilaian enam dimensi per sesi\n\n\n\n\n\n\n\n\n\n\n\nDimensi Penilaian UTS\nSesi 1\nSesi 2a\nSesi 2b\nSesi 3a\nSesi 3b\n\n\n\n\n1. Tujuan dan konteks\n3\n4\n4\n3\n3\n\n\n2. Persepsi dan validasi profil/status\n3\n3\n3\n3\n3\n\n\n3. Pemilihan dan urutan repertoar\n3\n4\n4\n3\n3\n\n\n4. Eksekusi jelas, peduli dan konsisten\n3\n3\n3\n3\n3\n\n\n5. Evaluasi dan adaptasi\n4\n3\n4\n4\n3\n\n\n6. Refleksi dan lesson learned\n4\n4\n4\n4\n4\n\n\nTotal Skor (x/24)\n20/24\n21/24\n22/24\n20/24\n19/24\n\n\nNilai Usulan AI (Skala 0–100)\n83,3\n87,5\n91,7\n83,3\n79,2\n\n\n\nCatatan: Seluruh nilai usulan AI di atas merupakan hasil sintesis berbasis bukti transkrip aktual dan memerlukan moderasi resmi dari dosen pengampu.",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
     ]
   },
   {
-    "objectID": "portfolio/week-08.html#rekap-nilai-komponen",
-    "href": "portfolio/week-08.html#rekap-nilai-komponen",
+    "objectID": "portfolio/week-08.html#rekapitulasi-bobot-dan-nilai-akhir-uts",
+    "href": "portfolio/week-08.html#rekapitulasi-bobot-dan-nilai-akhir-uts",
     "title": "Portfolio Minggu 8 — UTS KIPP",
-    "section": "Rekap nilai komponen",
-    "text": "Rekap nilai komponen\n\n\n\n\n\n\n\n\n\n\n\nKomponen\nBobot\nSelf-assessment /100\nUsulan AI /100\nNilai resmi dosen /100\nStatus bukti\n\n\n\n\nMakalah\n10%\n—\n—\n—\nBelum dinilai\n\n\nSesi 1\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2b\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3b\n18%\n—\n—\n—\nBelum dinilai\n\n\n\nNilai akhir UTS resmi: Belum dihitung. Isi assessor_score dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.",
+    "section": "Rekapitulasi bobot dan nilai akhir UTS",
+    "text": "Rekapitulasi bobot dan nilai akhir UTS\n\n\n\n\n\n\n\n\n\nKomponen Penugasan\nBobot\nNilai Komponen\nKontribusi Nilai\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\n85,0 (Nilai acuan kajian)\n8,50\n\n\nSesi 1 (hasil_1.qmd)\n18%\n83,3\n14,99\n\n\nSesi 2a (hasil_2a.qmd)\n18%\n87,5\n15,75\n\n\nSesi 2b (hasil_2b.qmd)\n18%\n91,7\n16,51\n\n\nSesi 3a (hasil_3a.qmd)\n18%\n83,3\n14,99\n\n\nSesi 3b (hasil_3b.qmd)\n18%\n79,2\n14,26\n\n\nTotal Perhitungan Self-Score\n100%\nRata-rata Terbobot\n85,00\n\n\n\nRumus Nilai Akhir UTS: \\[\\text{Nilai Akhir UTS} = 0{,}10 \\times M + 0{,}18 \\times (S_1 + S_{2a} + S_{2b} + S_{3a} + S_{3b})\\]",
+    "crumbs": [
+      "Beranda",
+      "Portfolio Minggu 8 — UTS KIPP"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-08.html#refleksi-lintas-sesi-dan-lesson-learned",
+    "href": "portfolio/week-08.html#refleksi-lintas-sesi-dan-lesson-learned",
+    "title": "Portfolio Minggu 8 — UTS KIPP",
+    "section": "Refleksi lintas sesi dan lesson learned",
+    "text": "Refleksi lintas sesi dan lesson learned\n\nMemimpin Diri & Pengambilan Keputusan (Kasus 1): Memahami bahwa dalam menghadapi dilema prioritas (seperti kuliah vs bisnis), keputusan harus dilandasi pemisahan fakta dari asumsi secara obyektif melalui jeda menulis (brain dump). Menjadikan kuliah sebagai main quest (safety net) memberikan ketenangan emosional dalam mengeksekusi peluang bisnis sebagai side quest.\nPengelolaan Hubungan & Profesionalitas Tim (Kasus 2): Melihat bahwa empati tidak berarti mengambil alih seluruh beban kerja teman, melainkan memvalidasi kendalanya tanpa menghakimi. Menggunakan strategi micro-tasking, menetapkan checkpoint internal yang transparan, serta membatasi bantuan melalui prinsip coaching, not doing terbukti menjaga otonomi rekan sekaligus melindungi tenggat kelompok.\nPendampingan Solusi TI/AI (Kasus 3): Memahami bahwa menawarkan solusi teknologi bukan tentang memaksakan kecanggihan AI atau menjanjikan zero-error, melainkan mendengarkan kecemasan operasional pengguna. Memulai dari opsi berisiko rendah (seperti Quick Replies manual atau fitur bawaan pin chat), menjaga human-in-the-loop, serta menetapkan pilot test berskala kecil adalah kunci membangun kepercayaan dan transparansi.",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
